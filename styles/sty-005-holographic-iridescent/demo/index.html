@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="zh-CN" data-reduced-motion-t="6">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="dark">
+  <title>虹彩材质微距习作</title>
+  <style>
+    * { box-sizing: border-box; }
+    html, body { width: 100%; height: 100%; margin: 0; }
+    body { display: grid; place-items: center; overflow: hidden; background: #090a0b; }
+    main { position: relative; width: min(100vw, 56.25vh); aspect-ratio: 9 / 16; background: #030609; }
+    @supports (height: 100dvh) { main { width: min(100vw, 56.25dvh); } }
+    canvas { display: block; width: 100%; height: 100%; }
+    #error { position: absolute; inset: 40% 10% auto; text-align: center; color: #dfdfdf; font: 15px/1.6 system-ui, sans-serif; }
+  </style>
+</head>
+<body>
+  <main aria-label="十二秒循环的虹彩微距摄影习作">
+    <canvas id="stage" role="img" aria-label="水珠覆着的斜纹虹彩薄片、黑底流彩皂膜球冠、暖灰纸面上的阶梯状铋晶体依次出现。"></canvas>
+    <p id="error" hidden>当前设备无法建立 WebGL 画布。</p>
+  </main>
+  <script src="seek.js"></script>
+  <script src="motion.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

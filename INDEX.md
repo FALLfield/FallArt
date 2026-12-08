@@ -1,6 +1,6 @@
 # 总索引
 
-更新：见 git log。共 54 张风格卡；已复刻 25；静态检查通过 25。
+更新：见 git log。共 54 张风格卡；已复刻 26；静态检查通过 26。
 
 | 编号 | 名字 | 复刻状态 | 入口文件 | Codex 耗时(秒) | 静态检查 |
 |---|---|---|---|---|---|
@@ -8,7 +8,7 @@
 | STY-002 | 酸性设计（Acid Graphics, Psychedelic, Distorted Typography, Experimental Design） | 已复刻 · 看图复刻（新方法） | [styles/sty-002-acid-graphics-psychedelic/demo/index.html](styles/sty-002-acid-graphics-psychedelic/demo/index.html) · [SKILL.md](styles/sty-002-acid-graphics-psychedelic/SKILL.md) | 649 | 通过 |
 | STY-003 | 光晕美学（Aura, Glow Effect, Luminous, Ethereal, Light Bloom） | 已复刻 · 看图复刻（新方法） | [styles/sty-003-aura-glow-luminous/demo/index.html](styles/sty-003-aura-glow-luminous/demo/index.html) · [SKILL.md](styles/sty-003-aura-glow-luminous/SKILL.md) | 625 | 通过 |
 | STY-004 | 弥散美学（Diffusion, Gradient Blur, Soft Focus, Blurred Boundaries） | 已复刻 · 看图复刻（新方法） | [styles/sty-004-diffusion-gradient-blur/demo/index.html](styles/sty-004-diffusion-gradient-blur/demo/index.html) · [SKILL.md](styles/sty-004-diffusion-gradient-blur/SKILL.md) | 423 | 通过 |
-| STY-005 | 全息美学（Holographic, Iridescent, Rainbow Reflection, Prismatic, Futuristic） | 未做 | - | - | - |
+| STY-005 | 全息美学（Holographic, Iridescent, Rainbow Reflection, Prismatic, Futuristic） | 已复刻 · 看图复刻（新方法） | [styles/sty-005-holographic-iridescent/demo/index.html](styles/sty-005-holographic-iridescent/demo/index.html) · [SKILL.md](styles/sty-005-holographic-iridescent/SKILL.md) | 651 | 通过 |
 | STY-006 | 液态金属（Liquid Chrome, Metallic Fluid, Reflective Surface, 3D Rendering） | 未做 | - | - | - |
 | STY-007 | 参数化设计（Parametricism, Computational Design, Algorithmic Architecture, Generative Design） | 未做 | - | - | - |
 | STY-008 | 热成像美学（Thermal Imaging, Infrared Vision, Heat Map, False…） | 未做 | - | - | - |

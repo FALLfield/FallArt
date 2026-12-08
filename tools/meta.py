@@ -14,6 +14,7 @@ SLUGS={
  'STY-002':'sty-002-acid-graphics-psychedelic',
  'STY-003':'sty-003-aura-glow-luminous',
  'STY-004':'sty-004-diffusion-gradient-blur',
+ 'STY-005':'sty-005-holographic-iridescent',
  'STY-043':'sty-043-sound-sand-particles',
  'STY-034':'sty-034-abstract-shapes-data',
  'STY-035':'sty-035-dot-network-print-paper',
