@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="zh-Hans" data-reduced-motion-t="6.9">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#22231f">
+  <title>Material study / 01–03</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="sheet" aria-label="纪念碑式建筑三幅动态习作">
+    <header class="running-head">
+      <span class="series">Material studies</span>
+      <span class="folio">SERIES &nbsp; 01—03</span>
+    </header>
+    <figure>
+      <div class="print">
+        <canvas id="view" role="img" aria-label="斜阳穿过清水混凝土廊道"></canvas>
+      </div>
+      <figcaption>
+        <div class="caption">
+          <div class="section"><span class="cut-mark"></span><span id="section">SECTION A—A</span></div>
+          <div class="figure-no">Fig. <span id="number">01</span></div>
+        </div>
+        <canvas id="drawing" width="432" height="222" role="img" aria-label="对应建筑体量的线描示意"></canvas>
+      </figcaption>
+    </figure>
+    <div class="timeline" aria-hidden="true"><i></i><i></i><i></i><b id="cursor"></b></div>
+  </main>
+  <script src="seek.js"></script>
+  <script src="motion.js"></script>
+  <script src="geometry.js"></script>
+  <script src="shaders.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

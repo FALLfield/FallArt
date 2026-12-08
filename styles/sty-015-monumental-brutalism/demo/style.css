@@ -1,0 +1,59 @@
+* { box-sizing: border-box; }
+:root { color-scheme: light; }
+html, body { margin: 0; width: 100%; height: 100%; }
+body {
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+  background: #22231f;
+  font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+.sheet {
+  width: min(100vw, 56.25vh);
+  width: min(100vw, 56.25svh);
+  aspect-ratio: 9 / 16;
+  container-type: inline-size;
+  display: flex;
+  flex-direction: column;
+  color: #262721;
+  background: #eeeade;
+  box-shadow: 0 4px 42px #11120e40;
+  position: relative;
+}
+.running-head {
+  margin: 0 2.9cqw;
+  height: 7.45cqw;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.series {
+  font-size: 2.13cqw;
+  font-weight: 730;
+  text-transform: uppercase;
+  letter-spacing: .125em;
+}
+.folio, .section {
+  font: 500 1.72cqw/1 Menlo, Consolas, "Courier New", monospace;
+  letter-spacing: .065em;
+}
+figure { margin: 0 2.9cqw; flex: 1; min-height: 0; display: flex; flex-direction: column; }
+.print { overflow: hidden; flex: 1; position: relative; background: #b9ac91; }
+#view { position: absolute; inset: 0; height: 100%; width: 100%; display: block; }
+figcaption {
+  height: 22.25cqw;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.caption { display: grid; gap: 1.7cqw; }
+.section { display: flex; align-items: center; gap: 1.3cqw; font-size: 1.65cqw; }
+.cut-mark { width: 1.34cqw; height: 1.34cqw; background: #a84929; }
+.figure-no { font-size: 11.6cqw; font-weight: 600; line-height: .92; letter-spacing: -.073em; }
+#number { font-variant-numeric: tabular-nums; }
+#drawing { display: block; width: 27.2cqw; height: 14cqw; }
+.timeline { margin: 0 2.9cqw 2.45cqw; position: relative; height: 1px; background: #807e72; display: flex; }
+.timeline i { width: 33.3333%; border-left: 1px solid #55564b; height: .65cqw; }
+.timeline i:last-of-type { border-right: 1px solid #55564b; }
+#cursor { position: absolute; top: -1px; width: 4%; height: 2px; background: #a84929; }
