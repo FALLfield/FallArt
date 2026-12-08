@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="zh-Hans" data-reduced-motion-t="6">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#1b1c1a">
+  <title>习作 033</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="viewer" aria-label="三场景循环影像">
+    <aside class="margin-note" aria-label="当前场景">
+      <span class="eyebrow">PLATE &nbsp; 033</span>
+      <span class="fig">Fig. <i id="figure">1</i></span>
+      <span class="ticks" aria-hidden="true"></span>
+      <span class="frame-format">9 × 16</span>
+    </aside>
+    <section class="plate" aria-label="影像与播放控制">
+      <div class="mount">
+        <canvas id="scene" width="720" height="1280" role="img" aria-label="一盏路灯照着雾中的空路"></canvas>
+      </div>
+      <div class="transport">
+        <button id="play" aria-label="暂停播放" title="暂停播放"><span aria-hidden="true"></span></button>
+        <div class="scrub">
+          <div class="rule"><i id="fill"></i></div>
+          <input id="position" type="range" min="0" max="11.999" value="0" step="0.001" aria-label="时间定位，秒">
+        </div>
+        <output id="counter" for="position">00.0 <span>/ 12 s</span></output>
+      </div>
+    </section>
+    <nav class="index" aria-label="选择取样帧">
+      <span class="eyebrow">INDEX</span>
+      <button data-time="0.6" aria-label="查看雾路，0.6 秒" aria-current="true"><canvas width="120" height="78" aria-hidden="true"></canvas><span>01</span></button>
+      <button data-time="6" aria-label="查看走廊，6 秒"><canvas width="120" height="78" aria-hidden="true"></canvas><span>02</span></button>
+      <button data-time="10.8" aria-label="查看天空，10.8 秒"><canvas width="120" height="78" aria-hidden="true"></canvas><span>03</span></button>
+    </nav>
+  </main>
+  <script src="seek.js"></script>
+  <script src="motion.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
