@@ -17,6 +17,7 @@ SLUGS={
  'STY-005':'sty-005-holographic-iridescent',
  'STY-006':'sty-006-liquid-chrome-metallic',
  'STY-007':'sty-007-parametric-computational-design',
+ 'STY-008':'sty-008-thermal-imaging-heatmap',
  'STY-043':'sty-043-sound-sand-particles',
  'STY-034':'sty-034-abstract-shapes-data',
  'STY-035':'sty-035-dot-network-print-paper',
