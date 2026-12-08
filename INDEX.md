@@ -1,6 +1,6 @@
 # 总索引
 
-更新：见 git log。共 54 张风格卡；已复刻 38；静态检查通过 38。
+更新：见 git log。共 54 张风格卡；已复刻 39；静态检查通过 39。
 
 | 编号 | 名字 | 复刻状态 | 入口文件 | Codex 耗时(秒) | 静态检查 |
 |---|---|---|---|---|---|
@@ -21,7 +21,7 @@
 | STY-015 | 纪念碑式粗野主义（Monumental Brutalism） | 已复刻 · 看图复刻（新方法） | [styles/sty-015-monumental-brutalism/demo/index.html](styles/sty-015-monumental-brutalism/demo/index.html) · [SKILL.md](styles/sty-015-monumental-brutalism/SKILL.md) | 837 | 通过 |
 | STY-016 | 末日巨物恐惧（Post-Apocalyptic Megalophobia） | 已复刻 · 看图复刻（新方法） | [styles/sty-016-post-apocalyptic-megalophobia/demo/index.html](styles/sty-016-post-apocalyptic-megalophobia/demo/index.html) · [SKILL.md](styles/sty-016-post-apocalyptic-megalophobia/SKILL.md) | 923 | 通过 |
 | STY-017 | 巨构美学（Megastructure Aesthetic） | 已复刻 · 看图复刻（新方法） | [styles/sty-017-megastructure-aesthetic/demo/index.html](styles/sty-017-megastructure-aesthetic/demo/index.html) · [SKILL.md](styles/sty-017-megastructure-aesthetic/SKILL.md) | 939 | 通过 |
-| STY-018 | 原子朋克（Atompunk） | 未做 | - | - | - |
+| STY-018 | 原子朋克（Atompunk） | 已复刻 · 看图复刻（新方法） | [styles/sty-018-atompunk-retrofuturism/demo/index.html](styles/sty-018-atompunk-retrofuturism/demo/index.html) · [SKILL.md](styles/sty-018-atompunk-retrofuturism/SKILL.md) | 1040 | 通过 |
 | STY-019 | 赛博朋克（Cyber punk） | 未做 | - | - | - |
 | STY-020 | 射线朋克（Raypunk） | 未做 | - | - | - |
 | STY-021 | 废土朋克（Wasteland Punk） | 未做 | - | - | - |
