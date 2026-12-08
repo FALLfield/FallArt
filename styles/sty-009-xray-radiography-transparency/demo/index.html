@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="zh-CN" data-reduced-motion-t="6">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>X光</title>
+  <style>
+    * { box-sizing: border-box; }
+    html, body { width: 100%; height: 100%; margin: 0; overflow: hidden; }
+    body { display: grid; place-items: center; background: #101113; }
+    main { width: min(100vw, 56.25vh); aspect-ratio: 9 / 16; }
+    @supports (height: 100dvh) { main { width: min(100vw, 56.25dvh); } }
+    canvas { display: block; width: 100%; height: 100%; background: #081779; }
+  </style>
+  <script src="seek.js"></script>
+  <script src="motion.js"></script>
+</head>
+<body>
+  <main aria-label="X光">
+    <canvas id="exposure" role="img" aria-label="循环显影的三幅程序放射影像：钴蓝叠片、银灰色手骨和弯曲的螺壳隔膜。"></canvas>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>

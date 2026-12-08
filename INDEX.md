@@ -1,6 +1,6 @@
 # 总索引
 
-更新：见 git log。共 54 张风格卡；已复刻 29；静态检查通过 29。
+更新：见 git log。共 54 张风格卡；已复刻 30；静态检查通过 30。
 
 | 编号 | 名字 | 复刻状态 | 入口文件 | Codex 耗时(秒) | 静态检查 |
 |---|---|---|---|---|---|
@@ -12,7 +12,7 @@
 | STY-006 | 液态金属（Liquid Chrome, Metallic Fluid, Reflective Surface, 3D Rendering） | 已复刻 · 看图复刻（新方法） | [styles/sty-006-liquid-chrome-metallic/demo/index.html](styles/sty-006-liquid-chrome-metallic/demo/index.html) · [SKILL.md](styles/sty-006-liquid-chrome-metallic/SKILL.md) | 686 | 通过 |
 | STY-007 | 参数化设计（Parametricism, Computational Design, Algorithmic Architecture, Generative Design） | 已复刻 · 看图复刻（新方法） | [styles/sty-007-parametric-computational-design/demo/index.html](styles/sty-007-parametric-computational-design/demo/index.html) · [SKILL.md](styles/sty-007-parametric-computational-design/SKILL.md) | 899 | 通过 |
 | STY-008 | 热成像美学（Thermal Imaging, Infrared Vision, Heat Map, False…） | 已复刻 · 看图复刻（新方法） | [styles/sty-008-thermal-imaging-heatmap/demo/index.html](styles/sty-008-thermal-imaging-heatmap/demo/index.html) · [SKILL.md](styles/sty-008-thermal-imaging-heatmap/SKILL.md) | 645 | 通过 |
-| STY-009 | X光（X-Ray Photography, Radiography, Transparency, Internal Structur…） | 未做 | - | - | - |
+| STY-009 | X光（X-Ray Photography, Radiography, Transparency, Internal Structur…） | 已复刻 · 看图复刻（新方法） | [styles/sty-009-xray-radiography-transparency/demo/index.html](styles/sty-009-xray-radiography-transparency/demo/index.html) · [SKILL.md](styles/sty-009-xray-radiography-transparency/SKILL.md) | 711 | 通过 |
 | STY-010 | 暗黑装饰艺术（Dark Art Deco） | 未做 | - | - | - |
 | STY-011 | 暗黑奇幻（Dark Fantasy） | 未做 | - | - | - |
 | STY-012 | 沙丘美学（Dune） | 未做 | - | - | - |
