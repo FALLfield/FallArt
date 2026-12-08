@@ -28,6 +28,7 @@ SLUGS={
  'STY-016':'sty-016-post-apocalyptic-megalophobia',
  'STY-017':'sty-017-megastructure-aesthetic',
  'STY-018':'sty-018-atompunk-retrofuturism',
+ 'STY-019':'sty-019-cyberpunk-neon-city',
  'STY-043':'sty-043-sound-sand-particles',
  'STY-034':'sty-034-abstract-shapes-data',
  'STY-035':'sty-035-dot-network-print-paper',
