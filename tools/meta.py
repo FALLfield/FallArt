@@ -11,6 +11,7 @@ STYLES=os.path.join(REPO,'styles')
 # 目录 slug（ASCII，FallArt 约定）；新风格在此登记
 SLUGS={
  'STY-001':'sty-001-white-editorial-magazine-cover',
+ 'STY-002':'sty-002-acid-graphics-psychedelic',
  'STY-043':'sty-043-sound-sand-particles',
  'STY-034':'sty-034-abstract-shapes-data',
  'STY-035':'sty-035-dot-network-print-paper',
