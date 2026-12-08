@@ -1,6 +1,6 @@
 # 总索引
 
-更新：见 git log。共 54 张风格卡；已复刻 41；静态检查通过 41。
+更新：见 git log。共 54 张风格卡；已复刻 42；静态检查通过 42。
 
 | 编号 | 名字 | 复刻状态 | 入口文件 | Codex 耗时(秒) | 静态检查 |
 |---|---|---|---|---|---|
@@ -24,7 +24,7 @@
 | STY-018 | 原子朋克（Atompunk） | 已复刻 · 看图复刻（新方法） | [styles/sty-018-atompunk-retrofuturism/demo/index.html](styles/sty-018-atompunk-retrofuturism/demo/index.html) · [SKILL.md](styles/sty-018-atompunk-retrofuturism/SKILL.md) | 1040 | 通过 |
 | STY-019 | 赛博朋克（Cyber punk） | 已复刻 · 看图复刻（新方法） | [styles/sty-019-cyberpunk-neon-city/demo/index.html](styles/sty-019-cyberpunk-neon-city/demo/index.html) · [SKILL.md](styles/sty-019-cyberpunk-neon-city/SKILL.md) | 794 | 通过 |
 | STY-020 | 射线朋克（Raypunk） | 已复刻 · 看图复刻（新方法） | [styles/sty-020-raypunk-retro-scifi/demo/index.html](styles/sty-020-raypunk-retro-scifi/demo/index.html) · [SKILL.md](styles/sty-020-raypunk-retro-scifi/SKILL.md) | 466 | 通过 |
-| STY-021 | 废土朋克（Wasteland Punk） | 未做 | - | - | - |
+| STY-021 | 废土朋克（Wasteland Punk） | 已复刻 · 看图复刻（新方法） | [styles/sty-021-wasteland-punk/demo/index.html](styles/sty-021-wasteland-punk/demo/index.html) · [SKILL.md](styles/sty-021-wasteland-punk/SKILL.md) | 953 | 通过 |
 | STY-022 | 太空时代（Space Age） | 未做 | - | - | - |
 | STY-023 | 柴油朋克（Dieselpunk） | 未做 | - | - | - |
 | STY-024 | 苏联未来主义（Soviet Futurism） | 未做 | - | - | - |
