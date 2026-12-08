@@ -26,6 +26,7 @@ SLUGS={
  'STY-014':'sty-014-matrix-digital-rain',
  'STY-015':'sty-015-monumental-brutalism',
  'STY-016':'sty-016-post-apocalyptic-megalophobia',
+ 'STY-017':'sty-017-megastructure-aesthetic',
  'STY-043':'sty-043-sound-sand-particles',
  'STY-034':'sty-034-abstract-shapes-data',
  'STY-035':'sty-035-dot-network-print-paper',
