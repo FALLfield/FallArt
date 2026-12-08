@@ -20,6 +20,7 @@ SLUGS={
  'STY-008':'sty-008-thermal-imaging-heatmap',
  'STY-009':'sty-009-xray-radiography-transparency',
  'STY-010':'sty-010-dark-art-deco',
+ 'STY-011':'sty-011-dark-fantasy',
  'STY-043':'sty-043-sound-sand-particles',
  'STY-034':'sty-034-abstract-shapes-data',
  'STY-035':'sty-035-dot-network-print-paper',

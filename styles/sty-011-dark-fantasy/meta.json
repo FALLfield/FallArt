@@ -1,0 +1,30 @@
+{
+  "id": "STY-011",
+  "slug": "sty-011-dark-fantasy",
+  "title_zh": "暗黑奇幻",
+  "title_en": "Dark Fantasy",
+  "tags": {
+    "technique": ["程序化纹理", "拼贴与手绘"],
+    "use": ["开场与片头", "背景与转场"],
+    "tech": ["canvas2d"]
+  },
+  "tech": ["HTML", "CSS", "Canvas 2D", "JavaScript"],
+  "source": {
+    "label": "抖音 · 审美积累「这些艺术风格你认识吗」",
+    "url": "https://www.douyin.com/video/7710471301564020721",
+    "note": "只复刻风格，未用原素材"
+  },
+  "preview": "example.png",
+  "thumb": "thumb.webp",
+  "entry": "demo/index.html",
+  "interactive": false,
+  "needs_mic": false,
+  "license": "MIT",
+  "license_note": "MIT 仅指本仓库复刻代码；原作版权归原作者，未使用原作素材",
+  "date": "2026-12-09",
+  "published": false,
+  "duration_sec": 14,
+  "shot_times": [0.7, 6.7, 12.6],
+  "representative_time": 6.7,
+  "review": "ref"
+}
