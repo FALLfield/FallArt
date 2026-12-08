@@ -1,6 +1,6 @@
 # 总索引
 
-更新：见 git log。共 54 张风格卡；已复刻 52；静态检查通过 52。
+更新：见 git log。共 54 张风格卡；已复刻 53；静态检查通过 53。
 
 | 编号 | 名字 | 复刻状态 | 入口文件 | Codex 耗时(秒) | 静态检查 |
 |---|---|---|---|---|---|
@@ -35,7 +35,7 @@
 | STY-029 | 泳池核（Poolcore） | 已复刻 · 看图复刻（新方法） | [styles/sty-029-poolcore-liminal/demo/index.html](styles/sty-029-poolcore-liminal/demo/index.html) · [SKILL.md](styles/sty-029-poolcore-liminal/SKILL.md) | 924 | 通过 |
 | STY-030 | 天使核（Angelcore） | 已复刻 · 看图复刻（新方法） | [styles/sty-030-angelcore-ethereal/demo/index.html](styles/sty-030-angelcore-ethereal/demo/index.html) · [SKILL.md](styles/sty-030-angelcore-ethereal/SKILL.md) | 669 | 通过 |
 | STY-031 | 童话核（Fairytalecore） | 已复刻 · 看图复刻（新方法） | [styles/sty-031-fairytalecore/demo/index.html](styles/sty-031-fairytalecore/demo/index.html) · [SKILL.md](styles/sty-031-fairytalecore/SKILL.md) | 886 | 通过 |
-| STY-032 | 怪核（Weirdcore） | 未做 | - | - | - |
+| STY-032 | 怪核（Weirdcore） | 已复刻 · 看图复刻（新方法） | [styles/sty-032-weirdcore-surreal/demo/index.html](styles/sty-032-weirdcore-surreal/demo/index.html) · [SKILL.md](styles/sty-032-weirdcore-surreal/SKILL.md) | 863 | 通过 |
 | STY-033 | 梦核（Dreamcore） | 未做 | - | - | - |
 | STY-034 | 抽象形状讲数据（illo × Everpure × Bloomberg TV） | 已复刻 · v1：文字描述复刻，待出看图更新版 | [styles/sty-034-abstract-shapes-data/demo/index.html](styles/sty-034-abstract-shapes-data/demo/index.html) · [SKILL.md](styles/sty-034-abstract-shapes-data/SKILL.md) | 536 | 通过 |
 | STY-035 | 点阵网络配打印纸颗粒（Introducing Index by Parallel） | 已复刻 · v1：文字描述复刻，待出看图更新版 | [styles/sty-035-dot-network-print-paper/demo/index.html](styles/sty-035-dot-network-print-paper/demo/index.html) · [SKILL.md](styles/sty-035-dot-network-print-paper/SKILL.md) | 665 | 通过 |

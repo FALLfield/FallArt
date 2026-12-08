@@ -41,6 +41,7 @@ SLUGS={
  'STY-029':'sty-029-poolcore-liminal',
  'STY-030':'sty-030-angelcore-ethereal',
  'STY-031':'sty-031-fairytalecore',
+ 'STY-032':'sty-032-weirdcore-surreal',
  'STY-043':'sty-043-sound-sand-particles',
  'STY-034':'sty-034-abstract-shapes-data',
  'STY-035':'sty-035-dot-network-print-paper',
