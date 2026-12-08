@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en" data-reduced-motion-t="6.8">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#062936">
+  <title>Agent workflow study</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="stage" aria-label="Animated agent workflow, from signal intake through routing to resolution">
+    <canvas id="scene" width="720" height="1280" aria-hidden="true"></canvas>
+    <header class="mast">
+      <span class="eyebrow">Agent workflow</span>
+      <span class="phase"><i aria-hidden="true"></i>Phase <b id="phase-number">01</b><span class="slash">/</span>03</span>
+    </header>
+    <section class="story" aria-label="Current phase">
+      <h1><span id="title-a">Signal</span><br><span id="title-b">intake</span><span class="period">.</span></h1>
+      <p id="caption">Collect incoming signals into one packet.</p>
+    </section>
+    <footer class="sequence">
+      <div class="readout"><span class="eyebrow">Execution path</span><span class="clock"><b id="time">00.0</b> / 13.6 s</span></div>
+      <div class="path">
+        <span class="step" aria-current="step"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 8 9-4 9 4-9 4z M3 12l9 4 9-4 M3 16l9 4 9-4"/></svg>Intake</span>
+        <i class="arrow" aria-hidden="true"></i>
+        <span class="step"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h5c4 0 3-7 7-7h4m-4-3 4 3-4 3 M9 12c4 0 3 7 7 7h4m-4-3 4 3-4 3"/></svg>Route</span>
+        <i class="arrow" aria-hidden="true"></i>
+        <span class="step"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><path d="m7.5 12 3 3 6-6"/></svg>Resolve</span>
+      </div>
+      <div class="track" aria-hidden="true"><i id="progress"></i></div>
+    </footer>
+  </main>
+  <script src="seek.js"></script>
+  <script src="motion.js"></script>
+  <script src="materials.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

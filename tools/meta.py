@@ -22,6 +22,7 @@ SLUGS={
  'STY-042':'sty-042-specimen-card-neon-monster',
  'STY-044':'sty-044-exploded-teardown-cool-macro',
  'STY-045':'sty-045-lorem-ipsum-rap-kinetic-type',
+ 'STY-046':'sty-046-3d-icons-2d-ui-ai-platform',
 }
 REQUIRED=['id','slug','title_zh','source.url','preview','entry','published']
 SHOT=os.path.join(os.path.dirname(os.path.abspath(__file__)),'shot.sh')
