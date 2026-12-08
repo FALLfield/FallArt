@@ -19,6 +19,7 @@ SLUGS={
  'STY-039':'sty-039-letter-in-scene-match-cut',
  'STY-040':'sty-040-rounded-shapes-figures-name-cards',
  'STY-041':'sty-041-organic-growth-sculpture',
+ 'STY-042':'sty-042-specimen-card-neon-monster',
 }
 REQUIRED=['id','slug','title_zh','source.url','preview','entry','published']
 SHOT=os.path.join(os.path.dirname(os.path.abspath(__file__)),'shot.sh')
@@ -61,7 +62,7 @@ def gallery(src,dst,size):
     else: canvas.save(dst)
 
 def _font(size):
-    for c in ['/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf','/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf']:
+    for c in ['/System/Library/Fonts/Supplemental/Arial Bold.ttf','/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf','/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf']:
         if os.path.exists(c): return ImageFont.truetype(c,size)
     return ImageFont.load_default()
 
