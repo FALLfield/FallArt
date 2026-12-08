@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="zh-CN" data-reduced-motion-t="6.75">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#131517">
+  <title>参数化曲面习作</title>
+  <style>
+    * { box-sizing: border-box; }
+    html, body { margin: 0; height: 100%; overflow: hidden; }
+    body { display: grid; place-items: center; background: #131517; }
+    main { width: min(100vw, 56.25vh); width: min(100vw, 56.25dvh); aspect-ratio: 9 / 16; }
+    canvas { display: block; width: 100%; height: 100%; background: #282728; }
+  </style>
+</head>
+<body>
+  <main aria-label="参数化几何动态习作">
+    <canvas id="stage" role="img" aria-label="冷银窗格包围暖光中庭，镜头切过蓝天下的金色折片，最后沿陶土色肋片构成的拱形转动。"></canvas>
+  </main>
+  <script src="seek.js"></script>
+  <script src="motion.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

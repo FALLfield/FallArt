@@ -1,0 +1,47 @@
+{
+  "id": "STY-007",
+  "slug": "sty-007-parametric-computational-design",
+  "title_zh": "参数化设计",
+  "title_en": "Parametricism and Computational Design",
+  "tags": {
+    "technique": [
+      "轴测与几何体",
+      "程序化纹理"
+    ],
+    "use": [
+      "讲 AI 原理",
+      "背景与转场"
+    ],
+    "tech": [
+      "webgl"
+    ]
+  },
+  "tech": [
+    "HTML",
+    "CSS",
+    "JavaScript",
+    "WebGL"
+  ],
+  "source": {
+    "label": "审美积累 Ep12 · 参数化设计",
+    "url": "https://www.douyin.com/video/7713154378785426722",
+    "note": "只复刻风格，未用原素材"
+  },
+  "preview": "example.png",
+  "thumb": "thumb.webp",
+  "entry": "demo/index.html",
+  "interactive": false,
+  "needs_mic": false,
+  "license": "MIT",
+  "license_note": "MIT 仅指本仓库复刻代码；原作版权归原作者，未使用原作素材",
+  "date": "2026-12-09",
+  "published": false,
+  "duration_sec": 13.5,
+  "shot_times": [
+    0.675,
+    6.75,
+    12.15
+  ],
+  "representative_time": 6.75,
+  "review": "ref"
+}
