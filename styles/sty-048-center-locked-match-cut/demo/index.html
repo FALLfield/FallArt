@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="zh-Hans" data-reduced-motion-t="6.25">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#080909">
+  <title>中心匹配剪辑</title>
+  <style>
+    * { box-sizing: border-box }
+    html, body { width: 100%; height: 100%; margin: 0; overflow: hidden; background: #080909 }
+    body { display: grid; place-items: center }
+    main { width: min(100vw, 56.25vh); aspect-ratio: 9 / 16 }
+    canvas { display: block; width: 100%; height: 100% }
+    @supports (height: 100dvh) { main { width: min(100vw, 56.25dvh) } }
+  </style>
+</head>
+<body>
+  <main aria-label="三个镜头的中心匹配剪辑"><canvas aria-label="丝线木偶、天井中的机械光圈与穿过赤尘的无人舱"></canvas></main>
+  <script src="seek.js"></script>
+  <script src="motion.js"></script>
+  <script src="software.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

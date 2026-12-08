@@ -1,6 +1,6 @@
 # 总索引
 
-更新：见 git log。共 54 张风格卡；已复刻 14；静态检查通过 14。
+更新：见 git log。共 54 张风格卡；已复刻 15；静态检查通过 15。
 
 | 编号 | 名字 | 复刻状态 | 入口文件 | Codex 耗时(秒) | 静态检查 |
 |---|---|---|---|---|---|
@@ -51,7 +51,7 @@
 | STY-045 | AI 全流程做的占位文字说唱 MV（F&C ai Lab「Lorem Ipsum Rap」） | 已复刻 · 看图复刻（新方法） | [styles/sty-045-lorem-ipsum-rap-kinetic-type/demo/index.html](styles/sty-045-lorem-ipsum-rap-kinetic-type/demo/index.html) · [SKILL.md](styles/sty-045-lorem-ipsum-rap-kinetic-type/SKILL.md) | 805 | 通过 |
 | STY-046 | 3D 图标加 2D 界面讲 AI 产品（NotReal × ServiceNow AI Platform 系列片） | 已复刻 · 看图复刻（新方法） | [styles/sty-046-3d-icons-2d-ui-ai-platform/demo/index.html](styles/sty-046-3d-icons-2d-ui-ai-platform/demo/index.html) · [SKILL.md](styles/sty-046-3d-icons-2d-ui-ai-platform/SKILL.md) | 705 | 通过 |
 | STY-047 | 深海里的粒子怪群讲看不见的威胁（Trizz × Oylo） | 已复刻 · 看图复刻（新方法） | [styles/sty-047-deep-sea-particle-swarm-threat/demo/index.html](styles/sty-047-deep-sea-particle-swarm-threat/demo/index.html) · [SKILL.md](styles/sty-047-deep-sea-particle-swarm-threat/SKILL.md) | 516 | 通过 |
-| STY-048 | 死守画面中心的连续匹配剪（Strings Cut） | 未做 | - | - | - |
+| STY-048 | 死守画面中心的连续匹配剪（Strings Cut） | 已复刻 · 看图复刻（新方法） | [styles/sty-048-center-locked-match-cut/demo/index.html](styles/sty-048-center-locked-match-cut/demo/index.html) · [SKILL.md](styles/sty-048-center-locked-match-cut/SKILL.md) | 953 | 通过 |
 | STY-049 | 表现主义笔刷叠在 3D 角色世界上（Art&Graft《What Is Dyslexia?》） | 未做 | - | - | - |
 | STY-050 | 手绘街头招牌加理发店装饰风的极繁动画（Studio Moebius × House of Malhotra） | 未做 | - | - | - |
 | STY-051 | 闪光图标做成会躲的影子 AI 代理，被光束抓住（Scholar × Okta） | 未做 | - | - | - |
