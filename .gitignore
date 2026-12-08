@@ -1,0 +1,6 @@
+*.mp4
+*.mov
+*.webm
+node_modules/
+__pycache__/
+refs/

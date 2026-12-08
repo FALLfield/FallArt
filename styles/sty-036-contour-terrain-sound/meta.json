@@ -1,0 +1,41 @@
+{
+  "id": "STY-036",
+  "slug": "sty-036-contour-terrain-sound",
+  "title_zh": "等高线地形加声音驱动",
+  "title_en": "Sound-driven contour terrain",
+  "tech": [
+    "HTML",
+    "CSS",
+    "SVG",
+    "Canvas 2D",
+    "JavaScript"
+  ],
+  "source": {
+    "label": "Spotify Wrapped 2026 视觉设计（Spotify Newsroom）",
+    "url": "https://newsroom.spotify.com/2026-12-02/2026-wrapped-user-experience/",
+    "note": "只复刻风格，未用原素材"
+  },
+  "preview": "example.png",
+  "thumb": "thumb.webp",
+  "entry": "demo/index.html",
+  "interactive": false,
+  "needs_mic": false,
+  "license": "MIT",
+  "license_note": "MIT 仅指本仓库复刻代码；原作版权归原作者，未使用原作素材",
+  "date": "2026-12-08",
+  "published": false,
+  "duration_sec": 12,
+  "tags": {
+    "technique": [
+      "等高线与地形",
+      "声音可视化"
+    ],
+    "use": [
+      "讲数据"
+    ],
+    "tech": [
+      "canvas2d"
+    ]
+  },
+  "review": "v1"
+}

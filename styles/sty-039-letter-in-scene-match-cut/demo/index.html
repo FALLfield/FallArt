@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="zh-CN" data-reduced-motion-t="1.5">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>字形运动习作 · C</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="seek.js"></script>
+  <script src="motion.js"></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <main class="sheet" aria-label="三个镜头的字形运动习作">
+    <div class="crop c1" aria-hidden="true"></div><div class="crop c2" aria-hidden="true"></div>
+    <div class="crop c3" aria-hidden="true"></div><div class="crop c4" aria-hidden="true"></div>
+    <header class="mast">
+      <div class="mast-name"><i class="register" aria-hidden="true"></i> MOTION STUDY</div>
+      <span class="folio">SERIES <b>/</b> C</span>
+    </header>
+    <div class="image-well">
+      <canvas id="picture" width="810" height="1206" role="img" aria-label="原创版画风景，大字母 C 位于运动载具身后"></canvas>
+    </div>
+    <footer>
+      <div class="caption">
+        <div class="caption-text"><p>SEQUENCE</p><h1>Scene <span id="number">01</span></h1></div>
+        <nav class="contact" aria-label="跳转镜头">
+          <button type="button" data-shot="0" aria-label="镜头 01，蒸汽机车" aria-current="true"><canvas width="160" height="100" aria-hidden="true"></canvas></button>
+          <button type="button" data-shot="1" aria-label="镜头 02，渡轮"><canvas width="160" height="100" aria-hidden="true"></canvas></button>
+          <button type="button" data-shot="2" aria-label="镜头 03，螺旋桨飞机"><canvas width="160" height="100" aria-hidden="true"></canvas></button>
+        </nav>
+      </div>
+      <div class="transport">
+        <button id="play" type="button" aria-label="暂停" title="暂停"><i aria-hidden="true"></i></button>
+        <div class="ruler" role="presentation"><i id="progress"></i></div>
+        <span class="time"><span id="elapsed">00:00</span> <b>/</b> 00:12</span>
+      </div>
+    </footer>
+  </main>
+</body>
+</html>

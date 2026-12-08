@@ -1,0 +1,39 @@
+{
+  "id": "STY-040",
+  "slug": "sty-040-rounded-shapes-figures-name-cards",
+  "title_zh": "明亮圆润形状里的小人与入画名字卡",
+  "title_en": "Tiny figures and name cards inside bright rounded shapes",
+  "tags": {
+    "technique": [
+      "抽象几何与形状隐喻"
+    ],
+    "use": [
+      "开场与片头"
+    ],
+    "tech": [
+      "canvas2d"
+    ]
+  },
+  "tech": [
+    "HTML",
+    "CSS",
+    "Canvas 2D",
+    "JavaScript"
+  ],
+  "source": {
+    "label": "BUCK × NodeFest 2026 开场片（Motionographer）",
+    "url": "https://motionographer.com/quickie/buck-nodefest-opening-titles-handmade-edition-2/",
+    "note": "只复刻风格，未用原素材"
+  },
+  "preview": "example.png",
+  "thumb": "thumb.webp",
+  "entry": "demo/index.html",
+  "interactive": false,
+  "needs_mic": false,
+  "license": "MIT",
+  "license_note": "MIT 仅指本仓库复刻代码；原作版权归原作者，未使用原作素材",
+  "date": "2026-12-09",
+  "published": false,
+  "duration_sec": 12,
+  "review": "v1"
+}

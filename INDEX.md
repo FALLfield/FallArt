@@ -1,0 +1,60 @@
+# 总索引
+
+更新：见 git log。共 54 张风格卡；已复刻 8；静态检查通过 8。
+
+| 编号 | 名字 | 复刻状态 | 入口文件 | Codex 耗时(秒) | 静态检查 |
+|---|---|---|---|---|---|
+| STY-001 | 白底杂志封面 | 未做 | - | - | - |
+| STY-002 | 酸性设计（Acid Graphics, Psychedelic, Distorted Typography, Experimental Design） | 未做 | - | - | - |
+| STY-003 | 光晕美学（Aura, Glow Effect, Luminous, Ethereal, Light Bloom） | 未做 | - | - | - |
+| STY-004 | 弥散美学（Diffusion, Gradient Blur, Soft Focus, Blurred Boundaries） | 未做 | - | - | - |
+| STY-005 | 全息美学（Holographic, Iridescent, Rainbow Reflection, Prismatic, Futuristic） | 未做 | - | - | - |
+| STY-006 | 液态金属（Liquid Chrome, Metallic Fluid, Reflective Surface, 3D Rendering） | 未做 | - | - | - |
+| STY-007 | 参数化设计（Parametricism, Computational Design, Algorithmic Architecture, Generative Design） | 未做 | - | - | - |
+| STY-008 | 热成像美学（Thermal Imaging, Infrared Vision, Heat Map, False…） | 未做 | - | - | - |
+| STY-009 | X光（X-Ray Photography, Radiography, Transparency, Internal Structur…） | 未做 | - | - | - |
+| STY-010 | 暗黑装饰艺术（Dark Art Deco） | 未做 | - | - | - |
+| STY-011 | 暗黑奇幻（Dark Fantasy） | 未做 | - | - | - |
+| STY-012 | 沙丘美学（Dune） | 未做 | - | - | - |
+| STY-013 | 高维美学（High-Dimensional Aesthetic） | 未做 | - | - | - |
+| STY-014 | 矩阵美学（Matrix） | 未做 | - | - | - |
+| STY-015 | 纪念碑式粗野主义（Monumental Brutalism） | 未做 | - | - | - |
+| STY-016 | 末日巨物恐惧（Post-Apocalyptic Megalophobia） | 未做 | - | - | - |
+| STY-017 | 巨构美学（Megastructure Aesthetic） | 未做 | - | - | - |
+| STY-018 | 原子朋克（Atompunk） | 未做 | - | - | - |
+| STY-019 | 赛博朋克（Cyber punk） | 未做 | - | - | - |
+| STY-020 | 射线朋克（Raypunk） | 未做 | - | - | - |
+| STY-021 | 废土朋克（Wasteland Punk） | 未做 | - | - | - |
+| STY-022 | 太空时代（Space Age） | 未做 | - | - | - |
+| STY-023 | 柴油朋克（Dieselpunk） | 未做 | - | - | - |
+| STY-024 | 苏联未来主义（Soviet Futurism） | 未做 | - | - | - |
+| STY-025 | 蒸汽朋克（Steampunk） | 未做 | - | - | - |
+| STY-026 | 荒原核（Wastelandcore） | 未做 | - | - | - |
+| STY-027 | 后室核（Backroomcore） | 未做 | - | - | - |
+| STY-028 | 混凝土核（Concretecore） | 未做 | - | - | - |
+| STY-029 | 泳池核（Poolcore） | 未做 | - | - | - |
+| STY-030 | 天使核（Angelcore） | 未做 | - | - | - |
+| STY-031 | 童话核（Fairytalecore） | 未做 | - | - | - |
+| STY-032 | 怪核（Weirdcore） | 未做 | - | - | - |
+| STY-033 | 梦核（Dreamcore） | 未做 | - | - | - |
+| STY-034 | 抽象形状讲数据（illo × Everpure × Bloomberg TV） | 已复刻 · v1：文字描述复刻，待出看图更新版 | [styles/sty-034-abstract-shapes-data/demo/index.html](styles/sty-034-abstract-shapes-data/demo/index.html) · [SKILL.md](styles/sty-034-abstract-shapes-data/SKILL.md) | 536 | 通过 |
+| STY-035 | 点阵网络配打印纸颗粒（Introducing Index by Parallel） | 已复刻 · v1：文字描述复刻，待出看图更新版 | [styles/sty-035-dot-network-print-paper/demo/index.html](styles/sty-035-dot-network-print-paper/demo/index.html) · [SKILL.md](styles/sty-035-dot-network-print-paper/SKILL.md) | 665 | 通过 |
+| STY-036 | 等高线地形加声音驱动（Spotify Wrapped 2026） | 已复刻 · v1：文字描述复刻，待出看图更新版 | [styles/sty-036-contour-terrain-sound/demo/index.html](styles/sty-036-contour-terrain-sound/demo/index.html) · [SKILL.md](styles/sty-036-contour-terrain-sound/SKILL.md) | 642 | 通过 |
+| STY-037 | 噪声域扭曲的有机纹理（Inigo Quilez · Domain Warping） | 已复刻 · v1：文字描述复刻，待出看图更新版 | [styles/sty-037-domain-warp-organic-texture/demo/index.html](styles/sty-037-domain-warp-organic-texture/demo/index.html) · [SKILL.md](styles/sty-037-domain-warp-organic-texture/SKILL.md) | 643 | 通过 |
+| STY-038 | 光学抽象：从混沌流体收束到几何（FutureDeluxe × Lovable） | 已复刻 · v1：文字描述复刻，待出看图更新版 | [styles/sty-038-optical-abstraction-chaos-to-geometry/demo/index.html](styles/sty-038-optical-abstraction-chaos-to-geometry/demo/index.html) · [SKILL.md](styles/sty-038-optical-abstraction-chaos-to-geometry/SKILL.md) | 1291 | 通过 |
+| STY-039 | 字母嵌进画面加动作匹配剪（MAMMAL × TCM「Sequential Momentum」） | 已复刻 · v1：文字描述复刻，待出看图更新版 | [styles/sty-039-letter-in-scene-match-cut/demo/index.html](styles/sty-039-letter-in-scene-match-cut/demo/index.html) · [SKILL.md](styles/sty-039-letter-in-scene-match-cut/SKILL.md) | 780 | 通过 |
+| STY-040 | 明亮圆润形状里的小人与入画名字卡（BUCK × NodeFest 2026） | 已复刻 · v1：文字描述复刻，待出看图更新版 | [styles/sty-040-rounded-shapes-figures-name-cards/demo/index.html](styles/sty-040-rounded-shapes-figures-name-cards/demo/index.html) · [SKILL.md](styles/sty-040-rounded-shapes-figures-name-cards/SKILL.md) | 827 | 通过 |
+| STY-041 | 远看一体、近看千物的程序化生长雕塑（Danil Krivoruchko「Organic Growth: Borrowed Matter」） | 未做 | - | - | - |
+| STY-042 | 标本卡开场加霓虹怪物（Zehao (Tara) Hou「The 70 Deadly Sins of the 21st Century」） | 未做 | - | - | - |
+| STY-043 | 声音可视化加实拍土砂与粒子（Plains Of Yonder「The Rings of Power」第 3 季片头） | 已复刻 · v1：文字描述复刻，待出看图更新版 | [styles/sty-043-sound-sand-particles/demo/index.html](styles/sty-043-sound-sand-particles/demo/index.html) · [SKILL.md](styles/sty-043-sound-sand-particles/SKILL.md) | 680 | 通过 |
+| STY-044 | 拆机爆炸图加冷色微距（Visual Tense「iPhone 17 Pro」个人 R&D 片） | 未做 | - | - | - |
+| STY-045 | AI 全流程做的占位文字说唱 MV（F&C ai Lab「Lorem Ipsum Rap」） | 未做 | - | - | - |
+| STY-046 | 3D 图标加 2D 界面讲 AI 产品（NotReal × ServiceNow AI Platform 系列片） | 未做 | - | - | - |
+| STY-047 | 深海里的粒子怪群讲看不见的威胁（Trizz × Oylo） | 未做 | - | - | - |
+| STY-048 | 死守画面中心的连续匹配剪（Strings Cut） | 未做 | - | - | - |
+| STY-049 | 表现主义笔刷叠在 3D 角色世界上（Art&Graft《What Is Dyslexia?》） | 未做 | - | - | - |
+| STY-050 | 手绘街头招牌加理发店装饰风的极繁动画（Studio Moebius × House of Malhotra） | 未做 | - | - | - |
+| STY-051 | 闪光图标做成会躲的影子 AI 代理，被光束抓住（Scholar × Okta） | 未做 | - | - | - |
+| STY-052 | 维多利亚笔记本拼贴讲布尔逻辑（Artful Being × BBC Ideas） | 未做 | - | - | - |
+| STY-053 | 冻结在同一秒的油画城市，滚动推镜穿行（What the Rain Saw） | 未做 | - | - | - |
+| STY-054 | 光泽 3D 头像自由落体，四周无限滚动作品画廊（6G Studio 作品集） | 未做 | - | - | - |
