@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="zh-CN" data-reduced-motion-t="6.75">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#171817">
+  <title>荒漠习作</title>
+  <style>
+    * { box-sizing: border-box }
+    html, body { margin: 0; width: 100%; height: 100%; overflow: hidden; background: #171817 }
+    body { display: grid; place-items: center }
+    main { width: min(100vw, 56.25vh); width: min(100vw, 56.25dvh); aspect-ratio: 9 / 16; position: relative }
+    canvas { display: block; width: 100%; height: 100%; background: #204f7b }
+    #notice { position: absolute; inset: 40% 8% auto; color: white; font: 16px system-ui; text-align: center }
+  </style>
+</head>
+<body>
+  <main aria-label="荒漠中三个无人场景的循环短片">
+    <canvas id="scene" role="img" aria-label="日光下的废巴士、木条屋和荒漠残窗"></canvas>
+    <p id="notice" hidden>此画面需要 WebGL 2。</p>
+  </main>
+  <script src="seek.js"></script>
+  <script src="motion.js"></script>
+  <script src="materials.js"></script>
+  <script src="world.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

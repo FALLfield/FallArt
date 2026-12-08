@@ -1,6 +1,6 @@
 # 总索引
 
-更新：见 git log。共 54 张风格卡；已复刻 46；静态检查通过 46。
+更新：见 git log。共 54 张风格卡；已复刻 47；静态检查通过 47。
 
 | 编号 | 名字 | 复刻状态 | 入口文件 | Codex 耗时(秒) | 静态检查 |
 |---|---|---|---|---|---|
@@ -29,7 +29,7 @@
 | STY-023 | 柴油朋克（Dieselpunk） | 已复刻 · 看图复刻（新方法） | [styles/sty-023-dieselpunk-industrial/demo/index.html](styles/sty-023-dieselpunk-industrial/demo/index.html) · [SKILL.md](styles/sty-023-dieselpunk-industrial/SKILL.md) | 768 | 通过 |
 | STY-024 | 苏联未来主义（Soviet Futurism） | 已复刻 · 看图复刻（新方法） | [styles/sty-024-soviet-futurism/demo/index.html](styles/sty-024-soviet-futurism/demo/index.html) · [SKILL.md](styles/sty-024-soviet-futurism/SKILL.md) | 743 | 通过 |
 | STY-025 | 蒸汽朋克（Steampunk） | 已复刻 · 看图复刻（新方法） | [styles/sty-025-steampunk-clockwork/demo/index.html](styles/sty-025-steampunk-clockwork/demo/index.html) · [SKILL.md](styles/sty-025-steampunk-clockwork/SKILL.md) | 875 | 通过 |
-| STY-026 | 荒原核（Wastelandcore） | 未做 | - | - | - |
+| STY-026 | 荒原核（Wastelandcore） | 已复刻 · 看图复刻（新方法） | [styles/sty-026-wastelandcore/demo/index.html](styles/sty-026-wastelandcore/demo/index.html) · [SKILL.md](styles/sty-026-wastelandcore/SKILL.md) | 1143 | 通过 |
 | STY-027 | 后室核（Backroomcore） | 未做 | - | - | - |
 | STY-028 | 混凝土核（Concretecore） | 未做 | - | - | - |
 | STY-029 | 泳池核（Poolcore） | 未做 | - | - | - |
