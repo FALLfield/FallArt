@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="zh-CN" data-reduced-motion-t="6">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="dark">
+  <title>插画习作</title>
+  <style>
+    * { box-sizing: border-box }
+    html, body { width: 100%; height: 100%; margin: 0 }
+    body { display: grid; place-items: center; overflow: hidden; background: #191d1c }
+    canvas { display: block; width: min(100vw, 56.25vh); height: auto; aspect-ratio: 9 / 16; background: #d1d5cc }
+    @supports (height: 100dvh) { canvas { width: min(100vw, 56.25dvh) } }
+  </style>
+</head>
+<body>
+  <canvas width="540" height="960" role="img" aria-label="雾中石堡渐显，穿过晴空下的蓝顶城堡和蘑菇屋，来到老树根间振翅的精灵。"></canvas>
+  <script src="seek.js"></script>
+  <script src="motion.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
