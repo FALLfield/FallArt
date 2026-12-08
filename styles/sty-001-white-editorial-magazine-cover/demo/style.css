@@ -1,0 +1,57 @@
+:root {
+  color-scheme: light;
+  --paper: #fcfbf8;
+  --roman: "Bodoni 72", Didot, Baskerville, "Times New Roman", serif;
+  --song: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", "STSong", SimSun, "PMingLiU", serif;
+}
+
+* { box-sizing: border-box; }
+html, body { margin: 0; height: 100%; }
+body { background: #e5e4e0; }
+main {
+  height: 100%;
+  height: 100dvh;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+}
+#cover {
+  display: block;
+  width: min(100vw, 56.25vh);
+  width: min(100vw, 56.25dvh);
+  height: auto;
+  background: var(--paper);
+  font-family: var(--roman);
+  fill: #000;
+  isolation: isolate;
+}
+.paper { fill: var(--paper); }
+.rule, .heavy-rule { fill: none; stroke: #141413; }
+.rule { stroke-width: 1; }
+.heavy-rule { stroke-width: 2.4; }
+.running-head, .small-caps {
+  font-family: Baskerville, Georgia, "Times New Roman", serif;
+  fill: #363633;
+  font-size: 13px;
+  letter-spacing: 1.7px;
+}
+.running-zh { font: 15px var(--song); letter-spacing: 3px; }
+.question { fill: #2c2b29; font-size: 32px; letter-spacing: 1px; }
+.question-tail { font-size: 45px; font-style: italic; letter-spacing: .1px; }
+.series-name { font: 600 30px var(--song); letter-spacing: 5px; }
+.headline { font-family: var(--song); font-weight: 700; }
+.query-mark { font-family: var(--roman); font-style: italic; }
+.figure-caption, .contents-en { font-style: italic; fill: #353532; }
+.figure-caption { font-size: 14px; letter-spacing: .4px; }
+.contents-zh { font: 600 21px var(--song); letter-spacing: 2px; }
+.contents-en { font-size: 21px; }
+.plate-index { font-size: 16px; font-style: italic; }
+.plate-name { font: 15px var(--song); letter-spacing: 1.5px; }
+.issue-name { font: 27px var(--song); letter-spacing: 3px; }
+.volume-label { font-size: 35px; font-style: italic; }
+.volume-number { font-variant-numeric: lining-nums; }
+.poster-type {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 5px;
+  letter-spacing: 1px;
+}

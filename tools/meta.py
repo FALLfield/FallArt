@@ -10,6 +10,7 @@ REPO=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 STYLES=os.path.join(REPO,'styles')
 # 目录 slug（ASCII，FallArt 约定）；新风格在此登记
 SLUGS={
+ 'STY-001':'sty-001-white-editorial-magazine-cover',
  'STY-043':'sty-043-sound-sand-particles',
  'STY-034':'sty-034-abstract-shapes-data',
  'STY-035':'sty-035-dot-network-print-paper',

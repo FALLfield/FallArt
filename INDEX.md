@@ -1,10 +1,10 @@
 # 总索引
 
-更新：见 git log。共 54 张风格卡；已复刻 21；静态检查通过 21。
+更新：见 git log。共 54 张风格卡；已复刻 22；静态检查通过 22。
 
 | 编号 | 名字 | 复刻状态 | 入口文件 | Codex 耗时(秒) | 静态检查 |
 |---|---|---|---|---|---|
-| STY-001 | 白底杂志封面 | 未做 | - | - | - |
+| STY-001 | 白底杂志封面 | 已复刻 · 看图复刻（新方法） | [styles/sty-001-white-editorial-magazine-cover/demo/index.html](styles/sty-001-white-editorial-magazine-cover/demo/index.html) · [SKILL.md](styles/sty-001-white-editorial-magazine-cover/SKILL.md) | 471 | 通过 |
 | STY-002 | 酸性设计（Acid Graphics, Psychedelic, Distorted Typography, Experimental Design） | 未做 | - | - | - |
 | STY-003 | 光晕美学（Aura, Glow Effect, Luminous, Ethereal, Light Bloom） | 未做 | - | - | - |
 | STY-004 | 弥散美学（Diffusion, Gradient Blur, Soft Focus, Blurred Boundaries） | 未做 | - | - | - |
