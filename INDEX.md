@@ -1,6 +1,6 @@
 # 总索引
 
-更新：见 git log。共 54 张风格卡；已复刻 30；静态检查通过 30。
+更新：见 git log。共 54 张风格卡；已复刻 31；静态检查通过 31。
 
 | 编号 | 名字 | 复刻状态 | 入口文件 | Codex 耗时(秒) | 静态检查 |
 |---|---|---|---|---|---|
@@ -13,7 +13,7 @@
 | STY-007 | 参数化设计（Parametricism, Computational Design, Algorithmic Architecture, Generative Design） | 已复刻 · 看图复刻（新方法） | [styles/sty-007-parametric-computational-design/demo/index.html](styles/sty-007-parametric-computational-design/demo/index.html) · [SKILL.md](styles/sty-007-parametric-computational-design/SKILL.md) | 899 | 通过 |
 | STY-008 | 热成像美学（Thermal Imaging, Infrared Vision, Heat Map, False…） | 已复刻 · 看图复刻（新方法） | [styles/sty-008-thermal-imaging-heatmap/demo/index.html](styles/sty-008-thermal-imaging-heatmap/demo/index.html) · [SKILL.md](styles/sty-008-thermal-imaging-heatmap/SKILL.md) | 645 | 通过 |
 | STY-009 | X光（X-Ray Photography, Radiography, Transparency, Internal Structur…） | 已复刻 · 看图复刻（新方法） | [styles/sty-009-xray-radiography-transparency/demo/index.html](styles/sty-009-xray-radiography-transparency/demo/index.html) · [SKILL.md](styles/sty-009-xray-radiography-transparency/SKILL.md) | 711 | 通过 |
-| STY-010 | 暗黑装饰艺术（Dark Art Deco） | 未做 | - | - | - |
+| STY-010 | 暗黑装饰艺术（Dark Art Deco） | 已复刻 · 看图复刻（新方法） | [styles/sty-010-dark-art-deco/demo/index.html](styles/sty-010-dark-art-deco/demo/index.html) · [SKILL.md](styles/sty-010-dark-art-deco/SKILL.md) | 762 | 通过 |
 | STY-011 | 暗黑奇幻（Dark Fantasy） | 未做 | - | - | - |
 | STY-012 | 沙丘美学（Dune） | 未做 | - | - | - |
 | STY-013 | 高维美学（High-Dimensional Aesthetic） | 未做 | - | - | - |
