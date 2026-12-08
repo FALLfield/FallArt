@@ -32,6 +32,7 @@ SLUGS={
  'STY-020':'sty-020-raypunk-retro-scifi',
  'STY-021':'sty-021-wasteland-punk',
  'STY-022':'sty-022-space-age-mod',
+ 'STY-023':'sty-023-dieselpunk-industrial',
  'STY-043':'sty-043-sound-sand-particles',
  'STY-034':'sty-034-abstract-shapes-data',
  'STY-035':'sty-035-dot-network-print-paper',
