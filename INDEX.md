@@ -1,6 +1,6 @@
 # 总索引
 
-更新：见 git log。共 54 张风格卡；已复刻 50；静态检查通过 50。
+更新：见 git log。共 54 张风格卡；已复刻 51；静态检查通过 51。
 
 | 编号 | 名字 | 复刻状态 | 入口文件 | Codex 耗时(秒) | 静态检查 |
 |---|---|---|---|---|---|
@@ -33,7 +33,7 @@
 | STY-027 | 后室核（Backroomcore） | 已复刻 · 看图复刻（新方法） | [styles/sty-027-backroomcore-liminal/demo/index.html](styles/sty-027-backroomcore-liminal/demo/index.html) · [SKILL.md](styles/sty-027-backroomcore-liminal/SKILL.md) | 729 | 通过 |
 | STY-028 | 混凝土核（Concretecore） | 已复刻 · 看图复刻（新方法） | [styles/sty-028-concretecore-minimal/demo/index.html](styles/sty-028-concretecore-minimal/demo/index.html) · [SKILL.md](styles/sty-028-concretecore-minimal/SKILL.md) | 1072 | 通过 |
 | STY-029 | 泳池核（Poolcore） | 已复刻 · 看图复刻（新方法） | [styles/sty-029-poolcore-liminal/demo/index.html](styles/sty-029-poolcore-liminal/demo/index.html) · [SKILL.md](styles/sty-029-poolcore-liminal/SKILL.md) | 924 | 通过 |
-| STY-030 | 天使核（Angelcore） | 未做 | - | - | - |
+| STY-030 | 天使核（Angelcore） | 已复刻 · 看图复刻（新方法） | [styles/sty-030-angelcore-ethereal/demo/index.html](styles/sty-030-angelcore-ethereal/demo/index.html) · [SKILL.md](styles/sty-030-angelcore-ethereal/SKILL.md) | 669 | 通过 |
 | STY-031 | 童话核（Fairytalecore） | 未做 | - | - | - |
 | STY-032 | 怪核（Weirdcore） | 未做 | - | - | - |
 | STY-033 | 梦核（Dreamcore） | 未做 | - | - | - |
