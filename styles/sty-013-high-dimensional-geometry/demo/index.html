@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="zh-CN" data-reduced-motion-t="6">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111715">
+  <title>几何空间动效习作</title>
+  <style>
+    * { box-sizing: border-box; }
+    html, body { width: 100%; height: 100%; margin: 0; overflow: hidden; }
+    body { display: grid; place-items: center; background: #111715; }
+    main { width: min(100vw, 56.25vh); width: min(100vw, 56.25dvh); aspect-ratio: 9 / 16; }
+    canvas { width: 100%; height: 100%; display: block; background: #06595c; }
+  </style>
+</head>
+<body>
+  <main>
+    <canvas id="stage" width="720" height="1280" role="img"
+      aria-label="紫色圆盘从青色水面升起，展开为层层瓷釉花窗，再收成绿色底上的黑白迷宫圆盘。"></canvas>
+  </main>
+  <script src="seek.js"></script>
+  <script src="motion.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

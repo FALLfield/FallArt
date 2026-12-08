@@ -1,6 +1,6 @@
 # 总索引
 
-更新：见 git log。共 54 张风格卡；已复刻 33；静态检查通过 33。
+更新：见 git log。共 54 张风格卡；已复刻 34；静态检查通过 34。
 
 | 编号 | 名字 | 复刻状态 | 入口文件 | Codex 耗时(秒) | 静态检查 |
 |---|---|---|---|---|---|
@@ -16,7 +16,7 @@
 | STY-010 | 暗黑装饰艺术（Dark Art Deco） | 已复刻 · 看图复刻（新方法） | [styles/sty-010-dark-art-deco/demo/index.html](styles/sty-010-dark-art-deco/demo/index.html) · [SKILL.md](styles/sty-010-dark-art-deco/SKILL.md) | 762 | 通过 |
 | STY-011 | 暗黑奇幻（Dark Fantasy） | 已复刻 · 看图复刻（新方法） | [styles/sty-011-dark-fantasy/demo/index.html](styles/sty-011-dark-fantasy/demo/index.html) · [SKILL.md](styles/sty-011-dark-fantasy/SKILL.md) | 819 | 通过 |
 | STY-012 | 沙丘美学（Dune） | 已复刻 · 看图复刻（新方法） | [styles/sty-012-dune-desert-monolith/demo/index.html](styles/sty-012-dune-desert-monolith/demo/index.html) · [SKILL.md](styles/sty-012-dune-desert-monolith/SKILL.md) | 779 | 通过 |
-| STY-013 | 高维美学（High-Dimensional Aesthetic） | 未做 | - | - | - |
+| STY-013 | 高维美学（High-Dimensional Aesthetic） | 已复刻 · 看图复刻（新方法） | [styles/sty-013-high-dimensional-geometry/demo/index.html](styles/sty-013-high-dimensional-geometry/demo/index.html) · [SKILL.md](styles/sty-013-high-dimensional-geometry/SKILL.md) | 828 | 通过 |
 | STY-014 | 矩阵美学（Matrix） | 未做 | - | - | - |
 | STY-015 | 纪念碑式粗野主义（Monumental Brutalism） | 未做 | - | - | - |
 | STY-016 | 末日巨物恐惧（Post-Apocalyptic Megalophobia） | 未做 | - | - | - |
