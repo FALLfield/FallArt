@@ -1,0 +1,62 @@
+* { box-sizing: border-box; }
+:root { color-scheme: light; --pink: #ff295e; --ink: #161619; }
+html, body { width: 100%; height: 100%; margin: 0; }
+body {
+  background: #202022; color: var(--ink); display: grid; place-items: center;
+  font-family: "Helvetica Neue", Arial, Helvetica, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+.stage {
+  position: relative; width: min(100vw, 56.25vh); width: min(100vw, 56.25dvh);
+  aspect-ratio: 9 / 16; background: #fff; overflow: hidden; container-type: inline-size;
+  isolation: isolate;
+}
+.mast, .heading, .transport { position: absolute; left: 5.5%; right: 5.5%; z-index: 2; }
+.mast {
+  height: 6.8%; top: 0; border-bottom: 1px solid #29292b;
+  display: flex; align-items: center; justify-content: space-between;
+}
+.studio { display: flex; align-items: center; gap: 1.45cqw; font-size: 2.45cqw; font-weight: 850; letter-spacing: -.055em; }
+.studio i { display: block; width: 1.6cqw; height: 1.6cqw; background: var(--pink); }
+.catalogue, .eyebrow, .loop-label {
+  font-size: 1.52cqw; font-weight: 750; letter-spacing: .085em;
+}
+.catalogue b { margin-left: .8cqw; }
+.heading { top: 9.4%; }
+.eyebrow { display: flex; align-items: center; gap: 1.3cqw; }
+.indexmark { width: 2.7cqw; height: 1.4cqw; background: repeating-linear-gradient(115deg, #171719 0 .4cqw, transparent .4cqw .8cqw); }
+h1 { margin: .82cqw 0 0 -.63cqw; font-size: 13.9cqw; font-weight: 730; line-height: .97; letter-spacing: -.083em; }
+h1 span { color: var(--pink); }
+#orbit-key { position: absolute; width: 13.2cqw; height: 11.6cqw; right: -.3cqw; bottom: .1cqw; }
+.chamber { position: absolute; inset: 19.5% 0 12.7%; overflow: hidden; }
+#world { width: 100%; height: 100%; display: block; }
+.register { position: absolute; top: 50%; width: 1.4cqw; height: .14cqw; background: #77797b; pointer-events: none; }
+.register::after { content: ''; position: absolute; width: .14cqw; height: 1.4cqw; top: -.63cqw; left: .63cqw; background: inherit; }
+.register.left { left: 2%; } .register.right { right: 2%; }
+.transport { bottom: 2.65%; }
+.readout, .controls, .phase { display: flex; align-items: center; }
+.readout { justify-content: space-between; padding-bottom: 2.3cqw; border-bottom: 1px solid #bdbdc0; }
+.phase { gap: 1.55cqw; }
+.pilot { width: 1.2cqw; height: 1.2cqw; border-radius: 50%; background: var(--pink); }
+#phase-count, .clock { font: 600 1.8cqw ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace; font-variant-numeric: tabular-nums; }
+#phase-count { color: #5a5a60; }
+#phase-name { font-size: 2.4cqw; letter-spacing: -.035em; }
+.loop-label { display: flex; align-items: center; gap: .9cqw; font-size: 1.46cqw; }
+.loop-label i { font: 700 2.8cqw Arial, sans-serif; }
+.controls { padding-top: 2.2cqw; gap: 2.65cqw; }
+#play { display: grid; place-items: center; border: 0; background: #18181b; color: white; width: 5.95cqw; height: 5.95cqw; border-radius: 50%; padding: 0; cursor: pointer; }
+#play span { width: 1.7cqw; height: 2cqw; border-inline: .55cqw solid currentColor; }
+#play.paused span { border: 0; background: currentColor; width: 1.8cqw; clip-path: polygon(10% 0, 100% 50%, 10% 100%); }
+.timeline { flex: 1; position: relative; height: 4.5cqw; }
+.rail, .ticks { position: absolute; left: 0; right: 0; top: 40%; }
+.rail { height: 1px; background: #cbcbce; }
+.ticks { height: 1.05cqw; background: repeating-linear-gradient(90deg,#a8a8ad 0 1px, transparent 1px 2.5%); }
+#cursor { position: absolute; width: .52cqw; height: 2.75cqw; background: var(--pink); top: 14%; transform: translateX(-50%); }
+input { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; margin: 0; cursor: pointer; }
+button:focus-visible, .timeline:focus-within { outline: 2px solid var(--pink); outline-offset: 3px; }
+.clock { font-size: 1.7cqw; color: #797980; }
+.clock b { color: var(--ink); }
+.space-grid { position: absolute; inset: 0; width: 100%; height: 100%; opacity: .62; mask-image: linear-gradient(transparent, #000 15%, #000 85%, transparent); }
+#world { position: relative; }
+#play.still { cursor: default; }
+#play.still span { width: 1.6cqw; height: 1.6cqw; clip-path: none; }

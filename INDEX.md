@@ -1,6 +1,6 @@
 # 总索引
 
-更新：见 git log。共 54 张风格卡；已复刻 20；静态检查通过 20。
+更新：见 git log。共 54 张风格卡；已复刻 21；静态检查通过 21。
 
 | 编号 | 名字 | 复刻状态 | 入口文件 | Codex 耗时(秒) | 静态检查 |
 |---|---|---|---|---|---|
@@ -57,4 +57,4 @@
 | STY-051 | 闪光图标做成会躲的影子 AI 代理，被光束抓住（Scholar × Okta） | 已复刻 · 看图复刻（新方法） | [styles/sty-051-shadow-ai-sparkle-agents-beam/demo/index.html](styles/sty-051-shadow-ai-sparkle-agents-beam/demo/index.html) · [SKILL.md](styles/sty-051-shadow-ai-sparkle-agents-beam/SKILL.md) | 855 | 通过 |
 | STY-052 | 维多利亚笔记本拼贴讲布尔逻辑（Artful Being × BBC Ideas） | 已复刻 · 看图复刻（新方法） | [styles/sty-052-victorian-notebook-collage-logic/demo/index.html](styles/sty-052-victorian-notebook-collage-logic/demo/index.html) · [SKILL.md](styles/sty-052-victorian-notebook-collage-logic/SKILL.md) | 735 | 通过 |
 | STY-053 | 冻结在同一秒的油画城市，滚动推镜穿行（What the Rain Saw） | 已复刻 · 看图复刻（新方法） | [styles/sty-053-frozen-oil-city-dolly/demo/index.html](styles/sty-053-frozen-oil-city-dolly/demo/index.html) · [SKILL.md](styles/sty-053-frozen-oil-city-dolly/SKILL.md) | 941 | 通过 |
-| STY-054 | 光泽 3D 头像自由落体，四周无限滚动作品画廊（6G Studio 作品集） | 未做 | - | - | - |
+| STY-054 | 光泽 3D 头像自由落体，四周无限滚动作品画廊（6G Studio 作品集） | 已复刻 · 看图复刻（新方法） | [styles/sty-054-freefall-helix-gallery/demo/index.html](styles/sty-054-freefall-helix-gallery/demo/index.html) · [SKILL.md](styles/sty-054-freefall-helix-gallery/SKILL.md) | 849 | 通过 |

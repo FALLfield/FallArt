@@ -30,6 +30,7 @@ SLUGS={
  'STY-051':'sty-051-shadow-ai-sparkle-agents-beam',
  'STY-052':'sty-052-victorian-notebook-collage-logic',
  'STY-053':'sty-053-frozen-oil-city-dolly',
+ 'STY-054':'sty-054-freefall-helix-gallery',
 }
 REQUIRED=['id','slug','title_zh','source.url','preview','entry','published']
 SHOT=os.path.join(os.path.dirname(os.path.abspath(__file__)),'shot.sh')

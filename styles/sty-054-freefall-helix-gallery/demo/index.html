@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en" data-reduced-motion-t="6">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#1e1e20">
+  <title>Free fall · Nullfold Studio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="stage" aria-label="Free fall, a looping mechanical figure study">
+    <header class="mast">
+      <span class="studio"><i aria-hidden="true"></i>NULLFOLD STUDIO</span>
+      <span class="catalogue">MOTION ARCHIVE <b>/ 054</b></span>
+    </header>
+    <section class="heading" aria-label="Study title">
+      <div class="eyebrow"><span class="indexmark" aria-hidden="true"></span>KINETIC FIGURE STUDY</div>
+      <h1>Free fall<span>.</span></h1>
+      <canvas id="orbit-key" width="154" height="136" aria-hidden="true"></canvas>
+    </section>
+    <div class="chamber">
+      <canvas id="world" role="img" aria-label="A graphite mechanical collectible with rose lacquer boots falling through a spiral of abstract prints."></canvas>
+      <i class="register left"></i><i class="register right"></i>
+    </div>
+    <footer class="transport">
+      <div class="readout">
+        <div class="phase"><span class="pilot"></span><span id="phase-count">01 / 03</span><b id="phase-name">Suspension</b></div>
+        <span class="loop-label"><i aria-hidden="true">↻</i> CONTINUOUS LOOP</span>
+      </div>
+      <div class="controls">
+        <button id="play" type="button" aria-label="Pause" title="Pause"><span aria-hidden="true"></span></button>
+        <label class="timeline" aria-label="Timeline"><span class="rail"></span><span class="ticks"></span><span id="cursor"></span><input id="scrub" type="range" min="0" max="12" step=".001" value="0" aria-label="Time in seconds"></label>
+        <span class="clock"><b id="clock">00:00</b> / 00:12</span>
+      </div>
+    </footer>
+    <noscript>JavaScript is required to play this study.</noscript>
+  </main>
+  <script src="seek.js"></script>
+  <script src="motion.js"></script>
+  <script src="prints.js"></script>
+  <script src="engine.js"></script>
+  <script src="figure.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
