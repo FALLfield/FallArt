@@ -1,0 +1,20 @@
+* { box-sizing: border-box; }
+html, body { height: 100%; margin: 0; }
+body {
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+  background: #d7d1c2;
+  background: radial-gradient(ellipse at 48% 40%, #ebe6d9 5%, #d3cdbe 100%);
+}
+main {
+  width: min(100vw, 56.25vh);
+  aspect-ratio: 9 / 16;
+  overflow: hidden;
+  background: #f1ebdb;
+  box-shadow: 0 3px 21px #4b402627;
+}
+@supports (height: 100dvh) {
+  main { width: min(100vw, 56.25dvh); }
+}
+canvas { width: 100%; height: 100%; display: block; }

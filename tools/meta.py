@@ -28,6 +28,7 @@ SLUGS={
  'STY-049':'sty-049-expressionist-brush-3d-world',
  'STY-050':'sty-050-handpainted-street-sign-maximalist',
  'STY-051':'sty-051-shadow-ai-sparkle-agents-beam',
+ 'STY-052':'sty-052-victorian-notebook-collage-logic',
 }
 REQUIRED=['id','slug','title_zh','source.url','preview','entry','published']
 SHOT=os.path.join(os.path.dirname(os.path.abspath(__file__)),'shot.sh')

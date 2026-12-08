@@ -1,0 +1,46 @@
+{
+  "id": "STY-052",
+  "slug": "sty-052-victorian-notebook-collage-logic",
+  "title_zh": "维多利亚笔记本里的布尔与门",
+  "title_en": "The AND Gate in a Victorian Notebook",
+  "tags": {
+    "technique": [
+      "拼贴与手绘",
+      "程序化纹理"
+    ],
+    "use": [
+      "讲 AI 原理"
+    ],
+    "tech": [
+      "canvas2d"
+    ]
+  },
+  "tech": [
+    "HTML",
+    "CSS",
+    "Canvas 2D",
+    "JavaScript"
+  ],
+  "source": {
+    "label": "Artful Being × BBC Ideas · Motionographer",
+    "url": "https://motionographer.com/news/artful-being-bbc-ideas-boolean-logic-george-mary-boole/",
+    "note": "只复刻风格，未用原素材"
+  },
+  "preview": "example.png",
+  "thumb": "thumb.webp",
+  "entry": "demo/index.html",
+  "interactive": false,
+  "needs_mic": false,
+  "license": "MIT",
+  "license_note": "MIT 仅指本仓库复刻代码；原作版权归原作者，未使用原作素材",
+  "date": "2026-12-09",
+  "published": false,
+  "duration_sec": 14,
+  "shot_times": [
+    0.7,
+    7,
+    11.5
+  ],
+  "representative_time": 11.5,
+  "review": "ref"
+}
