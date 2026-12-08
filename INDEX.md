@@ -1,6 +1,6 @@
 # 总索引
 
-更新：见 git log。共 54 张风格卡；已复刻 10；静态检查通过 10。
+更新：见 git log。共 54 张风格卡；已复刻 11；静态检查通过 11。
 
 | 编号 | 名字 | 复刻状态 | 入口文件 | Codex 耗时(秒) | 静态检查 |
 |---|---|---|---|---|---|
@@ -47,7 +47,7 @@
 | STY-041 | 远看一体、近看千物的程序化生长雕塑（Danil Krivoruchko「Organic Growth: Borrowed Matter」） | 已复刻 · 看图复刻（新方法） | [styles/sty-041-organic-growth-sculpture/demo/index.html](styles/sty-041-organic-growth-sculpture/demo/index.html) · [SKILL.md](styles/sty-041-organic-growth-sculpture/SKILL.md) | 1435 | 通过 |
 | STY-042 | 标本卡开场加霓虹怪物（Zehao (Tara) Hou「The 70 Deadly Sins of the 21st Century」） | 已复刻 · 看图复刻（新方法） | [styles/sty-042-specimen-card-neon-monster/demo/index.html](styles/sty-042-specimen-card-neon-monster/demo/index.html) · [SKILL.md](styles/sty-042-specimen-card-neon-monster/SKILL.md) | 680 | 通过 |
 | STY-043 | 声音可视化加实拍土砂与粒子（Plains Of Yonder「The Rings of Power」第 3 季片头） | 已复刻 · v1：文字描述复刻，待出看图更新版 | [styles/sty-043-sound-sand-particles/demo/index.html](styles/sty-043-sound-sand-particles/demo/index.html) · [SKILL.md](styles/sty-043-sound-sand-particles/SKILL.md) | 680 | 通过 |
-| STY-044 | 拆机爆炸图加冷色微距（Visual Tense「iPhone 17 Pro」个人 R&D 片） | 未做 | - | - | - |
+| STY-044 | 拆机爆炸图加冷色微距（Visual Tense「iPhone 17 Pro」个人 R&D 片） | 已复刻 · 看图复刻（新方法） | [styles/sty-044-exploded-teardown-cool-macro/demo/index.html](styles/sty-044-exploded-teardown-cool-macro/demo/index.html) · [SKILL.md](styles/sty-044-exploded-teardown-cool-macro/SKILL.md) | 840 | 通过 |
 | STY-045 | AI 全流程做的占位文字说唱 MV（F&C ai Lab「Lorem Ipsum Rap」） | 未做 | - | - | - |
 | STY-046 | 3D 图标加 2D 界面讲 AI 产品（NotReal × ServiceNow AI Platform 系列片） | 未做 | - | - | - |
 | STY-047 | 深海里的粒子怪群讲看不见的威胁（Trizz × Oylo） | 未做 | - | - | - |

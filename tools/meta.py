@@ -20,6 +20,7 @@ SLUGS={
  'STY-040':'sty-040-rounded-shapes-figures-name-cards',
  'STY-041':'sty-041-organic-growth-sculpture',
  'STY-042':'sty-042-specimen-card-neon-monster',
+ 'STY-044':'sty-044-exploded-teardown-cool-macro',
 }
 REQUIRED=['id','slug','title_zh','source.url','preview','entry','published']
 SHOT=os.path.join(os.path.dirname(os.path.abspath(__file__)),'shot.sh')
