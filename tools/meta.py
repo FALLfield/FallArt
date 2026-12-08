@@ -25,6 +25,7 @@ SLUGS={
  'STY-046':'sty-046-3d-icons-2d-ui-ai-platform',
  'STY-047':'sty-047-deep-sea-particle-swarm-threat',
  'STY-048':'sty-048-center-locked-match-cut',
+ 'STY-049':'sty-049-expressionist-brush-3d-world',
 }
 REQUIRED=['id','slug','title_zh','source.url','preview','entry','published']
 SHOT=os.path.join(os.path.dirname(os.path.abspath(__file__)),'shot.sh')

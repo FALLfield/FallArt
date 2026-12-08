@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="zh-CN" data-reduced-motion-t="6.4">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101016">
+  <title>星盘校准习作</title>
+  <style>
+    * { box-sizing: border-box }
+    html, body { width: 100%; height: 100%; margin: 0 }
+    body { display: grid; place-items: center; overflow: hidden; background: #101016 }
+    canvas { display: block; filter: saturate(1.22) contrast(1.14); width: min(100vw, 56.25vh); height: min(100vh, 177.777778vw) }
+    @supports (height: 100dvh) {
+      canvas { width: min(100vw, 56.25dvh); height: min(100dvh, 177.777778vw) }
+    }
+  </style>
+  <script src="seek.js"></script>
+  <script src="motion.js"></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <canvas id="scene" width="1080" height="1920" role="img" aria-label="夜间观测室。红褐短发的仪器学徒用手转动黄铜星盘，眯眼对准星光，旋紧轴销，抬头核对夜空。"></canvas>
+</body>
+</html>
