@@ -1,6 +1,6 @@
 # 总索引
 
-更新：见 git log。共 54 张风格卡；已复刻 36；静态检查通过 36。
+更新：见 git log。共 54 张风格卡；已复刻 37；静态检查通过 37。
 
 | 编号 | 名字 | 复刻状态 | 入口文件 | Codex 耗时(秒) | 静态检查 |
 |---|---|---|---|---|---|
@@ -19,7 +19,7 @@
 | STY-013 | 高维美学（High-Dimensional Aesthetic） | 已复刻 · 看图复刻（新方法） | [styles/sty-013-high-dimensional-geometry/demo/index.html](styles/sty-013-high-dimensional-geometry/demo/index.html) · [SKILL.md](styles/sty-013-high-dimensional-geometry/SKILL.md) | 828 | 通过 |
 | STY-014 | 矩阵美学（Matrix） | 已复刻 · 看图复刻（新方法） | [styles/sty-014-matrix-digital-rain/demo/index.html](styles/sty-014-matrix-digital-rain/demo/index.html) · [SKILL.md](styles/sty-014-matrix-digital-rain/SKILL.md) | 532 | 通过 |
 | STY-015 | 纪念碑式粗野主义（Monumental Brutalism） | 已复刻 · 看图复刻（新方法） | [styles/sty-015-monumental-brutalism/demo/index.html](styles/sty-015-monumental-brutalism/demo/index.html) · [SKILL.md](styles/sty-015-monumental-brutalism/SKILL.md) | 837 | 通过 |
-| STY-016 | 末日巨物恐惧（Post-Apocalyptic Megalophobia） | 未做 | - | - | - |
+| STY-016 | 末日巨物恐惧（Post-Apocalyptic Megalophobia） | 已复刻 · 看图复刻（新方法） | [styles/sty-016-post-apocalyptic-megalophobia/demo/index.html](styles/sty-016-post-apocalyptic-megalophobia/demo/index.html) · [SKILL.md](styles/sty-016-post-apocalyptic-megalophobia/SKILL.md) | 923 | 通过 |
 | STY-017 | 巨构美学（Megastructure Aesthetic） | 未做 | - | - | - |
 | STY-018 | 原子朋克（Atompunk） | 未做 | - | - | - |
 | STY-019 | 赛博朋克（Cyber punk） | 未做 | - | - | - |
