@@ -1,13 +1,13 @@
 # 总索引
 
-更新：见 git log。共 54 张风格卡；已复刻 24；静态检查通过 24。
+更新：见 git log。共 54 张风格卡；已复刻 25；静态检查通过 25。
 
 | 编号 | 名字 | 复刻状态 | 入口文件 | Codex 耗时(秒) | 静态检查 |
 |---|---|---|---|---|---|
 | STY-001 | 白底杂志封面 | 已复刻 · 看图复刻（新方法） | [styles/sty-001-white-editorial-magazine-cover/demo/index.html](styles/sty-001-white-editorial-magazine-cover/demo/index.html) · [SKILL.md](styles/sty-001-white-editorial-magazine-cover/SKILL.md) | 471 | 通过 |
 | STY-002 | 酸性设计（Acid Graphics, Psychedelic, Distorted Typography, Experimental Design） | 已复刻 · 看图复刻（新方法） | [styles/sty-002-acid-graphics-psychedelic/demo/index.html](styles/sty-002-acid-graphics-psychedelic/demo/index.html) · [SKILL.md](styles/sty-002-acid-graphics-psychedelic/SKILL.md) | 649 | 通过 |
 | STY-003 | 光晕美学（Aura, Glow Effect, Luminous, Ethereal, Light Bloom） | 已复刻 · 看图复刻（新方法） | [styles/sty-003-aura-glow-luminous/demo/index.html](styles/sty-003-aura-glow-luminous/demo/index.html) · [SKILL.md](styles/sty-003-aura-glow-luminous/SKILL.md) | 625 | 通过 |
-| STY-004 | 弥散美学（Diffusion, Gradient Blur, Soft Focus, Blurred Boundaries） | 未做 | - | - | - |
+| STY-004 | 弥散美学（Diffusion, Gradient Blur, Soft Focus, Blurred Boundaries） | 已复刻 · 看图复刻（新方法） | [styles/sty-004-diffusion-gradient-blur/demo/index.html](styles/sty-004-diffusion-gradient-blur/demo/index.html) · [SKILL.md](styles/sty-004-diffusion-gradient-blur/SKILL.md) | 423 | 通过 |
 | STY-005 | 全息美学（Holographic, Iridescent, Rainbow Reflection, Prismatic, Futuristic） | 未做 | - | - | - |
 | STY-006 | 液态金属（Liquid Chrome, Metallic Fluid, Reflective Surface, 3D Rendering） | 未做 | - | - | - |
 | STY-007 | 参数化设计（Parametricism, Computational Design, Algorithmic Architecture, Generative Design） | 未做 | - | - | - |
