@@ -3,15 +3,15 @@
 用法: python3 tools/build.py   （工作目录与卡片目录由环境变量 AESTHETIC_WORK / AESTHETIC_CARDS 指定，默认取仓库同级目录）"""
 import os,re,glob,json,shutil,subprocess,sys
 REPO=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-# 环境变量 AESTHETIC_WORK 指向 Codex 隔离工作目录（其下有 work/ 与 logs/）；不设则用交接包内的 ../codex_work
-WORK=os.environ.get('AESTHETIC_WORK',os.path.join(os.path.dirname(REPO),'codex_work'))
+# 环境变量 AESTHETIC_WORK 指向 Codex 隔离工作目录（其下有 work/ 与 logs/）；不设则用仓库同级的 ../_codex_work
+WORK=os.environ.get('AESTHETIC_WORK',os.path.join(os.path.dirname(REPO),'_codex_work'))
 # 环境变量 AESTHETIC_CARDS 指向风格卡目录；不设则用仓库同级的 ../cards
 CARDS=os.environ.get('AESTHETIC_CARDS',os.path.join(os.path.dirname(REPO),'cards'))
 timing={}
 if os.path.exists(f'{WORK}/logs/timing.txt'):
   for l in open(f'{WORK}/logs/timing.txt'):
     m=re.match(r'(STY-\d+)(?:\(ref\))? rc=(\d+) secs=(\d+)',l)
-    if m: timing[m.group(1)]=(int(m.group(2)),int(m.group(3)))  # 同编号多条时取最后一条
+    if m: timing[m.group(1)]=(int(m.group(2)),int(m.group(3)))
 def cardinfo(sid):
     f=glob.glob(f'{CARDS}/*{sid}_*.md')[0]
     t=open(f,encoding='utf-8').read()
@@ -97,6 +97,7 @@ for sid,ci,chk,d in rows:
             rv=json.load(open(os.path.join(d,'meta.json'),encoding='utf-8')).get('review')
             if rv=='v1': st='已复刻 · v1：文字描述复刻，待出看图更新版'
             elif rv=='redo': st='待重做'
+            elif rv=='ref': st='已复刻 · 看图复刻（新方法）'
         except Exception: pass
         L.append(f"| {sid} | {ci['name']} | {st} | [{rel}/demo/index.html]({rel}/demo/index.html) · [SKILL.md]({rel}/SKILL.md) | {timing[sid][1]} | {'通过' if chk else '未通过'} |")
 open(f'{REPO}/INDEX.md','w',encoding='utf-8').write('\n'.join(L)+'\n')

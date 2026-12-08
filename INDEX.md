@@ -1,6 +1,6 @@
 # 总索引
 
-更新：见 git log。共 54 张风格卡；已复刻 8；静态检查通过 8。
+更新：见 git log。共 54 张风格卡；已复刻 9；静态检查通过 9。
 
 | 编号 | 名字 | 复刻状态 | 入口文件 | Codex 耗时(秒) | 静态检查 |
 |---|---|---|---|---|---|
@@ -44,7 +44,7 @@
 | STY-038 | 光学抽象：从混沌流体收束到几何（FutureDeluxe × Lovable） | 已复刻 · v1：文字描述复刻，待出看图更新版 | [styles/sty-038-optical-abstraction-chaos-to-geometry/demo/index.html](styles/sty-038-optical-abstraction-chaos-to-geometry/demo/index.html) · [SKILL.md](styles/sty-038-optical-abstraction-chaos-to-geometry/SKILL.md) | 1291 | 通过 |
 | STY-039 | 字母嵌进画面加动作匹配剪（MAMMAL × TCM「Sequential Momentum」） | 已复刻 · v1：文字描述复刻，待出看图更新版 | [styles/sty-039-letter-in-scene-match-cut/demo/index.html](styles/sty-039-letter-in-scene-match-cut/demo/index.html) · [SKILL.md](styles/sty-039-letter-in-scene-match-cut/SKILL.md) | 780 | 通过 |
 | STY-040 | 明亮圆润形状里的小人与入画名字卡（BUCK × NodeFest 2026） | 已复刻 · v1：文字描述复刻，待出看图更新版 | [styles/sty-040-rounded-shapes-figures-name-cards/demo/index.html](styles/sty-040-rounded-shapes-figures-name-cards/demo/index.html) · [SKILL.md](styles/sty-040-rounded-shapes-figures-name-cards/SKILL.md) | 827 | 通过 |
-| STY-041 | 远看一体、近看千物的程序化生长雕塑（Danil Krivoruchko「Organic Growth: Borrowed Matter」） | 未做 | - | - | - |
+| STY-041 | 远看一体、近看千物的程序化生长雕塑（Danil Krivoruchko「Organic Growth: Borrowed Matter」） | 已复刻 · 看图复刻（新方法） | [styles/sty-041-organic-growth-sculpture/demo/index.html](styles/sty-041-organic-growth-sculpture/demo/index.html) · [SKILL.md](styles/sty-041-organic-growth-sculpture/SKILL.md) | 1435 | 通过 |
 | STY-042 | 标本卡开场加霓虹怪物（Zehao (Tara) Hou「The 70 Deadly Sins of the 21st Century」） | 未做 | - | - | - |
 | STY-043 | 声音可视化加实拍土砂与粒子（Plains Of Yonder「The Rings of Power」第 3 季片头） | 已复刻 · v1：文字描述复刻，待出看图更新版 | [styles/sty-043-sound-sand-particles/demo/index.html](styles/sty-043-sound-sand-particles/demo/index.html) · [SKILL.md](styles/sty-043-sound-sand-particles/SKILL.md) | 680 | 通过 |
 | STY-044 | 拆机爆炸图加冷色微距（Visual Tense「iPhone 17 Pro」个人 R&D 片） | 未做 | - | - | - |

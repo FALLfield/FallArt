@@ -20,21 +20,31 @@ for i,t in enumerate(times):
     f=os.path.join(tmp,f'rep{i}.png')
     subprocess.run(['bash',os.path.join(here,'shot.sh'),os.path.join(d,'demo','index.html'),f,str(t)])
     reps.append((t,f))
-CW,CH,GAP,LAB=900,506,24,70   # 每格 16:9 区域；竖屏复刻帧居中放入
+# 参考图那一排按参考图的宽高比排；复刻帧那一排按竖屏 9:16 排，两排都尽量大
+GAP,LAB=24,70
+def ratio(p):
+    w,h=Image.open(p).size; return w/h
+rr=sum(ratio(f) for f in refs)/len(refs)
+pr=sum(ratio(f) for _,f in reps)/len(reps)
+RH=620; RW=round(RH*rr)          # 参考图格
+PH=1000; PW=round(PH*pr)         # 复刻帧格
 def font(sz):
-    for c in ['/System/Library/Fonts/Supplemental/Arial.ttf','/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf']:
+    for c in ['/System/Library/Fonts/Supplemental/Arial.ttf','/Library/Fonts/Arial.ttf','/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf']:
         if os.path.exists(c): return ImageFont.truetype(c,sz)
     return ImageFont.load_default()
-F=font(44)
-cols=max(len(refs),len(reps))
-W=cols*CW+(cols+1)*GAP; H=2*(CH+LAB)+3*GAP
+F=font(40)
+W=max(len(refs)*(RW+GAP),len(reps)*(PW+GAP))+GAP
+H=GAP+RH+LAB+GAP+PH+LAB+GAP
 sheet=Image.new('RGB',(W,H),(24,24,24)); dr=ImageDraw.Draw(sheet)
-def place(img,col,row,label):
-    im=Image.open(img).convert('RGB'); s=min(CW/im.width,CH/im.height)
-    im=im.resize((max(1,round(im.width*s)),max(1,round(im.height*s))),Image.LANCZOS)
-    x=GAP+col*(CW+GAP); y=GAP+row*(CH+LAB+GAP)
-    sheet.paste(im,(x+(CW-im.width)//2,y+(CH-im.height)//2))
-    dr.text((x+10,y+CH+12),label,fill=(235,235,235),font=F)
-for i,f in enumerate(refs): place(f,i,0,'ref '+os.path.basename(f))
-for i,(t,f) in enumerate(reps): place(f,i,1,f'replica t = {t:g} s')
+def place(img,col,cw,ch,y,label):
+    im=Image.open(img).convert('RGB'); sc=min(cw/im.width,ch/im.height)
+    im=im.resize((max(1,round(im.width*sc)),max(1,round(im.height*sc))),Image.LANCZOS)
+    rowW=(len(refs) if y==GAP else len(reps))*(cw+GAP)-GAP
+    x0=(W-rowW)//2
+    x=x0+col*(cw+GAP)
+    sheet.paste(im,(x+(cw-im.width)//2,y+(ch-im.height)//2))
+    dr.text((x+6,y+ch+14),label,fill=(235,235,235),font=F)
+for i,f in enumerate(refs): place(f,i,RW,RH,GAP,'ref '+os.path.basename(f))
+y2=GAP+RH+LAB+GAP
+for i,(t,f) in enumerate(reps): place(f,i,PW,PH,y2,f'replica t = {t:g} s')
 out=os.path.join(refs_root,sid,'compare.png'); sheet.save(out); print(out,sheet.size)
