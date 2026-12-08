@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="zh-Hans" data-reduced-motion-t="6.4">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="dark">
+  <title>深水薄膜习作</title>
+  <style>
+    * { box-sizing: border-box; }
+    html, body { width: 100%; height: 100%; margin: 0; overflow: hidden; }
+    body { display: grid; place-items: center; background: #02040e; }
+    canvas {
+      display: block;
+      width: min(100vw, 56.25vh);
+      height: auto;
+      aspect-ratio: 9 / 16;
+      background: #071449;
+    }
+    @supports (height: 100dvh) {
+      canvas { width: min(100vw, 56.25dvh); }
+    }
+  </style>
+</head>
+<body>
+  <canvas id="water" width="504" height="896" role="img"
+    aria-label="深靛水中，带孔的冰蓝薄膜舒展、回卷，微粒沿褶边散开。"></canvas>
+  <script src="seek.js"></script>
+  <script src="motion.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
