@@ -3,8 +3,8 @@
 用法: python3 tools/build.py   （工作目录与卡片目录由环境变量 AESTHETIC_WORK / AESTHETIC_CARDS 指定，默认取仓库同级目录）"""
 import os,re,glob,json,shutil,subprocess,sys
 REPO=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-# 环境变量 AESTHETIC_WORK 指向 Codex 隔离工作目录（其下有 work/ 与 logs/）；不设则用仓库同级的 ../_codex_work
-WORK=os.environ.get('AESTHETIC_WORK',os.path.join(os.path.dirname(REPO),'_codex_work'))
+# 环境变量 AESTHETIC_WORK 指向 Codex 隔离工作目录（其下有 work/ 与 logs/）；不设则用交接包内的 ../codex_work
+WORK=os.environ.get('AESTHETIC_WORK',os.path.join(os.path.dirname(REPO),'codex_work'))
 # 环境变量 AESTHETIC_CARDS 指向风格卡目录；不设则用仓库同级的 ../cards
 CARDS=os.environ.get('AESTHETIC_CARDS',os.path.join(os.path.dirname(REPO),'cards'))
 timing={}
