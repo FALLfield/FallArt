@@ -1,0 +1,46 @@
+{
+  "id": "STY-024",
+  "slug": "sty-024-soviet-futurism",
+  "title_zh": "苏联未来主义",
+  "title_en": "Soviet Futurism",
+  "tags": {
+    "technique": [
+      "轴测与几何体",
+      "程序化纹理"
+    ],
+    "use": [
+      "开场与片头"
+    ],
+    "tech": [
+      "canvas2d"
+    ]
+  },
+  "tech": [
+    "HTML",
+    "CSS",
+    "Canvas 2D",
+    "JavaScript"
+  ],
+  "source": {
+    "label": "抖音 · 审美积累系列",
+    "url": "https://www.douyin.com/video/7708405234318246778",
+    "note": "只复刻风格，未用原素材"
+  },
+  "preview": "example.png",
+  "thumb": "thumb.webp",
+  "entry": "demo/index.html",
+  "interactive": false,
+  "needs_mic": false,
+  "license": "MIT",
+  "license_note": "MIT 仅指本仓库复刻代码；原作版权归原作者，未使用原作素材",
+  "date": "2026-12-09",
+  "published": false,
+  "duration_sec": 13.2,
+  "shot_times": [
+    0.66,
+    6.6,
+    11.88
+  ],
+  "representative_time": 6.6,
+  "review": "ref"
+}

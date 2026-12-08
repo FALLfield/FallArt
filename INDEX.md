@@ -1,6 +1,6 @@
 # 总索引
 
-更新：见 git log。共 54 张风格卡；已复刻 44；静态检查通过 44。
+更新：见 git log。共 54 张风格卡；已复刻 45；静态检查通过 45。
 
 | 编号 | 名字 | 复刻状态 | 入口文件 | Codex 耗时(秒) | 静态检查 |
 |---|---|---|---|---|---|
@@ -27,7 +27,7 @@
 | STY-021 | 废土朋克（Wasteland Punk） | 已复刻 · 看图复刻（新方法） | [styles/sty-021-wasteland-punk/demo/index.html](styles/sty-021-wasteland-punk/demo/index.html) · [SKILL.md](styles/sty-021-wasteland-punk/SKILL.md) | 953 | 通过 |
 | STY-022 | 太空时代（Space Age） | 已复刻 · 看图复刻（新方法） | [styles/sty-022-space-age-mod/demo/index.html](styles/sty-022-space-age-mod/demo/index.html) · [SKILL.md](styles/sty-022-space-age-mod/SKILL.md) | 736 | 通过 |
 | STY-023 | 柴油朋克（Dieselpunk） | 已复刻 · 看图复刻（新方法） | [styles/sty-023-dieselpunk-industrial/demo/index.html](styles/sty-023-dieselpunk-industrial/demo/index.html) · [SKILL.md](styles/sty-023-dieselpunk-industrial/SKILL.md) | 768 | 通过 |
-| STY-024 | 苏联未来主义（Soviet Futurism） | 未做 | - | - | - |
+| STY-024 | 苏联未来主义（Soviet Futurism） | 已复刻 · 看图复刻（新方法） | [styles/sty-024-soviet-futurism/demo/index.html](styles/sty-024-soviet-futurism/demo/index.html) · [SKILL.md](styles/sty-024-soviet-futurism/SKILL.md) | 743 | 通过 |
 | STY-025 | 蒸汽朋克（Steampunk） | 未做 | - | - | - |
 | STY-026 | 荒原核（Wastelandcore） | 未做 | - | - | - |
 | STY-027 | 后室核（Backroomcore） | 未做 | - | - | - |
