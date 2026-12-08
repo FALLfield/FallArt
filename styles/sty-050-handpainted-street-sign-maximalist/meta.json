@@ -1,0 +1,46 @@
+{
+  "id": "STY-050",
+  "slug": "sty-050-handpainted-street-sign-maximalist",
+  "title_zh": "街角理发室的彩绘招牌",
+  "title_en": "Painted Signs of the Corner Barbershop",
+  "tags": {
+    "technique": [
+      "拼贴与手绘",
+      "程序化纹理"
+    ],
+    "use": [
+      "开场与片头"
+    ],
+    "tech": [
+      "canvas2d"
+    ]
+  },
+  "tech": [
+    "HTML",
+    "CSS",
+    "Canvas 2D",
+    "JavaScript"
+  ],
+  "source": {
+    "label": "STASH · Studio Moebius × House of Malhotra",
+    "url": "https://www.stashmedia.tv/studio-moebius-sharpens-the-look-for-house-of-malhotra/",
+    "note": "只复刻风格，未用原素材"
+  },
+  "preview": "example.png",
+  "thumb": "thumb.webp",
+  "entry": "demo/index.html",
+  "interactive": false,
+  "needs_mic": false,
+  "license": "MIT",
+  "license_note": "MIT 仅指本仓库复刻代码；原作版权归原作者，未使用原作素材",
+  "date": "2026-12-09",
+  "published": false,
+  "duration_sec": 12.6,
+  "shot_times": [
+    0.63,
+    6.3,
+    11.34
+  ],
+  "representative_time": 6.3,
+  "review": "ref"
+}

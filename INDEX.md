@@ -1,6 +1,6 @@
 # 总索引
 
-更新：见 git log。共 54 张风格卡；已复刻 16；静态检查通过 16。
+更新：见 git log。共 54 张风格卡；已复刻 17；静态检查通过 17。
 
 | 编号 | 名字 | 复刻状态 | 入口文件 | Codex 耗时(秒) | 静态检查 |
 |---|---|---|---|---|---|
@@ -53,7 +53,7 @@
 | STY-047 | 深海里的粒子怪群讲看不见的威胁（Trizz × Oylo） | 已复刻 · 看图复刻（新方法） | [styles/sty-047-deep-sea-particle-swarm-threat/demo/index.html](styles/sty-047-deep-sea-particle-swarm-threat/demo/index.html) · [SKILL.md](styles/sty-047-deep-sea-particle-swarm-threat/SKILL.md) | 516 | 通过 |
 | STY-048 | 死守画面中心的连续匹配剪（Strings Cut） | 已复刻 · 看图复刻（新方法） | [styles/sty-048-center-locked-match-cut/demo/index.html](styles/sty-048-center-locked-match-cut/demo/index.html) · [SKILL.md](styles/sty-048-center-locked-match-cut/SKILL.md) | 953 | 通过 |
 | STY-049 | 表现主义笔刷叠在 3D 角色世界上（Art&Graft《What Is Dyslexia?》） | 已复刻 · 看图复刻（新方法） | [styles/sty-049-expressionist-brush-3d-world/demo/index.html](styles/sty-049-expressionist-brush-3d-world/demo/index.html) · [SKILL.md](styles/sty-049-expressionist-brush-3d-world/SKILL.md) | 982 | 通过 |
-| STY-050 | 手绘街头招牌加理发店装饰风的极繁动画（Studio Moebius × House of Malhotra） | 未做 | - | - | - |
+| STY-050 | 手绘街头招牌加理发店装饰风的极繁动画（Studio Moebius × House of Malhotra） | 已复刻 · 看图复刻（新方法） | [styles/sty-050-handpainted-street-sign-maximalist/demo/index.html](styles/sty-050-handpainted-street-sign-maximalist/demo/index.html) · [SKILL.md](styles/sty-050-handpainted-street-sign-maximalist/SKILL.md) | 739 | 通过 |
 | STY-051 | 闪光图标做成会躲的影子 AI 代理，被光束抓住（Scholar × Okta） | 未做 | - | - | - |
 | STY-052 | 维多利亚笔记本拼贴讲布尔逻辑（Artful Being × BBC Ideas） | 未做 | - | - | - |
 | STY-053 | 冻结在同一秒的油画城市，滚动推镜穿行（What the Rain Saw） | 未做 | - | - | - |

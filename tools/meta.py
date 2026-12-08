@@ -26,6 +26,7 @@ SLUGS={
  'STY-047':'sty-047-deep-sea-particle-swarm-threat',
  'STY-048':'sty-048-center-locked-match-cut',
  'STY-049':'sty-049-expressionist-brush-3d-world',
+ 'STY-050':'sty-050-handpainted-street-sign-maximalist',
 }
 REQUIRED=['id','slug','title_zh','source.url','preview','entry','published']
 SHOT=os.path.join(os.path.dirname(os.path.abspath(__file__)),'shot.sh')
