@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="zh-CN" data-reduced-motion-t="6">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111413">
+  <title>室内泳池空间习作</title>
+  <style>
+    * { box-sizing: border-box; }
+    html, body { width: 100%; height: 100%; margin: 0; overflow: hidden; background: #111413; }
+    body { display: grid; place-items: center; }
+    main { width: min(100vw, 56.25vh); aspect-ratio: 9 / 16; overflow: hidden; background: #192421; }
+    @supports (height: 100dvh) { main { width: min(100vw, 56.25dvh); } }
+    canvas { display: block; width: 100%; height: 100%; }
+  </style>
+</head>
+<body>
+  <main aria-label="十二秒循环的室内泳池建筑摄影习作">
+    <canvas aria-label="暗处俯视的空池、双层拱廊浴场和浅水池边的高窗倒影"></canvas>
+  </main>
+  <script src="seek.js"></script>
+  <script src="motion.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

@@ -38,6 +38,7 @@ SLUGS={
  'STY-026':'sty-026-wastelandcore',
  'STY-027':'sty-027-backroomcore-liminal',
  'STY-028':'sty-028-concretecore-minimal',
+ 'STY-029':'sty-029-poolcore-liminal',
  'STY-043':'sty-043-sound-sand-particles',
  'STY-034':'sty-034-abstract-shapes-data',
  'STY-035':'sty-035-dot-network-print-paper',
