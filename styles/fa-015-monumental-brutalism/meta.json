@@ -1,0 +1,49 @@
+{
+  "id": "FA-015",
+  "slug": "fa-015-monumental-brutalism",
+  "title_zh": "纪念碑式粗野主义",
+  "title_en": "Monumental Brutalism",
+  "tags": {
+    "technique": [
+      "程序化纹理",
+      "轴测与几何体"
+    ],
+    "use": [
+      "开场与片头"
+    ],
+    "tech": [
+      "webgl",
+      "canvas2d"
+    ]
+  },
+  "tech": [
+    "HTML",
+    "CSS",
+    "WebGL 2",
+    "Canvas 2D",
+    "JavaScript"
+  ],
+  "source": {
+    "label": "抖音 · 审美积累「这些艺术风格你认识吗」",
+    "url": "https://www.douyin.com/video/7710471301564020721",
+    "note": "只复刻风格，未用原素材"
+  },
+  "preview": "example.png",
+  "thumb": "thumb.webp",
+  "entry": "demo/index.html",
+  "interactive": false,
+  "needs_mic": false,
+  "license": "MIT",
+  "license_note": "MIT 仅指本仓库复刻代码；原作版权归原作者，未使用原作素材",
+  "date": "2026-12-09",
+  "published": false,
+  "duration_sec": 13.8,
+  "shot_times": [
+    0.69,
+    6.9,
+    12.42
+  ],
+  "representative_time": 6.9,
+  "review": "ref",
+  "remake": false
+}

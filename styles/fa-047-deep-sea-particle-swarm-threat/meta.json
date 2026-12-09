@@ -1,0 +1,47 @@
+{
+  "id": "FA-047",
+  "slug": "fa-047-deep-sea-particle-swarm-threat",
+  "title_zh": "深海里的粒子怪群讲看不见的威胁",
+  "title_en": "Deep-Sea Particle Swarms Reveal an Invisible Threat",
+  "tags": {
+    "technique": [
+      "粒子与颗粒",
+      "程序化纹理"
+    ],
+    "use": [
+      "讲 AI 风险"
+    ],
+    "tech": [
+      "canvas2d"
+    ]
+  },
+  "tech": [
+    "HTML",
+    "CSS",
+    "Canvas 2D",
+    "JavaScript"
+  ],
+  "source": {
+    "label": "Trizz × Oylo · STASH",
+    "url": "https://www.stashmedia.tv/out-of-the-blue-trizz-navigates-order-chaos-for-oylo/",
+    "note": "只复刻风格，未用原素材"
+  },
+  "preview": "example.png",
+  "thumb": "thumb.webp",
+  "entry": "demo/index.html",
+  "interactive": false,
+  "needs_mic": false,
+  "license": "MIT",
+  "license_note": "MIT 仅指本仓库复刻代码；原作版权归原作者，未使用原作素材",
+  "date": "2026-12-09",
+  "published": false,
+  "duration_sec": 12.8,
+  "shot_times": [
+    0.64,
+    6.4,
+    11.52
+  ],
+  "representative_time": 6.4,
+  "review": "ref",
+  "remake": false
+}

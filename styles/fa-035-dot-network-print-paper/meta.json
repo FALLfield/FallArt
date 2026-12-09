@@ -1,0 +1,49 @@
+{
+  "id": "FA-035",
+  "slug": "fa-035-dot-network-print-paper",
+  "title_zh": "点阵网络配打印纸",
+  "title_en": "Dot network on printed paper",
+  "tech": [
+    "HTML",
+    "CSS",
+    "SVG",
+    "Canvas 2D",
+    "JavaScript"
+  ],
+  "source": {
+    "label": "INTRODUCING INDEX BY PARALLEL（Vimeo）",
+    "url": "https://vimeo.com/1205917714",
+    "note": "只复刻风格，未用原素材"
+  },
+  "preview": "example.png",
+  "thumb": "thumb.webp",
+  "entry": "demo/index.html",
+  "interactive": false,
+  "needs_mic": false,
+  "license": "MIT",
+  "license_note": "MIT 仅指本仓库复刻代码；原作版权归原作者，未使用原作素材",
+  "date": "2026-12-08",
+  "published": false,
+  "duration_sec": 14,
+  "shot_times": [
+    1,
+    8,
+    12
+  ],
+  "representative_time": 12,
+  "tags": {
+    "technique": [
+      "粒子与颗粒",
+      "点阵与节点网络"
+    ],
+    "use": [
+      "讲系统与平台"
+    ],
+    "tech": [
+      "canvas2d",
+      "svg"
+    ]
+  },
+  "review": "v1",
+  "remake": false
+}

@@ -1,0 +1,40 @@
+{
+  "id": "FA-039",
+  "slug": "fa-039-letter-in-scene-match-cut",
+  "title_zh": "字母嵌进画面加动作匹配剪",
+  "title_en": "Letter set into the scene with action match cuts",
+  "tags": {
+    "technique": [
+      "抽象几何与形状隐喻"
+    ],
+    "use": [
+      "开场与片头"
+    ],
+    "tech": [
+      "canvas2d"
+    ]
+  },
+  "tech": [
+    "HTML",
+    "CSS",
+    "Canvas 2D",
+    "JavaScript"
+  ],
+  "source": {
+    "label": "MAMMAL × TCM「Sequential Momentum」（Motionographer）",
+    "url": "https://motionographer.com/quickie/mammal-sequential-momentum/",
+    "note": "只复刻风格，未用原素材"
+  },
+  "preview": "example.png",
+  "thumb": "thumb.webp",
+  "entry": "demo/index.html",
+  "interactive": false,
+  "needs_mic": false,
+  "license": "MIT",
+  "license_note": "MIT 仅指本仓库复刻代码；原作版权归原作者，未使用原作素材",
+  "date": "2026-12-08",
+  "published": false,
+  "duration_sec": 12,
+  "review": "v1",
+  "remake": false
+}

@@ -1,0 +1,50 @@
+{
+  "id": "FA-017",
+  "slug": "fa-017-megastructure-aesthetic",
+  "title_zh": "巨构美学",
+  "title_en": "Megastructure Aesthetic",
+  "tags": {
+    "technique": [
+      "轴测与几何体",
+      "程序化纹理"
+    ],
+    "use": [
+      "讲系统与平台",
+      "开场与片头"
+    ],
+    "tech": [
+      "webgl",
+      "canvas2d"
+    ]
+  },
+  "tech": [
+    "HTML",
+    "CSS",
+    "JavaScript",
+    "WebGL 2",
+    "Canvas 2D"
+  ],
+  "source": {
+    "label": "抖音 · 审美积累「这些艺术风格你认识吗」",
+    "url": "https://www.douyin.com/video/7710471301564020721",
+    "note": "只复刻风格，未用原素材"
+  },
+  "preview": "example.png",
+  "thumb": "thumb.webp",
+  "entry": "demo/index.html",
+  "interactive": false,
+  "needs_mic": false,
+  "license": "MIT",
+  "license_note": "MIT 仅指本仓库复刻代码；原作版权归原作者，未使用原作素材",
+  "date": "2026-12-09",
+  "published": false,
+  "duration_sec": 13.5,
+  "shot_times": [
+    0.675,
+    6.75,
+    12.15
+  ],
+  "representative_time": 6.75,
+  "review": "ref",
+  "remake": false
+}

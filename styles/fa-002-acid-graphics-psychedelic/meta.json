@@ -1,0 +1,49 @@
+{
+  "id": "FA-002",
+  "slug": "fa-002-acid-graphics-psychedelic",
+  "title_zh": "酸性设计：霓虹颜料膜",
+  "title_en": "Acid Graphics — Neon Pigment Membranes",
+  "tags": {
+    "technique": [
+      "程序化纹理"
+    ],
+    "use": [
+      "背景与转场",
+      "开场与片头"
+    ],
+    "tech": [
+      "canvas2d",
+      "webgl"
+    ]
+  },
+  "tech": [
+    "HTML",
+    "CSS",
+    "JavaScript",
+    "Canvas 2D",
+    "WebGL"
+  ],
+  "source": {
+    "label": "审美积累 Ep12 · 酸性设计",
+    "url": "https://www.douyin.com/video/7713154378785426722",
+    "note": "只复刻风格，未用原素材"
+  },
+  "preview": "example.png",
+  "thumb": "thumb.webp",
+  "entry": "demo/index.html",
+  "interactive": false,
+  "needs_mic": false,
+  "license": "MIT",
+  "license_note": "MIT 仅指本仓库复刻代码；原作版权归原作者，未使用原作素材",
+  "date": "2026-12-09",
+  "published": false,
+  "duration_sec": 12,
+  "shot_times": [
+    0.6,
+    6,
+    10.8
+  ],
+  "representative_time": 6,
+  "review": "ref",
+  "remake": false
+}

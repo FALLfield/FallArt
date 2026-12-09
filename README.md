@@ -1,66 +1,473 @@
-# 审美复刻仓库（replicas）
+<h1 align="center">FallArt</h1>
+<p align="center"><strong>纯代码动态审美 Skill 库</strong><br>
+<em>Visual Style Skill Library</em></p>
 
-把「用户已认可」的审美风格卡，各做成一个**能在浏览器里直接打开的复刻 demo**，再配一份 skill 式的要点说明（SKILL.md），存成一个大的审美仓库。以后做视频要借某个风格时，先看这里的 SKILL.md，再把里面的最短提示词模板交给 Gemini 或 Codex。
+<p align="center"><sub>54 套可复用 Skill · 离线可运行 Demo · 零外部素材 · 零生图模型 · MIT 复刻代码</sub></p>
 
-## 怎么用
+**如何使用本 Skill 库**　选中一件作品，打开「技法」，将对应的 `SKILL.md` 交给 Claude Code、Codex、Cursor 或 Antigravity。告诉它你的主题与输出尺寸，便可复用这套风格的构图、材质和运动节奏。
 
-1. 看 `INDEX.md`：每个风格一行（编号、名字、复刻状态、入口文件、Codex 耗时、静态检查）。
-2. 打开某风格的 `demo/index.html`（双击即可，不联网，9:16 竖屏舞台，自动循环）。注意：demo 生成时**没有做渲染或录屏**，视觉效果要在本机浏览器打开确认后才算过眼。
-3. 读该风格的 `SKILL.md`：核心规律（构图、节奏、配色、运动、质感）、关键参数、最短提示词模板（占位符 `{{主题}}` 等）、常见翻车点、适合讲的 AI 题材、来源链接。每条标【原文】（来自风格卡对原作的描述）或【推断】（复刻时为补足信息做的取舍）。
-4. 要把某风格交给 Gemini / Codex：只复制 SKILL.md 里的「最短提示词模板」，再填占位符；别带身份信息或内部路径。
+## 精选作品 · Featured Showcase
 
-## 目录
+九张定帧取自浏览器里的实际演示。点击画面，翻阅这件作品的技法手册。
 
+<table>
+<tr>
+<td width="33%" align="center" valign="top">
+<a href="styles/fa-042-specimen-card-neon-monster/SKILL.md"><img src="styles/fa-042-specimen-card-neon-monster/thumb.webp" alt="放射状虹彩尖刺环绕着眼状生物" width="320"></a><br>
+<strong>霓虹标本卡</strong><br><sub>FA-042 · Canvas 2D</sub><br>
+<a href="styles/fa-042-specimen-card-neon-monster/SKILL.md">技法</a> · <a href="styles/fa-042-specimen-card-neon-monster/demo/index.html">Demo</a>
+</td>
+<td width="33%" align="center" valign="top">
+<a href="styles/fa-044-exploded-teardown-cool-macro/SKILL.md"><img src="styles/fa-044-exploded-teardown-cool-macro/thumb.webp" alt="镜环、镜片与黑色机身沿竖轴逐层分解" width="320"></a><br>
+<strong>冷色拆机微距</strong><br><sub>FA-044 · WebGL 2</sub><br>
+<a href="styles/fa-044-exploded-teardown-cool-macro/SKILL.md">技法</a> · <a href="styles/fa-044-exploded-teardown-cool-macro/demo/index.html">Demo</a>
+</td>
+<td width="33%" align="center" valign="top">
+<a href="styles/fa-050-handpainted-street-sign-maximalist/SKILL.md"><img src="styles/fa-050-handpainted-street-sign-maximalist/thumb.webp" alt="理发椅映在手绘金字招牌的拱形镜框里" width="320"></a><br>
+<strong>街角彩绘招牌</strong><br><sub>FA-050 · Canvas 2D</sub><br>
+<a href="styles/fa-050-handpainted-street-sign-maximalist/SKILL.md">技法</a> · <a href="styles/fa-050-handpainted-street-sign-maximalist/demo/index.html">Demo</a>
+</td>
+</tr>
+<tr>
+<td width="33%" align="center" valign="top">
+<a href="styles/fa-018-atompunk-retrofuturism/SKILL.md"><img src="styles/fa-018-atompunk-retrofuturism/thumb.webp" alt="红日下的流线型概念车" width="320"></a><br>
+<strong>原子朋克海报</strong><br><sub>FA-018 · Canvas 2D · WebGL</sub><br>
+<a href="styles/fa-018-atompunk-retrofuturism/SKILL.md">技法</a> · <a href="styles/fa-018-atompunk-retrofuturism/demo/index.html">Demo</a>
+</td>
+<td width="33%" align="center" valign="top">
+<a href="styles/fa-045-lorem-ipsum-rap-kinetic-type/SKILL.md"><img src="styles/fa-045-lorem-ipsum-rap-kinetic-type/thumb.webp" alt="涂鸦笔触围绕画幅中张开的嘴" width="320"></a><br>
+<strong>涂鸦说唱字效</strong><br><sub>FA-045 · Canvas 2D</sub><br>
+<a href="styles/fa-045-lorem-ipsum-rap-kinetic-type/SKILL.md">技法</a> · <a href="styles/fa-045-lorem-ipsum-rap-kinetic-type/demo/index.html">Demo</a>
+</td>
+<td width="33%" align="center" valign="top">
+<a href="styles/fa-005-holographic-iridescent/SKILL.md"><img src="styles/fa-005-holographic-iridescent/thumb.webp" alt="青蓝与金色条纹在黑底虹彩表面交叠" width="320"></a><br>
+<strong>全息美学</strong><br><sub>FA-005 · WebGL</sub><br>
+<a href="styles/fa-005-holographic-iridescent/SKILL.md">技法</a> · <a href="styles/fa-005-holographic-iridescent/demo/index.html">Demo</a>
+</td>
+</tr>
+<tr>
+<td width="33%" align="center" valign="top">
+<a href="styles/fa-010-dark-art-deco/SKILL.md"><img src="styles/fa-010-dark-art-deco/thumb.webp" alt="扇状黄铜镶条装饰着深红色电梯门" width="320"></a><br>
+<strong>暗黑装饰艺术</strong><br><sub>FA-010 · WebGL · Canvas 2D</sub><br>
+<a href="styles/fa-010-dark-art-deco/SKILL.md">技法</a> · <a href="styles/fa-010-dark-art-deco/demo/index.html">Demo</a>
+</td>
+<td width="33%" align="center" valign="top">
+<a href="styles/fa-054-freefall-helix-gallery/SKILL.md"><img src="styles/fa-054-freefall-helix-gallery/thumb.webp" alt="黑色角色悬浮在一圈彩色作品卡片之间" width="320"></a><br>
+<strong>自由落体与螺旋画廊</strong><br><sub>FA-054 · WebGL 2 · Canvas 2D</sub><br>
+<a href="styles/fa-054-freefall-helix-gallery/SKILL.md">技法</a> · <a href="styles/fa-054-freefall-helix-gallery/demo/index.html">Demo</a>
+</td>
+<td width="33%" align="center" valign="top">
+<a href="styles/fa-025-steampunk-clockwork/SKILL.md"><img src="styles/fa-025-steampunk-clockwork/thumb.webp" alt="黄铜齿轮嵌在镶有红色宝石的金属机芯里" width="320"></a><br>
+<strong>蒸汽朋克怀表</strong><br><sub>FA-025 · WebGL 2</sub><br>
+<a href="styles/fa-025-steampunk-clockwork/SKILL.md">技法</a> · <a href="styles/fa-025-steampunk-clockwork/demo/index.html">Demo</a>
+</td>
+</tr>
+</table>
+
+## 设计原则
+
+- **画面由代码生成。** 用 HTML 和 CSS 排版，用 Canvas 2D、SVG 或 WebGL 绘制字形、粒子、纹理与光照。
+- **离线独立运行。** 每套演示自带所需代码，使用系统字体。下载仓库后，即可在浏览器中播放。
+- **可以停下来细看。** 所有演示都支持用 `?t=<秒>` 定帧，并响应系统的 `prefers-reduced-motion` 减弱动效偏好。
+- **技法可以复用。** 每份 `SKILL.md` 记录构图、配色、运动节奏、关键参数与常见失误。取用其中的「最短提示词模板」，换入自己的主题即可。
+
+## 风格目录 · 54 套
+
+展开任一分区即可浏览。「技法」打开手册，「Demo」链接到可在本地运行的 HTML 源文件。逐项复刻状态与静态检查结果见[总索引](INDEX.md)。后续对旧作重制改版时会标记 `remake`。
+
+<details>
+<summary><strong>动态视觉与商业片头</strong> · 21 套</summary>
+
+<table>
+<tr>
+<td width="33%" align="center" valign="top">
+<a href="styles/fa-034-abstract-shapes-data/SKILL.md"><img src="styles/fa-034-abstract-shapes-data/thumb.webp" alt="抽象形状讲数据的演示截图" width="320"></a><br>
+<sub>FA-034</sub><br><strong>抽象形状讲数据</strong><br><sub>SVG</sub><br>
+<a href="styles/fa-034-abstract-shapes-data/SKILL.md">技法</a> · <a href="styles/fa-034-abstract-shapes-data/demo/index.html">Demo</a>
+</td>
+<td width="33%" align="center" valign="top">
+<a href="styles/fa-035-dot-network-print-paper/SKILL.md"><img src="styles/fa-035-dot-network-print-paper/thumb.webp" alt="点阵网络配打印纸的演示截图" width="320"></a><br>
+<sub>FA-035</sub><br><strong>点阵网络配打印纸</strong><br><sub>Canvas 2D · SVG</sub><br>
+<a href="styles/fa-035-dot-network-print-paper/SKILL.md">技法</a> · <a href="styles/fa-035-dot-network-print-paper/demo/index.html">Demo</a>
+</td>
+<td width="33%" align="center" valign="top">
+<a href="styles/fa-036-contour-terrain-sound/SKILL.md"><img src="styles/fa-036-contour-terrain-sound/thumb.webp" alt="等高线地形加声音驱动的演示截图" width="320"></a><br>
+<sub>FA-036</sub><br><strong>等高线地形加声音驱动</strong><br><sub>Canvas 2D</sub><br>
+<a href="styles/fa-036-contour-terrain-sound/SKILL.md">技法</a> · <a href="styles/fa-036-contour-terrain-sound/demo/index.html">Demo</a>
+</td>
+</tr>
+<tr>
+<td width="33%" align="center" valign="top">
+<a href="styles/fa-037-domain-warp-organic-texture/SKILL.md"><img src="styles/fa-037-domain-warp-organic-texture/thumb.webp" alt="噪声域扭曲的有机纹理的演示截图" width="320"></a><br>
+<sub>FA-037</sub><br><strong>噪声域扭曲的有机纹理</strong><br><sub>WebGL</sub><br>
+<a href="styles/fa-037-domain-warp-organic-texture/SKILL.md">技法</a> · <a href="styles/fa-037-domain-warp-organic-texture/demo/index.html">Demo</a>
+</td>
+<td width="33%" align="center" valign="top">
+<a href="styles/fa-038-optical-abstraction-chaos-to-geometry/SKILL.md"><img src="styles/fa-038-optical-abstraction-chaos-to-geometry/thumb.webp" alt="光学抽象从混沌到几何的演示截图" width="320"></a><br>
+<sub>FA-038</sub><br><strong>光学抽象从混沌到几何</strong><br><sub>WebGL · Canvas 2D</sub><br>
+<a href="styles/fa-038-optical-abstraction-chaos-to-geometry/SKILL.md">技法</a> · <a href="styles/fa-038-optical-abstraction-chaos-to-geometry/demo/index.html">Demo</a>
+</td>
+<td width="33%" align="center" valign="top">
+<a href="styles/fa-039-letter-in-scene-match-cut/SKILL.md"><img src="styles/fa-039-letter-in-scene-match-cut/thumb.webp" alt="字母嵌进画面加动作匹配剪的演示截图" width="320"></a><br>
+<sub>FA-039</sub><br><strong>字母嵌进画面加动作匹配剪</strong><br><sub>Canvas 2D</sub><br>
+<a href="styles/fa-039-letter-in-scene-match-cut/SKILL.md">技法</a> · <a href="styles/fa-039-letter-in-scene-match-cut/demo/index.html">Demo</a>
+</td>
+</tr>
+<tr>
+<td width="33%" align="center" valign="top">
+<a href="styles/fa-040-rounded-shapes-figures-name-cards/SKILL.md"><img src="styles/fa-040-rounded-shapes-figures-name-cards/thumb.webp" alt="明亮圆润形状里的小人与入画名字卡的演示截图" width="320"></a><br>
+<sub>FA-040</sub><br><strong>明亮圆润形状里的小人与入画名字卡</strong><br><sub>Canvas 2D</sub><br>
+<a href="styles/fa-040-rounded-shapes-figures-name-cards/SKILL.md">技法</a> · <a href="styles/fa-040-rounded-shapes-figures-name-cards/demo/index.html">Demo</a>
+</td>
+<td width="33%" align="center" valign="top">
+<a href="styles/fa-041-organic-growth-sculpture/SKILL.md"><img src="styles/fa-041-organic-growth-sculpture/thumb.webp" alt="远看一体、近看千物的程序化生长雕塑的演示截图" width="320"></a><br>
+<sub>FA-041</sub><br><strong>远看一体、近看千物的程序化生长雕塑</strong><br><sub>WebGL · Canvas 2D</sub><br>
+<a href="styles/fa-041-organic-growth-sculpture/SKILL.md">技法</a> · <a href="styles/fa-041-organic-growth-sculpture/demo/index.html">Demo</a>
+</td>
+<td width="33%" align="center" valign="top">
+<a href="styles/fa-042-specimen-card-neon-monster/SKILL.md"><img src="styles/fa-042-specimen-card-neon-monster/thumb.webp" alt="标本卡开场加霓虹怪物的演示截图" width="320"></a><br>
+<sub>FA-042</sub><br><strong>标本卡开场加霓虹怪物</strong><br><sub>Canvas 2D</sub><br>
+<a href="styles/fa-042-specimen-card-neon-monster/SKILL.md">技法</a> · <a href="styles/fa-042-specimen-card-neon-monster/demo/index.html">Demo</a>
+</td>
+</tr>
+<tr>
+<td width="33%" align="center" valign="top">
+<a href="styles/fa-043-sound-sand-particles/SKILL.md"><img src="styles/fa-043-sound-sand-particles/thumb.webp" alt="声音可视化加实拍土砂与粒子的演示截图" width="320"></a><br>
+<sub>FA-043</sub><br><strong>声音可视化加实拍土砂与粒子</strong><br><sub>Canvas 2D · WebGL</sub><br>
+<a href="styles/fa-043-sound-sand-particles/SKILL.md">技法</a> · <a href="styles/fa-043-sound-sand-particles/demo/index.html">Demo</a>
+</td>
+<td width="33%" align="center" valign="top">
+<a href="styles/fa-044-exploded-teardown-cool-macro/SKILL.md"><img src="styles/fa-044-exploded-teardown-cool-macro/thumb.webp" alt="拆机爆炸图加冷色微距的演示截图" width="320"></a><br>
+<sub>FA-044</sub><br><strong>拆机爆炸图加冷色微距</strong><br><sub>WebGL 2</sub><br>
+<a href="styles/fa-044-exploded-teardown-cool-macro/SKILL.md">技法</a> · <a href="styles/fa-044-exploded-teardown-cool-macro/demo/index.html">Demo</a>
+</td>
+<td width="33%" align="center" valign="top">
+<a href="styles/fa-045-lorem-ipsum-rap-kinetic-type/SKILL.md"><img src="styles/fa-045-lorem-ipsum-rap-kinetic-type/thumb.webp" alt="字在说唱：涂鸦占位文字 MV的演示截图" width="320"></a><br>
+<sub>FA-045</sub><br><strong>字在说唱：涂鸦占位文字 MV</strong><br><sub>Canvas 2D</sub><br>
+<a href="styles/fa-045-lorem-ipsum-rap-kinetic-type/SKILL.md">技法</a> · <a href="styles/fa-045-lorem-ipsum-rap-kinetic-type/demo/index.html">Demo</a>
+</td>
+</tr>
+<tr>
+<td width="33%" align="center" valign="top">
+<a href="styles/fa-046-3d-icons-2d-ui-ai-platform/SKILL.md"><img src="styles/fa-046-3d-icons-2d-ui-ai-platform/thumb.webp" alt="3D 图标加 2D 界面讲 AI 产品的演示截图" width="320"></a><br>
+<sub>FA-046</sub><br><strong>3D 图标加 2D 界面讲 AI 产品</strong><br><sub>Canvas 2D · CSS</sub><br>
+<a href="styles/fa-046-3d-icons-2d-ui-ai-platform/SKILL.md">技法</a> · <a href="styles/fa-046-3d-icons-2d-ui-ai-platform/demo/index.html">Demo</a>
+</td>
+<td width="33%" align="center" valign="top">
+<a href="styles/fa-047-deep-sea-particle-swarm-threat/SKILL.md"><img src="styles/fa-047-deep-sea-particle-swarm-threat/thumb.webp" alt="深海里的粒子怪群讲看不见的威胁的演示截图" width="320"></a><br>
+<sub>FA-047</sub><br><strong>深海里的粒子怪群讲看不见的威胁</strong><br><sub>Canvas 2D</sub><br>
+<a href="styles/fa-047-deep-sea-particle-swarm-threat/SKILL.md">技法</a> · <a href="styles/fa-047-deep-sea-particle-swarm-threat/demo/index.html">Demo</a>
+</td>
+<td width="33%" align="center" valign="top">
+<a href="styles/fa-048-center-locked-match-cut/SKILL.md"><img src="styles/fa-048-center-locked-match-cut/thumb.webp" alt="死守画面中心的连续匹配剪的演示截图" width="320"></a><br>
+<sub>FA-048</sub><br><strong>死守画面中心的连续匹配剪</strong><br><sub>WebGL · Canvas 2D</sub><br>
+<a href="styles/fa-048-center-locked-match-cut/SKILL.md">技法</a> · <a href="styles/fa-048-center-locked-match-cut/demo/index.html">Demo</a>
+</td>
+</tr>
+<tr>
+<td width="33%" align="center" valign="top">
+<a href="styles/fa-049-expressionist-brush-3d-world/SKILL.md"><img src="styles/fa-049-expressionist-brush-3d-world/thumb.webp" alt="表现主义笔刷叠在 3D 角色世界上的演示截图" width="320"></a><br>
+<sub>FA-049</sub><br><strong>表现主义笔刷叠在 3D 角色世界上</strong><br><sub>Canvas 2D</sub><br>
+<a href="styles/fa-049-expressionist-brush-3d-world/SKILL.md">技法</a> · <a href="styles/fa-049-expressionist-brush-3d-world/demo/index.html">Demo</a>
+</td>
+<td width="33%" align="center" valign="top">
+<a href="styles/fa-050-handpainted-street-sign-maximalist/SKILL.md"><img src="styles/fa-050-handpainted-street-sign-maximalist/thumb.webp" alt="街角理发室的彩绘招牌的演示截图" width="320"></a><br>
+<sub>FA-050</sub><br><strong>街角理发室的彩绘招牌</strong><br><sub>Canvas 2D</sub><br>
+<a href="styles/fa-050-handpainted-street-sign-maximalist/SKILL.md">技法</a> · <a href="styles/fa-050-handpainted-street-sign-maximalist/demo/index.html">Demo</a>
+</td>
+<td width="33%" align="center" valign="top">
+<a href="styles/fa-051-shadow-ai-sparkle-agents-beam/SKILL.md"><img src="styles/fa-051-shadow-ai-sparkle-agents-beam/thumb.webp" alt="机柜前的微光：追踪影子代理的演示截图" width="320"></a><br>
+<sub>FA-051</sub><br><strong>机柜前的微光：追踪影子代理</strong><br><sub>WebGL · Canvas 2D</sub><br>
+<a href="styles/fa-051-shadow-ai-sparkle-agents-beam/SKILL.md">技法</a> · <a href="styles/fa-051-shadow-ai-sparkle-agents-beam/demo/index.html">Demo</a>
+</td>
+</tr>
+<tr>
+<td width="33%" align="center" valign="top">
+<a href="styles/fa-052-victorian-notebook-collage-logic/SKILL.md"><img src="styles/fa-052-victorian-notebook-collage-logic/thumb.webp" alt="维多利亚笔记本里的布尔与门的演示截图" width="320"></a><br>
+<sub>FA-052</sub><br><strong>维多利亚笔记本里的布尔与门</strong><br><sub>Canvas 2D</sub><br>
+<a href="styles/fa-052-victorian-notebook-collage-logic/SKILL.md">技法</a> · <a href="styles/fa-052-victorian-notebook-collage-logic/demo/index.html">Demo</a>
+</td>
+<td width="33%" align="center" valign="top">
+<a href="styles/fa-053-frozen-oil-city-dolly/SKILL.md"><img src="styles/fa-053-frozen-oil-city-dolly/thumb.webp" alt="同一秒的雨巷的演示截图" width="320"></a><br>
+<sub>FA-053</sub><br><strong>同一秒的雨巷</strong><br><sub>WebGL · Canvas 2D</sub><br>
+<a href="styles/fa-053-frozen-oil-city-dolly/SKILL.md">技法</a> · <a href="styles/fa-053-frozen-oil-city-dolly/demo/index.html">Demo</a>
+</td>
+<td width="33%" align="center" valign="top">
+<a href="styles/fa-054-freefall-helix-gallery/SKILL.md"><img src="styles/fa-054-freefall-helix-gallery/thumb.webp" alt="自由落体与螺旋画廊的演示截图" width="320"></a><br>
+<sub>FA-054</sub><br><strong>自由落体与螺旋画廊</strong><br><sub>WebGL 2 · Canvas 2D</sub><br>
+<a href="styles/fa-054-freefall-helix-gallery/SKILL.md">技法</a> · <a href="styles/fa-054-freefall-helix-gallery/demo/index.html">Demo</a>
+</td>
+</tr>
+</table>
+
+</details>
+
+<details>
+<summary><strong>平面印刷、光影与材质美学</strong> · 9 套</summary>
+
+<table>
+<tr>
+<td width="33%" align="center" valign="top">
+<a href="styles/fa-001-white-editorial-magazine-cover/SKILL.md"><img src="styles/fa-001-white-editorial-magazine-cover/thumb.webp" alt="纸间问集 · 白底杂志封面的演示截图" width="320"></a><br>
+<sub>FA-001</sub><br><strong>纸间问集 · 白底杂志封面</strong><br><sub>SVG · CSS</sub><br>
+<a href="styles/fa-001-white-editorial-magazine-cover/SKILL.md">技法</a> · <a href="styles/fa-001-white-editorial-magazine-cover/demo/index.html">Demo</a>
+</td>
+<td width="33%" align="center" valign="top">
+<a href="styles/fa-002-acid-graphics-psychedelic/SKILL.md"><img src="styles/fa-002-acid-graphics-psychedelic/thumb.webp" alt="酸性设计：霓虹颜料膜的演示截图" width="320"></a><br>
+<sub>FA-002</sub><br><strong>酸性设计：霓虹颜料膜</strong><br><sub>Canvas 2D · WebGL</sub><br>
+<a href="styles/fa-002-acid-graphics-psychedelic/SKILL.md">技法</a> · <a href="styles/fa-002-acid-graphics-psychedelic/demo/index.html">Demo</a>
+</td>
+<td width="33%" align="center" valign="top">
+<a href="styles/fa-003-aura-glow-luminous/SKILL.md"><img src="styles/fa-003-aura-glow-luminous/thumb.webp" alt="光晕美学的演示截图" width="320"></a><br>
+<sub>FA-003</sub><br><strong>光晕美学</strong><br><sub>WebGL</sub><br>
+<a href="styles/fa-003-aura-glow-luminous/SKILL.md">技法</a> · <a href="styles/fa-003-aura-glow-luminous/demo/index.html">Demo</a>
+</td>
+</tr>
+<tr>
+<td width="33%" align="center" valign="top">
+<a href="styles/fa-004-diffusion-gradient-blur/SKILL.md"><img src="styles/fa-004-diffusion-gradient-blur/thumb.webp" alt="弥散美学的演示截图" width="320"></a><br>
+<sub>FA-004</sub><br><strong>弥散美学</strong><br><sub>Canvas 2D</sub><br>
+<a href="styles/fa-004-diffusion-gradient-blur/SKILL.md">技法</a> · <a href="styles/fa-004-diffusion-gradient-blur/demo/index.html">Demo</a>
+</td>
+<td width="33%" align="center" valign="top">
+<a href="styles/fa-005-holographic-iridescent/SKILL.md"><img src="styles/fa-005-holographic-iridescent/thumb.webp" alt="全息美学的演示截图" width="320"></a><br>
+<sub>FA-005</sub><br><strong>全息美学</strong><br><sub>WebGL</sub><br>
+<a href="styles/fa-005-holographic-iridescent/SKILL.md">技法</a> · <a href="styles/fa-005-holographic-iridescent/demo/index.html">Demo</a>
+</td>
+<td width="33%" align="center" valign="top">
+<a href="styles/fa-006-liquid-chrome-metallic/SKILL.md"><img src="styles/fa-006-liquid-chrome-metallic/thumb.webp" alt="液态金属的演示截图" width="320"></a><br>
+<sub>FA-006</sub><br><strong>液态金属</strong><br><sub>WebGL</sub><br>
+<a href="styles/fa-006-liquid-chrome-metallic/SKILL.md">技法</a> · <a href="styles/fa-006-liquid-chrome-metallic/demo/index.html">Demo</a>
+</td>
+</tr>
+<tr>
+<td width="33%" align="center" valign="top">
+<a href="styles/fa-007-parametric-computational-design/SKILL.md"><img src="styles/fa-007-parametric-computational-design/thumb.webp" alt="参数化设计的演示截图" width="320"></a><br>
+<sub>FA-007</sub><br><strong>参数化设计</strong><br><sub>WebGL</sub><br>
+<a href="styles/fa-007-parametric-computational-design/SKILL.md">技法</a> · <a href="styles/fa-007-parametric-computational-design/demo/index.html">Demo</a>
+</td>
+<td width="33%" align="center" valign="top">
+<a href="styles/fa-008-thermal-imaging-heatmap/SKILL.md"><img src="styles/fa-008-thermal-imaging-heatmap/thumb.webp" alt="热成像美学的演示截图" width="320"></a><br>
+<sub>FA-008</sub><br><strong>热成像美学</strong><br><sub>Canvas 2D</sub><br>
+<a href="styles/fa-008-thermal-imaging-heatmap/SKILL.md">技法</a> · <a href="styles/fa-008-thermal-imaging-heatmap/demo/index.html">Demo</a>
+</td>
+<td width="33%" align="center" valign="top">
+<a href="styles/fa-009-xray-radiography-transparency/SKILL.md"><img src="styles/fa-009-xray-radiography-transparency/thumb.webp" alt="X光的演示截图" width="320"></a><br>
+<sub>FA-009</sub><br><strong>X光</strong><br><sub>Canvas 2D</sub><br>
+<a href="styles/fa-009-xray-radiography-transparency/SKILL.md">技法</a> · <a href="styles/fa-009-xray-radiography-transparency/demo/index.html">Demo</a>
+</td>
+</tr>
+</table>
+
+</details>
+
+<details>
+<summary><strong>暗黑、科幻与巨构建筑</strong> · 8 套</summary>
+
+<table>
+<tr>
+<td width="33%" align="center" valign="top">
+<a href="styles/fa-010-dark-art-deco/SKILL.md"><img src="styles/fa-010-dark-art-deco/thumb.webp" alt="暗黑装饰艺术的演示截图" width="320"></a><br>
+<sub>FA-010</sub><br><strong>暗黑装饰艺术</strong><br><sub>WebGL · Canvas 2D</sub><br>
+<a href="styles/fa-010-dark-art-deco/SKILL.md">技法</a> · <a href="styles/fa-010-dark-art-deco/demo/index.html">Demo</a>
+</td>
+<td width="33%" align="center" valign="top">
+<a href="styles/fa-011-dark-fantasy/SKILL.md"><img src="styles/fa-011-dark-fantasy/thumb.webp" alt="暗黑奇幻的演示截图" width="320"></a><br>
+<sub>FA-011</sub><br><strong>暗黑奇幻</strong><br><sub>Canvas 2D</sub><br>
+<a href="styles/fa-011-dark-fantasy/SKILL.md">技法</a> · <a href="styles/fa-011-dark-fantasy/demo/index.html">Demo</a>
+</td>
+<td width="33%" align="center" valign="top">
+<a href="styles/fa-012-dune-desert-monolith/SKILL.md"><img src="styles/fa-012-dune-desert-monolith/thumb.webp" alt="沙丘美学：风蚀独石的演示截图" width="320"></a><br>
+<sub>FA-012</sub><br><strong>沙丘美学：风蚀独石</strong><br><sub>WebGL 2</sub><br>
+<a href="styles/fa-012-dune-desert-monolith/SKILL.md">技法</a> · <a href="styles/fa-012-dune-desert-monolith/demo/index.html">Demo</a>
+</td>
+</tr>
+<tr>
+<td width="33%" align="center" valign="top">
+<a href="styles/fa-013-high-dimensional-geometry/SKILL.md"><img src="styles/fa-013-high-dimensional-geometry/thumb.webp" alt="高维美学的演示截图" width="320"></a><br>
+<sub>FA-013</sub><br><strong>高维美学</strong><br><sub>Canvas 2D</sub><br>
+<a href="styles/fa-013-high-dimensional-geometry/SKILL.md">技法</a> · <a href="styles/fa-013-high-dimensional-geometry/demo/index.html">Demo</a>
+</td>
+<td width="33%" align="center" valign="top">
+<a href="styles/fa-014-matrix-digital-rain/SKILL.md"><img src="styles/fa-014-matrix-digital-rain/thumb.webp" alt="矩阵美学的演示截图" width="320"></a><br>
+<sub>FA-014</sub><br><strong>矩阵美学</strong><br><sub>Canvas 2D</sub><br>
+<a href="styles/fa-014-matrix-digital-rain/SKILL.md">技法</a> · <a href="styles/fa-014-matrix-digital-rain/demo/index.html">Demo</a>
+</td>
+<td width="33%" align="center" valign="top">
+<a href="styles/fa-015-monumental-brutalism/SKILL.md"><img src="styles/fa-015-monumental-brutalism/thumb.webp" alt="纪念碑式粗野主义的演示截图" width="320"></a><br>
+<sub>FA-015</sub><br><strong>纪念碑式粗野主义</strong><br><sub>WebGL 2 · Canvas 2D</sub><br>
+<a href="styles/fa-015-monumental-brutalism/SKILL.md">技法</a> · <a href="styles/fa-015-monumental-brutalism/demo/index.html">Demo</a>
+</td>
+</tr>
+<tr>
+<td width="33%" align="center" valign="top">
+<a href="styles/fa-016-post-apocalyptic-megalophobia/SKILL.md"><img src="styles/fa-016-post-apocalyptic-megalophobia/thumb.webp" alt="末日巨物恐惧的演示截图" width="320"></a><br>
+<sub>FA-016</sub><br><strong>末日巨物恐惧</strong><br><sub>Canvas 2D</sub><br>
+<a href="styles/fa-016-post-apocalyptic-megalophobia/SKILL.md">技法</a> · <a href="styles/fa-016-post-apocalyptic-megalophobia/demo/index.html">Demo</a>
+</td>
+<td width="33%" align="center" valign="top">
+<a href="styles/fa-017-megastructure-aesthetic/SKILL.md"><img src="styles/fa-017-megastructure-aesthetic/thumb.webp" alt="巨构美学的演示截图" width="320"></a><br>
+<sub>FA-017</sub><br><strong>巨构美学</strong><br><sub>WebGL 2 · Canvas 2D</sub><br>
+<a href="styles/fa-017-megastructure-aesthetic/SKILL.md">技法</a> · <a href="styles/fa-017-megastructure-aesthetic/demo/index.html">Demo</a>
+</td>
+</tr>
+</table>
+
+</details>
+
+<details>
+<summary><strong>复古未来主义与朋克谱系</strong> · 8 套</summary>
+
+<table>
+<tr>
+<td width="33%" align="center" valign="top">
+<a href="styles/fa-018-atompunk-retrofuturism/SKILL.md"><img src="styles/fa-018-atompunk-retrofuturism/thumb.webp" alt="原子朋克的演示截图" width="320"></a><br>
+<sub>FA-018</sub><br><strong>原子朋克</strong><br><sub>Canvas 2D · WebGL</sub><br>
+<a href="styles/fa-018-atompunk-retrofuturism/SKILL.md">技法</a> · <a href="styles/fa-018-atompunk-retrofuturism/demo/index.html">Demo</a>
+</td>
+<td width="33%" align="center" valign="top">
+<a href="styles/fa-019-cyberpunk-neon-city/SKILL.md"><img src="styles/fa-019-cyberpunk-neon-city/thumb.webp" alt="赛博朋克霓虹街区的演示截图" width="320"></a><br>
+<sub>FA-019</sub><br><strong>赛博朋克霓虹街区</strong><br><sub>Canvas 2D</sub><br>
+<a href="styles/fa-019-cyberpunk-neon-city/SKILL.md">技法</a> · <a href="styles/fa-019-cyberpunk-neon-city/demo/index.html">Demo</a>
+</td>
+<td width="33%" align="center" valign="top">
+<a href="styles/fa-020-raypunk-retro-scifi/SKILL.md"><img src="styles/fa-020-raypunk-retro-scifi/thumb.webp" alt="射线朋克的演示截图" width="320"></a><br>
+<sub>FA-020</sub><br><strong>射线朋克</strong><br><sub>Canvas 2D</sub><br>
+<a href="styles/fa-020-raypunk-retro-scifi/SKILL.md">技法</a> · <a href="styles/fa-020-raypunk-retro-scifi/demo/index.html">Demo</a>
+</td>
+</tr>
+<tr>
+<td width="33%" align="center" valign="top">
+<a href="styles/fa-021-wasteland-punk/SKILL.md"><img src="styles/fa-021-wasteland-punk/thumb.webp" alt="废土朋克的演示截图" width="320"></a><br>
+<sub>FA-021</sub><br><strong>废土朋克</strong><br><sub>Canvas 2D</sub><br>
+<a href="styles/fa-021-wasteland-punk/SKILL.md">技法</a> · <a href="styles/fa-021-wasteland-punk/demo/index.html">Demo</a>
+</td>
+<td width="33%" align="center" valign="top">
+<a href="styles/fa-022-space-age-mod/SKILL.md"><img src="styles/fa-022-space-age-mod/thumb.webp" alt="太空时代的演示截图" width="320"></a><br>
+<sub>FA-022</sub><br><strong>太空时代</strong><br><sub>Canvas 2D</sub><br>
+<a href="styles/fa-022-space-age-mod/SKILL.md">技法</a> · <a href="styles/fa-022-space-age-mod/demo/index.html">Demo</a>
+</td>
+<td width="33%" align="center" valign="top">
+<a href="styles/fa-023-dieselpunk-industrial/SKILL.md"><img src="styles/fa-023-dieselpunk-industrial/thumb.webp" alt="柴油朋克的演示截图" width="320"></a><br>
+<sub>FA-023</sub><br><strong>柴油朋克</strong><br><sub>WebGL</sub><br>
+<a href="styles/fa-023-dieselpunk-industrial/SKILL.md">技法</a> · <a href="styles/fa-023-dieselpunk-industrial/demo/index.html">Demo</a>
+</td>
+</tr>
+<tr>
+<td width="33%" align="center" valign="top">
+<a href="styles/fa-024-soviet-futurism/SKILL.md"><img src="styles/fa-024-soviet-futurism/thumb.webp" alt="苏联未来主义的演示截图" width="320"></a><br>
+<sub>FA-024</sub><br><strong>苏联未来主义</strong><br><sub>Canvas 2D</sub><br>
+<a href="styles/fa-024-soviet-futurism/SKILL.md">技法</a> · <a href="styles/fa-024-soviet-futurism/demo/index.html">Demo</a>
+</td>
+<td width="33%" align="center" valign="top">
+<a href="styles/fa-025-steampunk-clockwork/SKILL.md"><img src="styles/fa-025-steampunk-clockwork/thumb.webp" alt="蒸汽朋克：怀表机芯的演示截图" width="320"></a><br>
+<sub>FA-025</sub><br><strong>蒸汽朋克：怀表机芯</strong><br><sub>WebGL 2</sub><br>
+<a href="styles/fa-025-steampunk-clockwork/SKILL.md">技法</a> · <a href="styles/fa-025-steampunk-clockwork/demo/index.html">Demo</a>
+</td>
+</tr>
+</table>
+
+</details>
+
+<details>
+<summary><strong>阈限空间与核心美学（-core）</strong> · 8 套</summary>
+
+<table>
+<tr>
+<td width="33%" align="center" valign="top">
+<a href="styles/fa-026-wastelandcore/SKILL.md"><img src="styles/fa-026-wastelandcore/thumb.webp" alt="荒原核的演示截图" width="320"></a><br>
+<sub>FA-026</sub><br><strong>荒原核</strong><br><sub>WebGL 2</sub><br>
+<a href="styles/fa-026-wastelandcore/SKILL.md">技法</a> · <a href="styles/fa-026-wastelandcore/demo/index.html">Demo</a>
+</td>
+<td width="33%" align="center" valign="top">
+<a href="styles/fa-027-backroomcore-liminal/SKILL.md"><img src="styles/fa-027-backroomcore-liminal/thumb.webp" alt="后室核的演示截图" width="320"></a><br>
+<sub>FA-027</sub><br><strong>后室核</strong><br><sub>WebGL</sub><br>
+<a href="styles/fa-027-backroomcore-liminal/SKILL.md">技法</a> · <a href="styles/fa-027-backroomcore-liminal/demo/index.html">Demo</a>
+</td>
+<td width="33%" align="center" valign="top">
+<a href="styles/fa-028-concretecore-minimal/SKILL.md"><img src="styles/fa-028-concretecore-minimal/thumb.webp" alt="混凝土核的演示截图" width="320"></a><br>
+<sub>FA-028</sub><br><strong>混凝土核</strong><br><sub>Canvas 2D</sub><br>
+<a href="styles/fa-028-concretecore-minimal/SKILL.md">技法</a> · <a href="styles/fa-028-concretecore-minimal/demo/index.html">Demo</a>
+</td>
+</tr>
+<tr>
+<td width="33%" align="center" valign="top">
+<a href="styles/fa-029-poolcore-liminal/SKILL.md"><img src="styles/fa-029-poolcore-liminal/thumb.webp" alt="泳池核的演示截图" width="320"></a><br>
+<sub>FA-029</sub><br><strong>泳池核</strong><br><sub>Canvas 2D</sub><br>
+<a href="styles/fa-029-poolcore-liminal/SKILL.md">技法</a> · <a href="styles/fa-029-poolcore-liminal/demo/index.html">Demo</a>
+</td>
+<td width="33%" align="center" valign="top">
+<a href="styles/fa-030-angelcore-ethereal/SKILL.md"><img src="styles/fa-030-angelcore-ethereal/thumb.webp" alt="天使核的演示截图" width="320"></a><br>
+<sub>FA-030</sub><br><strong>天使核</strong><br><sub>SVG · CSS</sub><br>
+<a href="styles/fa-030-angelcore-ethereal/SKILL.md">技法</a> · <a href="styles/fa-030-angelcore-ethereal/demo/index.html">Demo</a>
+</td>
+<td width="33%" align="center" valign="top">
+<a href="styles/fa-031-fairytalecore/SKILL.md"><img src="styles/fa-031-fairytalecore/thumb.webp" alt="童话核的演示截图" width="320"></a><br>
+<sub>FA-031</sub><br><strong>童话核</strong><br><sub>Canvas 2D</sub><br>
+<a href="styles/fa-031-fairytalecore/SKILL.md">技法</a> · <a href="styles/fa-031-fairytalecore/demo/index.html">Demo</a>
+</td>
+</tr>
+<tr>
+<td width="33%" align="center" valign="top">
+<a href="styles/fa-032-weirdcore-surreal/SKILL.md"><img src="styles/fa-032-weirdcore-surreal/thumb.webp" alt="怪核：进水的旧客厅的演示截图" width="320"></a><br>
+<sub>FA-032</sub><br><strong>怪核：进水的旧客厅</strong><br><sub>Canvas 2D</sub><br>
+<a href="styles/fa-032-weirdcore-surreal/SKILL.md">技法</a> · <a href="styles/fa-032-weirdcore-surreal/demo/index.html">Demo</a>
+</td>
+<td width="33%" align="center" valign="top">
+<a href="styles/fa-033-dreamcore-liminal/SKILL.md"><img src="styles/fa-033-dreamcore-liminal/thumb.webp" alt="梦核的演示截图" width="320"></a><br>
+<sub>FA-033</sub><br><strong>梦核</strong><br><sub>Canvas 2D</sub><br>
+<a href="styles/fa-033-dreamcore-liminal/SKILL.md">技法</a> · <a href="styles/fa-033-dreamcore-liminal/demo/index.html">Demo</a>
+</td>
+</tr>
+</table>
+
+</details>
+
+## 本地预览
+
+下载仓库后，用浏览器打开任一风格目录中的 `demo/index.html` 即可观看 9∶16 竖屏循环。也可以在仓库根目录启动本地服务：
+
+```sh
+python3 -m http.server 8000 --bind 127.0.0.1
 ```
-README.md        本文件
-INDEX.md         总索引（由 tools/build.py 生成，别手改）
-LICENSES.md      素材与许可登记（目前无外部素材）
-styles/          每个风格一个子目录：STY-xxx_短名/
-  demo/          自包含 HTML（index.html，可带 app.js / style.css）
-  SKILL.md       该风格的要点说明
-tools/           本机用的生成与检查脚本（build.py 收产物建索引；mkprompt.py 由风格卡生成给 Codex 的提示；run_card.sh 单张复刻；check.py 静态检查）
+
+以「霓虹标本卡」为例，在浏览器中打开以下地址即可停在第 6 秒：
+
+```text
+http://127.0.0.1:8000/styles/fa-042-specimen-card-neon-monster/demo/index.html?t=6
 ```
 
-## 生成方式（可接着做）
+去掉 `?t=6` 并刷新即可播放。要测试减弱动效，在系统辅助功能中开启「减少动态效果」，或在浏览器开发者工具中模拟 `prefers-reduced-motion: reduce`，再刷新不带参数的页面。画面会停在作品指定的代表帧，默认是第 6 秒。显式指定的 `?t=` 秒数优先。
 
-- 每张卡在专用的 Codex 隔离工作目录里跑一次 `codex exec -m gpt-6.2-astra -s workspace-write`（允许写工作目录），提示只含卡上的风格描述、约束和验收条件（见 tools/mkprompt.py），产物再拷进本仓库。
-- 静态检查只有：HTML 能被 `html.parser` 解析、JS 过 `node --check`、demo 里没有 http(s) 引用、SKILL.md 小节齐全。
-- 做完一批后运行 `python3 tools/build.py` 重建 INDEX.md，再 `git add -A && git commit`。
-- 暂不推送到 GitHub；要推须先经用户同意。
+## 仓库结构
 
-## 目录约定（FallArt，2026-12-08 起）
+```text
+README.md                  画廊入口
+INDEX.md                   逐项索引，由 build.py 生成
+LICENSES.md                素材来源与许可登记
+styles/
+└── <slug>/
+    ├── demo/              index.html、演示代码与定帧脚本
+    ├── SKILL.md           风格技法与提示词模板
+    ├── meta.json          标题、标签、来源、重制标记与代表帧时间
+    ├── example.png        1600 × 1000 画廊图
+    ├── thumb.webp         800 × 500 缩略图
+    └── shot_vertical.png  三个时刻的竖屏画面并排，标注各自时间
+tools/                     生成与校验脚本
+```
 
-- 每个风格的目录名用 ASCII slug：`styles/sty-043-sound-sand-particles/`。slug 在 `tools/meta.py` 的 `SLUGS` 里登记。
-- 每个风格目录放：
-  - `meta.json`：字段为 id, slug, title_zh, title_en, tags[], tech[], source{label,url,note}, preview, thumb, entry, interactive, needs_mic, license, license_note（可选，说明 MIT 仅指本仓库复刻代码）, date, published。`published` 默认 false，上线前要经审和用户确认。
-  - `demo/index.html`：入口固定，只用相对路径，不发任何外网请求。
-  - `SKILL.md`：该风格的要点说明。
-  - `example.png`：画廊预览图，1600×1000。
-  - `thumb.webp`：800×500（可选）。
-  - `shot_vertical.png`：竖屏 1080×1920，给用户看。
-- 所有画面都用代码做，严禁使用任何生图或生视频模型；截图只能是 demo 的真实截图（无头浏览器静态截图）。画廊图是把竖屏真实截图居中放到 1600×1000 画布上，两侧用同色底补齐，不改画面内容。
-- 校验：`python3 tools/meta.py [编号...]` 重新截图并生成画廊图，同时检查 meta.json 必填字段（id、slug、title_zh、source.url、preview、entry、published）。
+### 工具速查
 
-## 时间定位与联系图（2026-12-08 起）
+| 用途 | 工具 | 说明 |
+| --- | --- | --- |
+| 复刻单张风格卡 | [mkprompt.py](tools/mkprompt.py) · [run_card.sh](tools/run_card.sh) | 从风格卡生成文字提示，运行单张复刻。 |
+| 看图复刻 | [mkprompt_ref.py](tools/mkprompt_ref.py) · [run_ref.sh](tools/run_ref.sh) | 生成看图提示，随本地参考图交给 Codex。 |
+| 检查提示与产物 | [sanitize_check.py](tools/sanitize_check.py) · [check.py](tools/check.py) | 前者检查提示词中的私有信息，后者检查工作目录中的 HTML、JS、外链与手册结构。 |
+| 汇总入库 | [build.py](tools/build.py) | 收取工作目录中的产物并重建总索引。仅更新索引可加 `--index-only`。 |
+| 定帧与减弱动效 | [seek.js](tools/seek.js) · [motion.js](tools/motion.js) | 演示共用的时间定位与系统动效偏好脚本。 |
+| 截图与对照 | [shot.sh](tools/shot.sh) · [playwright_shot.js](tools/playwright_shot.js) · [compare.py](tools/compare.py) | 截取浏览器画面，在仓库外拼排参考图与复刻帧供对照。 |
+| 生成预览与校验 | [meta.py](tools/meta.py) · [tags.json](tools/tags.json) | 生成联系图和画廊图。运行 `python3 tools/meta.py --check` 只校验元数据、画廊图尺寸和受控标签。 |
 
-- 每个 demo 都带 `demo/seek.js`，支持 URL 参数 `?t=<秒>`：打开 `demo/index.html?t=6` 跳到第 6 秒并暂停；`?t=` 不带值或没有该参数时正常播放。seek.js 用虚拟时钟从 0 快进到 t，不改 demo 自身逻辑，所以主要画面要用 requestAnimationFrame 时间戳或 performance.now() 推进，不要用 CSS 动画驱动。
-- `shot_vertical.png` 是横排 3 联竖屏联系图（每格 1080×1920，格下标时间点），默认取 5%、50%、90% 时长处。
-- meta.json 可选字段：`duration_sec`（demo 一轮时长，秒）、`shot_times`（3 个截图时间点）、`representative_time`（example.png / thumb.webp 用哪一帧；须是 shot_times 之一，默认取中间那格）。
-- 生成：`python3 tools/meta.py [编号...]`。
+## 来源与许可
 
-## 减弱动效、画廊图与标签（2026-12-08 起）
-
-- **减弱动效**：每个 demo 带 `demo/motion.js`，响应系统的 `prefers-reduced-motion: reduce`：开启时 demo 停在代表帧（默认 6 秒，可在 `<html data-reduced-motion-t="秒">` 改）并暂停；未开启时不改变行为。URL 带 `?t=<秒>` 时由 seek.js 接管。
-- **画廊图**：`example.png` 固定 1600×1000，只由 `tools/meta.py` 生成；`tools/build.py` 不再拷贝它。竖屏内容看 `shot_vertical.png`。
-- **只校验**：`python3 tools/meta.py --check [编号...]` 只检查 meta.json 必填字段、图片尺寸、标签，不截图、不写文件。
-- **受控标签**：`meta.json` 的 `tags` 是对象 `{technique, use, tech}`，词表在 `tools/tags.json`，每组最多 8 个词，每张卡每组选 1–2 个：
-  - 技法 technique：粒子与颗粒、程序化纹理、等高线与地形、拼贴与手绘、轴测与几何体、抽象几何与形状隐喻、点阵与节点网络、声音可视化
-  - 用途 use：讲数据、讲 AI 原理、讲 AI 风险、讲系统与平台、讲科研与研究生日常、背景与转场、开场与片头
-  - 技术 tech：canvas2d、svg、webgl、css、html
-
-## 看图复刻（2026-12-09 起）
-
-- 从 STY-041 起改用「看图复刻」：先从风格卡 `source.url` 页面取 3–6 张参考图放进 `../refs/<编号>/`（不进本仓库），再把参考图用 `-i` 附给 `codex exec -m gpt-6.2-astra -c model_reasoning_effort="xhigh"`，让它照参考图复刻。完整步骤见上一级目录的 `HANDOFF.md`。
-- 相关工具：`tools/mkprompt_ref.py`（生成看图提示词）、`tools/run_ref.sh`（附参考图运行 Codex）、`tools/compare.py`（参考图与复刻帧的对照图，存 `../refs/<编号>/compare.png`）、`tools/sanitize_check.py`（提示词脱敏检查）。
-- 路径都用相对路径：风格卡默认 `../cards`，Codex 工作目录默认 `../codex_work`，参考图默认 `../refs`，可用环境变量 `AESTHETIC_CARDS`、`AESTHETIC_WORK`、`AESTHETIC_REFS` 覆盖。
-- meta.json 的 `review`：`v1` ＝ 文字描述复刻（STY-034..040、STY-043，保留，待出看图更新版）。
+各作品元数据中的 **MIT** 仅适用于本仓库原创的复刻代码。风格灵感来自各手册注明的原作，原作版权归各自权利人。仓库以文字和来源链接标注原作，不收录原作代码、素材或参考图。画廊所用图片均截自本仓库的程序化演示。详见[素材与许可登记](LICENSES.md)。

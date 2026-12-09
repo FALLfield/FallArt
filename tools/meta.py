@@ -1,69 +1,70 @@
 #!/usr/bin/env python3
 """每个已复刻风格目录：写 meta.json、生成画廊图（example.png 1600x1000、thumb.webp 800x500）、校验必填字段。
-用法: python3 tools/meta.py [STY-043 ...]   截图只用 demo 的真实截图（无头 Chrome），不用任何生图模型。
+用法: python3 tools/meta.py [FA-043 ...]   截图只用 demo 的真实截图（无头 Chrome），不用任何生图模型。
 源图: 竖屏 1080x1920 存为 shot_vertical.png；画廊图把这张竖屏截图居中放进 1600x1000 画布（两侧补同色底），不改画面内容。"""
 import os,sys,json,re,glob,subprocess
 from PIL import Image, ImageDraw, ImageFont
 import tempfile
-TMP=tempfile.mkdtemp(prefix='fallart_shots_')
+from pathlib import Path
+from style_ids import canonical_id
 REPO=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 STYLES=os.path.join(REPO,'styles')
 # 目录 slug（ASCII，FallArt 约定）；新风格在此登记
 SLUGS={
- 'STY-001':'sty-001-white-editorial-magazine-cover',
- 'STY-002':'sty-002-acid-graphics-psychedelic',
- 'STY-003':'sty-003-aura-glow-luminous',
- 'STY-004':'sty-004-diffusion-gradient-blur',
- 'STY-005':'sty-005-holographic-iridescent',
- 'STY-006':'sty-006-liquid-chrome-metallic',
- 'STY-007':'sty-007-parametric-computational-design',
- 'STY-008':'sty-008-thermal-imaging-heatmap',
- 'STY-009':'sty-009-xray-radiography-transparency',
- 'STY-010':'sty-010-dark-art-deco',
- 'STY-011':'sty-011-dark-fantasy',
- 'STY-012':'sty-012-dune-desert-monolith',
- 'STY-013':'sty-013-high-dimensional-geometry',
- 'STY-014':'sty-014-matrix-digital-rain',
- 'STY-015':'sty-015-monumental-brutalism',
- 'STY-016':'sty-016-post-apocalyptic-megalophobia',
- 'STY-017':'sty-017-megastructure-aesthetic',
- 'STY-018':'sty-018-atompunk-retrofuturism',
- 'STY-019':'sty-019-cyberpunk-neon-city',
- 'STY-020':'sty-020-raypunk-retro-scifi',
- 'STY-021':'sty-021-wasteland-punk',
- 'STY-022':'sty-022-space-age-mod',
- 'STY-023':'sty-023-dieselpunk-industrial',
- 'STY-024':'sty-024-soviet-futurism',
- 'STY-025':'sty-025-steampunk-clockwork',
- 'STY-026':'sty-026-wastelandcore',
- 'STY-027':'sty-027-backroomcore-liminal',
- 'STY-028':'sty-028-concretecore-minimal',
- 'STY-029':'sty-029-poolcore-liminal',
- 'STY-030':'sty-030-angelcore-ethereal',
- 'STY-031':'sty-031-fairytalecore',
- 'STY-032':'sty-032-weirdcore-surreal',
- 'STY-033':'sty-033-dreamcore-liminal',
- 'STY-043':'sty-043-sound-sand-particles',
- 'STY-034':'sty-034-abstract-shapes-data',
- 'STY-035':'sty-035-dot-network-print-paper',
- 'STY-036':'sty-036-contour-terrain-sound',
- 'STY-037':'sty-037-domain-warp-organic-texture',
- 'STY-038':'sty-038-optical-abstraction-chaos-to-geometry',
- 'STY-039':'sty-039-letter-in-scene-match-cut',
- 'STY-040':'sty-040-rounded-shapes-figures-name-cards',
- 'STY-041':'sty-041-organic-growth-sculpture',
- 'STY-042':'sty-042-specimen-card-neon-monster',
- 'STY-044':'sty-044-exploded-teardown-cool-macro',
- 'STY-045':'sty-045-lorem-ipsum-rap-kinetic-type',
- 'STY-046':'sty-046-3d-icons-2d-ui-ai-platform',
- 'STY-047':'sty-047-deep-sea-particle-swarm-threat',
- 'STY-048':'sty-048-center-locked-match-cut',
- 'STY-049':'sty-049-expressionist-brush-3d-world',
- 'STY-050':'sty-050-handpainted-street-sign-maximalist',
- 'STY-051':'sty-051-shadow-ai-sparkle-agents-beam',
- 'STY-052':'sty-052-victorian-notebook-collage-logic',
- 'STY-053':'sty-053-frozen-oil-city-dolly',
- 'STY-054':'sty-054-freefall-helix-gallery',
+ 'FA-001':'fa-001-white-editorial-magazine-cover',
+ 'FA-002':'fa-002-acid-graphics-psychedelic',
+ 'FA-003':'fa-003-aura-glow-luminous',
+ 'FA-004':'fa-004-diffusion-gradient-blur',
+ 'FA-005':'fa-005-holographic-iridescent',
+ 'FA-006':'fa-006-liquid-chrome-metallic',
+ 'FA-007':'fa-007-parametric-computational-design',
+ 'FA-008':'fa-008-thermal-imaging-heatmap',
+ 'FA-009':'fa-009-xray-radiography-transparency',
+ 'FA-010':'fa-010-dark-art-deco',
+ 'FA-011':'fa-011-dark-fantasy',
+ 'FA-012':'fa-012-dune-desert-monolith',
+ 'FA-013':'fa-013-high-dimensional-geometry',
+ 'FA-014':'fa-014-matrix-digital-rain',
+ 'FA-015':'fa-015-monumental-brutalism',
+ 'FA-016':'fa-016-post-apocalyptic-megalophobia',
+ 'FA-017':'fa-017-megastructure-aesthetic',
+ 'FA-018':'fa-018-atompunk-retrofuturism',
+ 'FA-019':'fa-019-cyberpunk-neon-city',
+ 'FA-020':'fa-020-raypunk-retro-scifi',
+ 'FA-021':'fa-021-wasteland-punk',
+ 'FA-022':'fa-022-space-age-mod',
+ 'FA-023':'fa-023-dieselpunk-industrial',
+ 'FA-024':'fa-024-soviet-futurism',
+ 'FA-025':'fa-025-steampunk-clockwork',
+ 'FA-026':'fa-026-wastelandcore',
+ 'FA-027':'fa-027-backroomcore-liminal',
+ 'FA-028':'fa-028-concretecore-minimal',
+ 'FA-029':'fa-029-poolcore-liminal',
+ 'FA-030':'fa-030-angelcore-ethereal',
+ 'FA-031':'fa-031-fairytalecore',
+ 'FA-032':'fa-032-weirdcore-surreal',
+ 'FA-033':'fa-033-dreamcore-liminal',
+ 'FA-043':'fa-043-sound-sand-particles',
+ 'FA-034':'fa-034-abstract-shapes-data',
+ 'FA-035':'fa-035-dot-network-print-paper',
+ 'FA-036':'fa-036-contour-terrain-sound',
+ 'FA-037':'fa-037-domain-warp-organic-texture',
+ 'FA-038':'fa-038-optical-abstraction-chaos-to-geometry',
+ 'FA-039':'fa-039-letter-in-scene-match-cut',
+ 'FA-040':'fa-040-rounded-shapes-figures-name-cards',
+ 'FA-041':'fa-041-organic-growth-sculpture',
+ 'FA-042':'fa-042-specimen-card-neon-monster',
+ 'FA-044':'fa-044-exploded-teardown-cool-macro',
+ 'FA-045':'fa-045-lorem-ipsum-rap-kinetic-type',
+ 'FA-046':'fa-046-3d-icons-2d-ui-ai-platform',
+ 'FA-047':'fa-047-deep-sea-particle-swarm-threat',
+ 'FA-048':'fa-048-center-locked-match-cut',
+ 'FA-049':'fa-049-expressionist-brush-3d-world',
+ 'FA-050':'fa-050-handpainted-street-sign-maximalist',
+ 'FA-051':'fa-051-shadow-ai-sparkle-agents-beam',
+ 'FA-052':'fa-052-victorian-notebook-collage-logic',
+ 'FA-053':'fa-053-frozen-oil-city-dolly',
+ 'FA-054':'fa-054-freefall-helix-gallery',
 }
 REQUIRED=['id','slug','title_zh','source.url','preview','entry','published']
 SHOT=os.path.join(os.path.dirname(os.path.abspath(__file__)),'shot.sh')
@@ -84,12 +85,17 @@ def validate(d):
     for k in REQUIRED:
         v=get(m,k)
         if v is None or v=='' or v==[]: errs.append('缺字段 '+k)
-    if m.get('published') is not False and m.get('published') is not True: errs.append('published 须为布尔值')
-    if m.get('slug') and not re.fullmatch(r'[a-z0-9]+(-[a-z0-9]+)*',m['slug']): errs.append('slug 非 ASCII slug')
-    if m.get('slug') and os.path.basename(d)!=m['slug']: errs.append('目录名与 slug 不一致')
-    for k in ('preview','entry'):
-        v=m.get(k)
-        if v and not os.path.exists(os.path.join(d,v)): errs.append(f'{k} 指向的文件不存在: {v}')
+    for field in ('published', 'remake'):
+        if type(m.get(field)) is not bool: errs.append(field + ' 须为布尔值')
+    sid=m.get('id')
+    if not isinstance(sid, str) or sid not in SLUGS or SLUGS[sid]!=m.get('slug'):
+        errs.append('编号与登记的 slug 不匹配')
+    if os.path.basename(d)!=m.get('slug'): errs.append('目录名与 slug 不一致')
+    for field,filename in [('preview','example.png'), ('thumb','thumb.webp'), ('entry','demo/index.html')]:
+        if m.get(field)!=filename: errs.append(field + ' 路径错误')
+    for filename in ('SKILL.md','demo/index.html','demo/seek.js','demo/motion.js',
+                     'thumb.webp','example.png','shot_vertical.png'):
+        if not os.path.isfile(os.path.join(d,filename)): errs.append('缺 '+filename)
     return errs
 
 def corner_color(im):
@@ -156,16 +162,32 @@ def check_images(d):
 def main():
     args=sys.argv[1:]
     check_only='--check' in args
-    want=[a for a in args if not a.startswith('--')]
-    for d in sorted(glob.glob(os.path.join(STYLES,'*'))):
-        mp=os.path.join(d,'meta.json')
-        if not os.path.exists(mp): continue
-        m=json.load(open(mp,encoding='utf-8'))
-        if want and m.get('id') not in want: continue
-        if check_only:
-            errs=validate(d)+check_images(d)+check_tags(m)
-            print(m.get('id'),os.path.basename(d),'CHECK OK' if not errs else 'CHECK FAIL',errs)
-            continue
+    want=[canonical_id(a) for a in args if not a.startswith('--')]
+    unknown=set(want)-SLUGS.keys()
+    if unknown: sys.exit('Unknown style IDs: '+', '.join(sorted(unknown)))
+    if check_only:
+        failed=False
+        if not want:
+            extra={p.name for p in Path(STYLES).iterdir() if p.is_dir()}-set(SLUGS.values())
+            if extra:
+                print('Unregistered directories:', sorted(extra))
+                failed=True
+        for sid in sorted(set(want) or SLUGS):
+            slug=SLUGS[sid]
+            d=os.path.join(STYLES,slug)
+            errs=validate(d)
+            if not errs:
+                with open(os.path.join(d,'meta.json'),encoding='utf-8') as f:
+                    errs.extend(check_tags(json.load(f)))
+                errs.extend(check_images(d))
+            print(sid,slug,'CHECK FAIL' if errs else 'CHECK OK',errs)
+            failed=failed or bool(errs)
+        sys.exit(int(failed))
+    TMP=tempfile.mkdtemp(prefix='fallart_shots_')
+    for sid in sorted(set(want) or SLUGS):
+        d=os.path.join(STYLES,SLUGS[sid])
+        with open(os.path.join(d,'meta.json'),encoding='utf-8') as f:
+            m=json.load(f)
         demo=os.path.join(d,'demo','index.html')
         vert=os.path.join(d,'shot_vertical.png')
         dur=float(m.get('duration_sec') or 12)

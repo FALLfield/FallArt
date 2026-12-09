@@ -1,13 +1,14 @@
 #!/usr/bin/env python3
 """由风格卡生成「看图复刻」提示词 codex_work/prompts/<编号>_ref.txt（参考图本身用 codex exec -i 附上，不写进提示词）。
-用法: python3 tools/mkprompt_ref.py STY-042
+用法: python3 tools/mkprompt_ref.py FA-042
 卡片目录默认 ../cards（交接包根目录下），可用 AESTHETIC_CARDS 覆盖；工作目录默认 ../codex_work，可用 AESTHETIC_WORK 覆盖。"""
-import sys,re,glob,os
+import sys,re,os
+from style_ids import canonical_id, card_path
 here=os.path.dirname(os.path.abspath(__file__)); root=os.path.dirname(os.path.dirname(here))
 CARDS=os.environ.get('AESTHETIC_CARDS',os.path.join(root,'cards'))
 WORK=os.environ.get('AESTHETIC_WORK',os.path.join(root,'codex_work'))
-sid=sys.argv[1]
-f=glob.glob(os.path.join(CARDS,f'*{sid}_*.md'))[0]
+sid=canonical_id(sys.argv[1])
+f=card_path(CARDS,sid)
 t=open(f,encoding='utf-8').read()
 keep=['色板','材质','镜头','节奏','字体','可复刻点','原文案（逐字）']
 body=''

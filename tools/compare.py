@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """对照图：上排参考图，下排复刻帧，存到 refs/<编号>/compare.png（不进 replicas 仓库）。
-用法: python3 tools/compare.py STY-042 [复刻帧时间点...]   默认 5%、50%、90% 时长
+用法: python3 tools/compare.py FA-042 [复刻帧时间点...]   默认 5%、50%、90% 时长
 复刻帧由 tools/shot.sh 用 ?t=<秒> 从 replicas/styles/<slug>/demo/index.html 真实截图。"""
 import os,sys,glob,json,subprocess,tempfile
 from PIL import Image,ImageDraw,ImageFont
@@ -8,13 +8,13 @@ here=os.path.dirname(os.path.abspath(__file__)); root=os.path.dirname(os.path.di
 REPO=os.path.join(os.path.dirname(here))
 refs_root=os.environ.get('AESTHETIC_REFS',os.path.join(root,'refs'))
 sys.path.insert(0,here); from meta import SLUGS
-sid=sys.argv[1]
+from style_ids import canonical_id, reference_images
+sid=canonical_id(sys.argv[1])
 slug=SLUGS.get(sid,sid.lower()); d=os.path.join(REPO,'styles',slug)
 m=json.load(open(os.path.join(d,'meta.json'),encoding='utf-8'))
 dur=float(m.get('duration_sec') or 12)
 times=[float(x) for x in sys.argv[2:]] or m.get('shot_times') or [round(dur*.05,1),round(dur*.5,1),round(dur*.9,1)]
-refs=sorted(f for f in glob.glob(os.path.join(refs_root,sid,'r*.*')) if f.lower().endswith(('.jpg','.jpeg','.png','.webp')))
-if not refs: sys.exit('no refs in '+os.path.join(refs_root,sid))
+refs=reference_images(refs_root,sid)
 tmp=tempfile.mkdtemp(prefix='cmp_'); reps=[]
 for i,t in enumerate(times):
     f=os.path.join(tmp,f'rep{i}.png')
@@ -47,4 +47,4 @@ def place(img,col,cw,ch,y,label):
 for i,f in enumerate(refs): place(f,i,RW,RH,GAP,'ref '+os.path.basename(f))
 y2=GAP+RH+LAB+GAP
 for i,(t,f) in enumerate(reps): place(f,i,PW,PH,y2,f'replica t = {t:g} s')
-out=os.path.join(refs_root,sid,'compare.png'); sheet.save(out); print(out,sheet.size)
+out=refs[0].parent/'compare.png'; sheet.save(out); print(out,sheet.size)

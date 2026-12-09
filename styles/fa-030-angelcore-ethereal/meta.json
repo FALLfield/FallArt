@@ -1,0 +1,49 @@
+{
+  "id": "FA-030",
+  "slug": "fa-030-angelcore-ethereal",
+  "title_zh": "天使核",
+  "title_en": "Angelcore",
+  "tags": {
+    "technique": [
+      "拼贴与手绘",
+      "程序化纹理"
+    ],
+    "use": [
+      "开场与片头",
+      "背景与转场"
+    ],
+    "tech": [
+      "svg",
+      "css"
+    ]
+  },
+  "tech": [
+    "HTML",
+    "CSS",
+    "SVG",
+    "JavaScript"
+  ],
+  "source": {
+    "label": "抖音 · 审美积累「这些艺术风格你认识吗」",
+    "url": "https://www.douyin.com/video/7708005846505391013",
+    "note": "只复刻风格，未用原素材"
+  },
+  "preview": "example.png",
+  "thumb": "thumb.webp",
+  "entry": "demo/index.html",
+  "interactive": false,
+  "needs_mic": false,
+  "license": "MIT",
+  "license_note": "MIT 仅指本仓库复刻代码；原作版权归原作者，未使用原作素材",
+  "date": "2026-12-09",
+  "published": false,
+  "duration_sec": 13.8,
+  "shot_times": [
+    0.7,
+    6.9,
+    12.4
+  ],
+  "representative_time": 6.9,
+  "review": "ref",
+  "remake": false
+}

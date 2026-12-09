@@ -1,0 +1,50 @@
+{
+  "id": "FA-054",
+  "slug": "fa-054-freefall-helix-gallery",
+  "title_zh": "自由落体与螺旋画廊",
+  "title_en": "Free Fall in a Helix Gallery",
+  "tags": {
+    "technique": [
+      "轴测与几何体",
+      "程序化纹理"
+    ],
+    "use": [
+      "开场与片头",
+      "背景与转场"
+    ],
+    "tech": [
+      "webgl",
+      "canvas2d"
+    ]
+  },
+  "tech": [
+    "HTML",
+    "CSS",
+    "JavaScript",
+    "WebGL 2",
+    "Canvas 2D"
+  ],
+  "source": {
+    "label": "Codrops · 6G Studio Portfolio",
+    "url": "https://tympanus.net/codrops/2026/12/04/6g-studio-portfolio/",
+    "note": "只复刻风格，未用原素材"
+  },
+  "preview": "example.png",
+  "thumb": "thumb.webp",
+  "entry": "demo/index.html",
+  "interactive": true,
+  "needs_mic": false,
+  "license": "MIT",
+  "license_note": "MIT 仅指本仓库复刻代码；原作版权归原作者，未使用原作素材",
+  "date": "2026-12-09",
+  "published": false,
+  "duration_sec": 12,
+  "shot_times": [
+    0.6,
+    6,
+    10.8
+  ],
+  "representative_time": 6,
+  "review": "ref",
+  "remake": false
+}

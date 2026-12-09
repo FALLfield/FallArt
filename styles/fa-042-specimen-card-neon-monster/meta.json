@@ -1,0 +1,48 @@
+{
+  "id": "FA-042",
+  "slug": "fa-042-specimen-card-neon-monster",
+  "title_zh": "标本卡开场加霓虹怪物",
+  "title_en": "Specimen Card and Neon Creature",
+  "tags": {
+    "technique": [
+      "拼贴与手绘",
+      "程序化纹理"
+    ],
+    "use": [
+      "开场与片头",
+      "讲 AI 原理"
+    ],
+    "tech": [
+      "canvas2d"
+    ]
+  },
+  "tech": [
+    "HTML",
+    "CSS",
+    "Canvas 2D",
+    "JavaScript"
+  ],
+  "source": {
+    "label": "Zehao (Tara) Hou《The 70 Deadly Sins of the 21st Century》 · Motionographer",
+    "url": "https://motionographer.com/quickie/zehao-tara-hou-the-70-deadly-sins-of-the-21st-century/",
+    "note": "只复刻风格，未用原素材"
+  },
+  "preview": "example.png",
+  "thumb": "thumb.webp",
+  "entry": "demo/index.html",
+  "interactive": false,
+  "needs_mic": false,
+  "license": "MIT",
+  "license_note": "MIT 仅指本仓库复刻代码；原作版权归原作者，未使用原作素材",
+  "date": "2026-12-09",
+  "published": false,
+  "duration_sec": 12,
+  "shot_times": [
+    0.6,
+    6,
+    10.8
+  ],
+  "representative_time": 6,
+  "review": "ref",
+  "remake": false
+}

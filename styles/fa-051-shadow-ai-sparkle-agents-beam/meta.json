@@ -1,0 +1,50 @@
+{
+  "id": "FA-051",
+  "slug": "fa-051-shadow-ai-sparkle-agents-beam",
+  "title_zh": "机柜前的微光：追踪影子代理",
+  "title_en": "Shadow Agent in the Spotlight",
+  "tags": {
+    "technique": [
+      "抽象几何与形状隐喻",
+      "程序化纹理"
+    ],
+    "use": [
+      "讲 AI 风险",
+      "讲系统与平台"
+    ],
+    "tech": [
+      "webgl",
+      "canvas2d"
+    ]
+  },
+  "tech": [
+    "HTML",
+    "CSS",
+    "WebGL",
+    "Canvas 2D",
+    "JavaScript"
+  ],
+  "source": {
+    "label": "Motionographer · Scholar × Okta",
+    "url": "https://motionographer.com/news/scholar-okta-shadow-ai-agents-mike-tavarez/",
+    "note": "只复刻风格，未用原素材"
+  },
+  "preview": "example.png",
+  "thumb": "thumb.webp",
+  "entry": "demo/index.html",
+  "interactive": false,
+  "needs_mic": false,
+  "license": "MIT",
+  "license_note": "MIT 仅指本仓库复刻代码；原作版权归原作者，未使用原作素材",
+  "date": "2026-12-09",
+  "published": false,
+  "duration_sec": 12.6,
+  "shot_times": [
+    0.63,
+    6.3,
+    11.34
+  ],
+  "representative_time": 6.3,
+  "review": "ref",
+  "remake": false
+}

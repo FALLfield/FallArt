@@ -1,0 +1,50 @@
+{
+  "id": "FA-010",
+  "slug": "fa-010-dark-art-deco",
+  "title_zh": "暗黑装饰艺术",
+  "title_en": "Dark Art Deco",
+  "tags": {
+    "technique": [
+      "程序化纹理",
+      "抽象几何与形状隐喻"
+    ],
+    "use": [
+      "开场与片头",
+      "背景与转场"
+    ],
+    "tech": [
+      "webgl",
+      "canvas2d"
+    ]
+  },
+  "tech": [
+    "HTML",
+    "CSS",
+    "WebGL",
+    "Canvas 2D",
+    "JavaScript"
+  ],
+  "source": {
+    "label": "抖音 · 这些艺术风格你认识吗",
+    "url": "https://www.douyin.com/video/7710471301564020721",
+    "note": "只复刻风格，未用原素材"
+  },
+  "preview": "example.png",
+  "thumb": "thumb.webp",
+  "entry": "demo/index.html",
+  "interactive": false,
+  "needs_mic": false,
+  "license": "MIT",
+  "license_note": "MIT 仅指本仓库复刻代码；原作版权归原作者，未使用原作素材",
+  "date": "2026-12-09",
+  "published": false,
+  "duration_sec": 13.6,
+  "shot_times": [
+    0.68,
+    6.8,
+    12.24
+  ],
+  "representative_time": 6.8,
+  "review": "ref",
+  "remake": false
+}

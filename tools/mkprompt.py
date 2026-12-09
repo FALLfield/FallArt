@@ -1,9 +1,10 @@
-import sys,re,glob,os
+import sys,re,os
+from style_ids import canonical_id, card_path
 CARDS=os.environ.get('AESTHETIC_CARDS',os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))),'..','cards'))
-sid=sys.argv[1]
-f=glob.glob(os.path.join(CARDS,f'*{sid}_*.md'))[0]
+sid=canonical_id(sys.argv[1])
+f=card_path(CARDS,sid)
 t=open(f,encoding='utf-8').read()
-title=t.splitlines()[0].lstrip('# ').strip()
+title=re.sub(r'^STY-(?=\d{3})','FA-',t.splitlines()[0].lstrip('# ').strip())
 keep=['色板','材质','镜头','节奏','字体','可复刻点','原文案（逐字）']
 secs=re.split(r'^## ',t,flags=re.M)[1:]
 body=''
