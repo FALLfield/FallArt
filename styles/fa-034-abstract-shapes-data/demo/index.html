@@ -1,83 +1,18 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="zh-Hans" data-reduced-motion-t="6">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="color-scheme" content="dark">
-  <title>抽象几何数据动效</title>
+  <title>抽象数据动效</title>
   <link rel="stylesheet" href="style.css">
-  <script src="seek.js"></script>
-<script src="motion.js"></script>
-  <script defer src="app.js"></script>
 </head>
 <body>
-  <main aria-label="抽象几何数据动效">
-    <figure class="frame" aria-label="12 秒循环图解">
-      <div class="stage" data-phase="0">
-        <svg id="poster" viewBox="0 0 540 960" role="img" aria-labelledby="art-title art-desc" lang="en">
-          <title id="art-title">Data blocks</title>
-          <desc id="art-desc">Three tagged units stack, join into a processing plane, and rise into three output columns.</desc>
-          <defs>
-            <linearGradient id="beam" x1="0" x2="0" y1="0" y2="1" gradientUnits="objectBoundingBox">
-              <stop stop-color="#a68aff" offset="0"/>
-              <stop stop-color="#c5b5ff" offset=".62"/>
-              <stop stop-color="#d6ccfa" stop-opacity=".15" offset="1"/>
-            </linearGradient>
-            <clipPath id="heading-clip"><rect x="20" y="90" width="500" height="226"/></clipPath>
-          </defs>
-
-          <g class="masthead">
-            <rect x="32" y="32" width="87" height="28" rx="14" fill="var(--ink)"/>
-            <text id="figure-number" x="75.5" y="51" text-anchor="middle" class="mono figure-number">FIG. 01</text>
-            <text id="chapter" x="132" y="52" class="mono chapter">INPUT</text>
-            <g id="chapters" transform="translate(457 40)" aria-hidden="true">
-              <rect width="14" height="12"/><rect x="18" width="14" height="12"/><rect x="36" width="14" height="12"/>
-            </g>
-          </g>
-          <g clip-path="url(#heading-clip)">
-            <g id="heading" class="headline">
-              <text id="line-one" x="29" y="182">Data</text>
-              <text id="line-two" x="29" y="279">blocks.</text>
-            </g>
-          </g>
-
-          <g id="construction" fill="none" stroke="var(--ink)" stroke-width="1">
-            <path id="footprint" stroke-dasharray="3 5"/>
-            <g id="plumbs" stroke-dasharray="2 6"></g>
-            <g id="register" stroke-width="1.1"></g>
-          </g>
-          <g id="units"></g>
-          <g id="signals"></g>
-          <g id="tags"></g>
-          <g id="values" class="mono values" text-anchor="middle"></g>
-
-          <g aria-hidden="true" fill="none" stroke="var(--ink)">
-            <path d="M32 797.5H508" stroke-width="1.4"/>
-            <path d="M347 815V870" opacity=".27"/>
-            <path d="M32 890.5H508" opacity=".4"/>
-          </g>
-          <g lang="en">
-            <text class="mono spec-label" x="32" y="827">CONFIGURATION</text>
-            <text class="mono spec-label" x="368" y="827" id="metric-name">UNITS</text>
-            <text class="spec-value" id="configuration" x="30" y="868">Stacked</text>
-            <text class="spec-value" id="metric" x="366" y="868">03</text>
-          </g>
-        </svg>
-        <div class="transport" role="group" aria-label="播放控制">
-          <button type="button" id="play" aria-label="暂停动画" title="暂停动画">
-            <svg viewBox="0 0 24 24" aria-hidden="true">
-              <path class="pause-icon" d="M6 4h4v16H6zM14 4h4v16h-4z"/>
-              <path class="play-icon" d="M6 3l14 9-14 9z"/>
-            </svg>
-          </button>
-          <div class="scrubber">
-            <div class="track" aria-hidden="true"></div>
-            <input id="seek" type="range" min="0" max="12" step=".01" value="0" aria-label="动画时间，单位为秒">
-          </div>
-          <output class="clock mono" id="clock" aria-hidden="true">00:00 / 00:12</output>
-        </div>
-      </div>
-    </figure>
+  <main>
+    <canvas width="720" height="1280" role="img"
+      aria-label="黑色条板中的矩形展开成彩色条带，汇聚为三层阶梯状数据卷，再铺展成横贯画面的波带。"></canvas>
   </main>
+  <script src="seek.js"></script>
+  <script src="motion.js"></script>
+  <script src="app.js"></script>
 </body>
 </html>

@@ -1,299 +1,368 @@
-'use strict';
-
 (() => {
-  const byId = id => document.getElementById(id);
-  const poster = byId('poster');
-  const stage = document.querySelector('.stage');
-  const svg = (name, parent, attributes = {}) => {
-    const element = document.createElementNS(poster.namespaceURI, name);
-    for (const [key, value] of Object.entries(attributes)) element.setAttribute(key, value);
-    parent.append(element);
-    return element;
-  };
-  const group = (parent, attributes) => svg('g', parent, attributes);
-  const rect = (parent, x, y, width, height, fill) => svg('rect', parent, {x, y, width, height, fill});
-  const path = (parent, d, stroke, width) => svg('path', parent, {d, stroke, 'stroke-width': width, fill: 'none'});
-  const write = (parent, attributes, content) => {
-    const element = svg('text', parent, attributes);
-    element.textContent = content;
-    return element;
-  };
-  const mix = (a, b, t) => a + (b - a) * t;
-  const clamp = t => Math.max(0, Math.min(1, t));
-  const ease = t => t * t * t * (t * (t * 6 - 15) + 10);
-  const fade = (element, opacity) => element.setAttribute('opacity', opacity);
-  const transform = (element, value) => element.setAttribute('transform', value);
-  const matrix = (element, ...values) => transform(element, 'matrix(' + values.join(' ') + ')');
+  'use strict';
 
-  const duration = 12;
-  const chapterLength = 4;
-  const hold = 2.8;
-  const slope = .30;
-  const retreat = .62;
-  const phases = [
-    {chapter: 'INPUT', title: ['Data', 'blocks.'], layout: 'Stacked', metric: 'UNITS', count: '03'},
-    {chapter: 'PLATFORM', title: ['Shared', 'plane.'], layout: 'Unified', metric: 'PLANES', count: '01'},
-    {chapter: 'OUTPUT', title: ['Output', 'levels.'], layout: 'Measured', metric: 'COLUMNS', count: '03'}
-  ];
-  // Each unit keeps its mesh and field identity in all three configurations.
-  // Coordinates refer to the front-left top corner, in the 540 × 960 artboard.
-  const poses = [
-    [
-      {x: 74, y: 407, w: 226, d: 108, h: 58, tx: 447, ty: 356},
-      {x: 47, y: 516, w: 226, d: 108, h: 58, tx: 70, ty: 455},
-      {x: 82, y: 625, w: 226, d: 108, h: 58, tx: 452, ty: 665}
-    ],
-    [
-      {x: 54, y: 563, w: 85, d: 160, h: 20, tx: 88, ty: 653},
-      {x: 139, y: 588.5, w: 85, d: 160, h: 20, tx: 222, ty: 693},
-      {x: 224, y: 614, w: 85, d: 160, h: 20, tx: 367, ty: 674}
-    ],
-    [
-      {x: 52, y: 573, w: 81, d: 45, h: 96, tx: 76, ty: 716},
-      {x: 181, y: 515.7, w: 81, d: 45, h: 192, tx: 204, ty: 751},
-      {x: 310, y: 458.4, w: 81, d: 45, h: 288, tx: 451, ty: 761}
-    ]
-  ];
-  const fields = ['KEY', 'LOC', 'ID'];
-  const units = [];
-  const tags = [];
-  const values = [];
-  const plumbs = [];
+  const canvas = document.querySelector('canvas');
+  const ctx = canvas.getContext('2d', { alpha: false });
+  const W = 720;
+  const H = 1280;
+  const LOOP = 12;
+  const COLS = 24;
+  const TAU = 2 * Math.PI;
+  const p = {
+    paper: '#fff7e6', white: '#fffefb', lemon: '#f3ff8f', gold: '#ffdb78',
+    coral: '#ffa477', blush: '#edb5bd', lilac: '#d2c5eb', iris: '#b9c5ec',
+    blue: '#7dbfe5', mint: '#c4e2cd', sage: '#90a596', cream: '#f0f1de',
+    ink: '#161514', coal: '#2e2a28', clay: '#654740', steel: '#536b7a'
+  };
+  const mix = (a, b, n) => a + (b - a) * n;
+  const limit = (x, a, b) => Math.max(a, Math.min(b, x));
+  function ease(a, b, t) {
+    const u = limit((t - a) / (b - a), 0, 1);
+    return u * u * (3 - 2 * u);
+  }
+  function noise(n) {
+    const h = Math.sin(127.1 * n + 311.7) * 43758.5453;
+    return h - Math.floor(h);
+  }
 
-  function makeUnit(index) {
-    const root = group(byId('units'));
-    const top = group(root);
-    rect(top, 0, 0, 240, 108, 'var(--top)');
-    const lid = group(top);
-    path(lid, 'M7 7H233V101H7Z', 'var(--edge)', .7);
-    // Elongated ventilation slots and a compact port matrix on the lid.
-    for (let n = 0; n < 17; n++) {
-      const x = 19 + n * 8.1;
-      const slot = rect(lid, x, 19, 3.6, 69, '#10130f');
-      slot.setAttribute('rx', 1.8);
-      path(lid, 'M' + (x + 4.3) + ' 20v66', 'var(--machining)', .75);
+  // A shared strip of pigment for each face. Adjacent tiles sample adjacent
+  // sections, so large fields of colour continue across the steps.
+  const ATLAS_W = 1536;
+  const ATLAS_H = 96;
+  function pigment(stops, inlays = []) {
+    const sheet = document.createElement('canvas');
+    sheet.width = ATLAS_W;
+    sheet.height = ATLAS_H;
+    const g = sheet.getContext('2d');
+    const wash = g.createLinearGradient(0, 0, ATLAS_W, 0);
+    for (const [pos, key] of stops) wash.addColorStop(pos, p[key]);
+    g.fillStyle = wash;
+    g.fillRect(0, 0, ATLAS_W, ATLAS_H);
+    for (const [start, end, direction] of inlays) {
+      const x = start * ATLAS_W;
+      const w = (end - start) * ATLAS_W;
+      const verticalBars = direction === 'bars';
+      const foil = verticalBars
+        ? g.createLinearGradient(x, 0, x + w, 0)
+        : g.createLinearGradient(0, 0, 0, ATLAS_H);
+      const colors = [
+        [0, 'mint'], [.14, 'blue'], [.28, 'steel'], [.35, 'coal'],
+        [.44, 'iris'], [.59, 'cream'], [.68, 'gold'], [.77, 'coral'],
+        [.85, 'paper'], [1, 'mint']
+      ];
+      for (const [pos, key] of colors) foil.addColorStop(pos, p[key]);
+      g.fillStyle = foil;
+      g.fillRect(x, 0, w, ATLAS_H);
+      const length = verticalBars ? Math.ceil(w) : ATLAS_H;
+      for (let j = 0; j < length; j++) {
+        g.fillStyle = noise(j) > .5 ? '#fff9ec' : '#35343b';
+        g.globalAlpha = .014 + .035 * noise(j + 53);
+        if (verticalBars) g.fillRect(x + j, 0, 1, ATLAS_H);
+        else g.fillRect(x, j, w, 1);
+      }
+      g.globalAlpha = 1;
     }
-    rect(lid, 171, 20, 48, 2, 'var(--machining)');
-    for (let row = 0; row < 4; row++) {
-      for (let col = 0; col < 7; col++) {
-        rect(lid, 171 + col * 7, 34 + row * 7, 2.5, 2.5, 'var(--machining)');
+    return sheet;
+  }
+
+  const enamel = pigment([[0,'sage'], [.22,'mint'], [.45,'mint'], [.7,'cream'], [1,'sage']]);
+  const citrus = pigment([[0,'lilac'], [.2,'blush'], [.4,'coral'], [.54,'coral'], [.8,'gold'], [1,'lemon']]);
+  const sky = pigment([[0,'mint'], [.28,'blue'], [.48,'blue'], [.78,'iris'], [1,'lilac']]);
+  const charcoal = pigment([[0,'coal'], [.31,'coal'], [.49,'ink'], [.65,'coal'], [1,'coal']]);
+  const plum = pigment([[0,'coal'], [.5,'clay'], [1,'clay']]);
+  const citron = pigment([[0,'sage'], [.22,'mint'], [.62,'lemon'], [.82,'lemon'], [1,'gold']]);
+  const lilac = pigment([[0,'blush'], [.3,'lilac'], [.72,'lilac'], [1,'iris']]);
+  const porcelain = pigment([[0,'paper'], [.44,'cream'], [.83,'mint'], [1,'sage']]);
+  const topPaper = pigment([[0,'mint'], [.16,'mint'], [.31,'lemon'], [.47,'gold'],
+    [.62,'coral'], [.74,'coral'], [.91,'blush'], [1,'lilac']], [[.81,.91,'bars']]);
+  const topEdge = pigment([[0,'steel'], [.17,'blue'], [.44,'blue'], [.72,'iris'],
+    [.86,'lilac'], [1,'mint']], [[.06,.22,'bars']]);
+  const middlePaper = pigment([[0,'mint'], [.25,'sage'], [.53,'sage'], [.83,'mint'],
+    [1,'lemon']], [[.61,.84,'streak']]);
+  const middleEdge = pigment([[0,'lilac'], [.23,'blush'], [.49,'coral'],
+    [.73,'gold'], [1,'lemon']], [[.02,.19,'bars']]);
+  const basePaper = pigment([[0,'blue'], [.22,'iris'], [.45,'lilac'],
+    [.72,'lilac'], [.93,'blush'], [1,'coral']], [[.73,.92,'bars']]);
+  const well = pigment([[0,'clay'], [.26,'coal'], [.64,'coal'], [.85,'steel'], [1,'sage']]);
+  const ringPaint = [
+    [well, basePaper, basePaper, charcoal, enamel],
+    [well, middlePaper, middlePaper, middleEdge, lilac],
+    [well, topPaper, topPaper, topEdge, citron]
+  ];
+  const wavePaint = [sky, charcoal, enamel, citrus, citron, sky, plum, charcoal,
+    enamel, topPaper, porcelain, lilac, charcoal, middleEdge, sky];
+  const rackLight = pigment([[0,'cream'], [.25,'paper'], [.65,'mint'], [1,'cream']],
+    [[0,.24,'bars'], [.24,.58,'bars'], [.58,.80,'bars'], [.80,1,'bars']]);
+
+  // The first index selects a turn, the second a surface of that turn.
+  // Painter's order runs from the lowest turn up to the open top.
+  const cells = [];
+  for (let row = 0; row < 15; row++) {
+    for (let col = 0; col < COLS; col++) {
+      cells.push({
+        row, col, turn: Math.floor(row / 5), face: row % 5,
+        u: (col + .5) / COLS,
+        seed: noise(row * COLS + col),
+        marked: (col * 7 + row * 11) % 13 === 1
+      });
+    }
+  }
+
+  // Axis angle, body width, and centre of each oversized cabinet.
+  const cabinets = [
+    [1.91, 133, -28, 535], [1.32, 156, 575, 515], [1.78, 115, 131, 773],
+    [1.16, 191, 353, 628], [1.94, 108, 735, 745]
+  ];
+  const panelWidths = [0, .105, .935, 1];
+  function cabinetPose(cell, t) {
+    const rack = Math.floor(cell.row / 3);
+    const panel = cell.row % 3;
+    const [angle, width, cx, cy] = cabinets[rack];
+    const beat = TAU * t / LOOP;
+    const a = angle + .023 * Math.sin(beat + rack);
+    const pitch = 79;
+    const axis = (cell.col - 11.5) * pitch + 40 * Math.sin(beat + 1.6 * rack);
+    const across = (panelWidths[panel] + panelWidths[panel + 1] - 1) * width / 2;
+    return {
+      x: cx + axis * Math.cos(a) - across * Math.sin(a),
+      y: cy + axis * Math.sin(a) + across * Math.cos(a),
+      w: pitch, h: (panelWidths[panel + 1] - panelWidths[panel]) * width, a
+    };
+  }
+
+  function coilPose(cell, t) {
+    const { turn, face } = cell;
+    const beat = TAU * (t - 6) / LOOP;
+    const rx = [263, 279, 288][turn];
+    const ry = [119, 126, 133][turn];
+    const cx = [320, 345, 371][turn] + (turn + 1) * 4 * Math.sin(beat);
+    const cy = [813, 642, 471][turn] + (turn - 1) * 10 * Math.sin(beat * 2);
+    const u = 2 * cell.u - 1;
+    const x = cx + u * rx;
+    const centre = cy - .52 * u * rx;
+    const outer = ry * Math.sqrt(1 - u * u);
+    // The hollow is slightly off-centre like the spool in the reference.
+    const innerU = (u - .045) / .59;
+    const inner = .62 * ry * Math.sqrt(Math.max(0, 1 - innerU * innerU));
+    const step = v => Math.round(v / 5) * 5;
+    const far = step(centre - outer);
+    const back = step(centre - inner);
+    const near = step(centre + inner);
+    const front = step(centre + outer);
+    const depth = [55, 57, 64][turn];
+    const bounds = [
+      [back, Math.min(near, back + depth * .78)], [far, back], [near, front],
+      [front, front + depth], [front + depth, front + depth + 9]
+    ][face];
+    return { x, y: (bounds[0] + bounds[1]) / 2, w: 2 * rx / COLS, h: bounds[1] - bounds[0], a: 0 };
+  }
+
+  const waveY = [-175, -65, 15, 103, 178, 265, 362, 470, 534, 654, 753,
+    836, 931, 1044, 1159, 1400];
+  function waveBoundary(edge, u, t) {
+    const drift = .14 * Math.sin(TAU * (t - 9.5) / LOOP);
+    const arch = 119 * Math.cos(TAU * (.9 * u + .043 * edge - drift));
+    const ripple = 45 * Math.sin(TAU * (1.16 * u - .024 * edge - 1.4 * drift));
+    return Math.round((waveY[edge] + arch + ripple) / 4) * 4;
+  }
+  function wavePose(cell, t) {
+    const span = 878;
+    const x = (W - span) / 2 + cell.u * span + 16 * Math.sin(TAU * (t - 9) / LOOP);
+    const top = waveBoundary(cell.row, cell.u, t);
+    const bottom = waveBoundary(cell.row + 1, cell.u, t);
+    return { x, y: (top + bottom) / 2, w: span / COLS, h: bottom - top, a: 0 };
+  }
+  function between(a, b, k) {
+    if (k <= 0) return a;
+    if (k >= 1) return b;
+    return { x: mix(a.x,b.x,k), y: mix(a.y,b.y,k), w: mix(a.w,b.w,k),
+      h: mix(a.h,b.h,k), a: mix(a.a,b.a,k) };
+  }
+
+  function paperField() {
+    const paper = ctx.createRadialGradient(W * .51,H * .45,125, W * .51,H * .45,780);
+    paper.addColorStop(0, '#ffffff');
+    paper.addColorStop(.58, p.white);
+    paper.addColorStop(1, p.paper);
+    ctx.fillStyle = paper;
+    ctx.fillRect(0,0,W,H);
+    ctx.strokeStyle = '#bdafb1';
+    ctx.lineWidth = .9;
+    ctx.beginPath();
+    for (const x of [54, 159, 508, 659]) {
+      ctx.moveTo(x,0); ctx.lineTo(x,H);
+    }
+    for (const y of [86, 190, 270, 482, 718, 1022, 1110, 1205]) {
+      ctx.moveTo(0,y); ctx.lineTo(W,y);
+    }
+    ctx.stroke();
+  }
+  function field(t, pearl, night) {
+    paperField();
+    if (night > 0) {
+      ctx.globalAlpha = night;
+      ctx.fillStyle = p.coal;
+      ctx.fillRect(0,0,W,H);
+    }
+    if (pearl > 0) {
+      ctx.globalAlpha = pearl;
+      const drift = 20 * Math.sin(TAU * t / LOOP);
+      ctx.drawImage(rackLight, -53 + drift, 0, W + 106, H);
+      const glow = ctx.createLinearGradient(0,0,W * .7,H);
+      glow.addColorStop(0, 'rgba(255,247,230,.47)');
+      glow.addColorStop(.48, 'rgba(255,247,230,.05)');
+      glow.addColorStop(1, 'rgba(255,247,230,.35)');
+      ctx.fillStyle = glow;
+      ctx.fillRect(0,0,W,H);
+    }
+    ctx.globalAlpha = 1;
+  }
+
+  const darkPanels = ['#292624', '#24211f', '#292624', '#302b28', '#211e1d', '#24211f'];
+  function drawCabinet(cell, w, h) {
+    const panel = cell.row % 3;
+    const rack = Math.floor(cell.row / 3);
+    const module = (cell.col + rack * 2) % 6;
+    ctx.fillStyle = panel === 0 ? '#1c1919' : panel === 2 ? '#36312e' : darkPanels[module];
+    ctx.fillRect(-w / 2, -h / 2, w, h);
+    if (panel !== 1) return;
+    if (module === 2 || module === 5) {
+      ctx.fillStyle = module === 2 ? '#101010' : '#191716';
+      ctx.fillRect(-w * .31, -h * .5, w * .48, h * .93);
+      if (module === 2) {
+        ctx.fillStyle = p.mint;
+        ctx.beginPath();
+        ctx.arc(-w * .07, h * .26, 2.7, 0, TAU);
+        ctx.fill();
       }
     }
-    path(lid, 'M172 77h36m-36 5h22', 'var(--edge)', 1);
-    for (const x of [11, 229]) {
-      for (const y of [11, 97]) svg('circle', lid, {cx: x, cy: y, r: 1.3, fill: 'var(--edge)'});
-    }
-
-    const right = group(root);
-    rect(right, 0, 0, 108, 58, 'var(--side)');
-    const front = group(root);
-    rect(front, 0, 0, 240, 58, 'var(--front)');
-    const panel = group(root);
-    path(panel, 'M0 3h240M0 54h240', 'var(--edge)', .7);
-    rect(panel, 10, 12, 52, 33, '#242821');
-    for (let r = 0; r < 4; r++) {
-      for (let c = 0; c < 12; c++) {
-        svg('circle', panel, {cx: 14 + c * 4, cy: 17 + r * 7, r: 1, fill: 'var(--machining)'});
-      }
-    }
-    path(panel, 'M74 15h65m-65 5h45', 'var(--edge)', 1);
-    rect(panel, 74, 34, 48, 4, '#353b2f');
-    rect(panel, 74, 34, 16 - index * 4, 4, '#d5f665');
-    for (let i = 0; i < 8; i++) rect(panel, 171 + i * 6.5, 14, 3, 26, 'var(--machining)');
-    const number = write(root, {class: 'unit-number'}, String(index + 1).padStart(2, '0'));
-    // The three circuit lanes become continuous when the tiles meet.
-    const traces = group(top, {fill: 'none'});
-    for (const v of [26, 54, 82]) path(traces, 'M0 ' + v + 'H240', '#b4cd77', 1.7);
-    for (let i = 0; i < 3; i++) {
-      rect(traces, 62 + i * 43, 23 + i * 28, 17, 6, '#d5f665');
-    }
-    const ticks = group(front);
-    for (let i = 1; i <= index; i++) {
-      path(ticks, 'M0 ' + (58 * i / (index + 1)) + 'h240', '#788b41', .3);
-    }
-    return {top, right, front, panel, lid, number, traces, ticks};
+  }
+  function printStrip(sheet, cell, w, h) {
+    const slice = ATLAS_W / COLS;
+    ctx.drawImage(sheet, cell.col * slice, 0, slice, ATLAS_H, -w / 2, -h / 2, w, h);
   }
 
-  for (const index of [2, 1, 0]) units[index] = makeUnit(index);
-
-  const beams = [];
-  for (let i = 0; i < 5; i++) {
-    const beam = rect(byId('signals'), 0, 0, 21, 1, 'url(#beam)');
-    const cap = rect(byId('signals'), 0, 0, 21, 2, '#9271e4');
-    beams.push({beam, cap});
-  }
-  const signalNote = group(byId('signals'));
-  path(signalNote, 'M381 386h-40l-32 27', 'var(--ink)', 1);
-  write(signalNote, {x: 387, y: 390, class: 'mono spec-label'}, 'AI');
-
-  for (let i = 0; i < 3; i++) {
-    plumbs.push(path(byId('plumbs'), '', 'var(--ink)', 1));
-    const leader = path(byId('tags'), '', 'var(--ink)', 1.2);
-    const pin = svg('circle', byId('tags'), {r: 2.6, fill: 'var(--ink)'});
-    const tag = group(byId('tags'));
-    const plate = rect(tag, -31, -12, 62, 24, '#f3f2de');
-    plate.setAttribute('stroke', '#22251e');
-    plate.setAttribute('stroke-width', '1');
-    rect(tag, -24, -5, 10, 10, '#ff7856');
-    write(tag, {class: 'mono field-name', x: -7, y: 5}, fields[i]);
-    tags.push({leader, pin, tag});
-    values.push(write(byId('values'), {}, String(24 * (i + 1)).padStart(2, '0')));
-  }
-  const registers = Array.from({length: 4}, () => path(byId('register'), '', 'var(--ink)', 1));
-  const corners = [
-    [[53, 676], [185, 594], [444, 672], [312, 754]],
-    [[41, 595], [219, 485], [486, 565], [308, 675]],
-    [[38, 667], [96, 631], [471, 743.5], [413, 779.5]]
+  const labels = [
+    { row: 11, col: 9, text: 'TOKEN ID', dx: -39, dy: -13, left: true },
+    { row: 8, col: 18, text: 'POSITION', dx: 20, dy: -8, left: false },
+    { row: 2, col: 7, text: 'CHANNEL', dx: -22, dy: 13, left: true }
   ];
-
-  function renderGuides(phase, next, t, chart) {
-    const points = corners[phase].map((point, i) =>
-      point.map((position, axis) => mix(position, corners[next][i][axis], t)));
-    byId('footprint').setAttribute('d', 'M' + points.map(p => p.join(' ')).join('L') + 'Z');
-    fade(byId('construction'), .35 * (1 - chart));
-    points.forEach(([x, y], i) => {
-      registers[i].setAttribute('d', 'M' + (x - 5) + ' ' + y + 'h10m-5 -5v10');
-    });
-  }
-
-  function renderUnit(i, p, spread, plane, chart) {
-    const u = units[i];
-    const {x, y, w, d, h, tx, ty} = p;
-    const rx = x + w, ry = y + w * slope;
-    matrix(u.top, w / 240, w * slope / 240, d / 108, -d * retreat / 108, x, y);
-    matrix(u.front, w / 240, w * slope / 240, 0, h / 58, x, y);
-    matrix(u.right, d / 108, -d * retreat / 108, 0, h / 58, rx, ry);
-    // At the join, interior end faces disappear under the common surface.
-    fade(u.right, i < 2 ? 1 - plane : 1);
-    matrix(u.panel, w / 240, w * slope / 240, 0, Math.min(h, 58) / 58, x, y + Math.max(0, h - 58));
-    fade(u.panel, spread);
-    fade(u.lid, spread);
-    fade(u.traces, plane);
-    fade(u.ticks, chart);
-    const fontSize = Math.min(48, d * .45, h * .8);
-    matrix(u.number, 1, -retreat, 0, 1, rx + d * .10, ry - d * .1 * retreat + Math.min(h - 6, fontSize + 2));
-    u.number.setAttribute('font-size', fontSize);
-    fade(u.number, 1 - plane);
-
-    // Each field has a leader anchored to the same mesh throughout the loop.
-    const anchorX = i === 1 ? x + d * .32 : rx + d * .83;
-    const anchorY = i === 1 ? y - d * .32 * retreat : ry - d * .83 * retreat;
-    const ax = mix(anchorX, x + w * .48, plane + chart);
-    const ay = mix(anchorY, y + w * .48 * slope + h, plane + chart);
-    const side = tx > ax ? -1 : 1;
-    const tag = tags[i];
-    tag.leader.setAttribute('d', 'M' + tx + ' ' + ty + 'h' + side * 39 + 'L' + ax + ' ' + ay);
-    tag.pin.setAttribute('cx', ax);
-    tag.pin.setAttribute('cy', ay);
-    transform(tag.tag, 'translate(' + tx + ' ' + ty + ')');
-    plumbs[i].setAttribute('d', 'M' + x + ' ' + (y + h) + 'V' + (674 + i * 3));
-    fade(plumbs[i], spread * .8);
-    values[i].setAttribute('x', x + w * .5 + d * .5);
-    values[i].setAttribute('y', y + w * .5 * slope - d * retreat - 16);
-    fade(values[i], chart * chart);
-  }
-
-  function renderSignals(plane, time) {
-    fade(byId('signals'), plane);
-    if (plane <= 0) return;
-    beams.forEach(({beam, cap}, i) => {
-      const x = 181 + i * 29;
-      const base = 525 + i * 8.7;
-      const h = (90 + 23 * i + 10 * Math.sin(time * 2.2 - i * .65)) * plane;
-      beam.setAttribute('x', x);
-      beam.setAttribute('y', base - h);
-      beam.setAttribute('height', h);
-      cap.setAttribute('x', x);
-      cap.setAttribute('y', base - h);
-    });
-  }
-
-  let lastPhase = -1;
-  const chapter = byId('chapter');
-  const heading = byId('heading');
-  const seek = byId('seek');
-  const clock = byId('clock');
-  function render(time) {
-    const slot = Math.min(2, Math.floor(time / chapterLength));
-    const next = (slot + 1) % 3;
-    const t = clamp((time - slot * chapterLength - hold) / (chapterLength - hold));
-    const progress = ease(t);
-    const phase = t < .5 ? slot : next;
-    if (lastPhase !== phase) {
-      const state = phases[phase];
-      stage.dataset.phase = phase;
-      byId('figure-number').textContent = 'FIG. 0' + (phase + 1);
-      chapter.textContent = state.chapter;
-      byId('line-one').textContent = state.title[0];
-      byId('line-two').textContent = state.title[1];
-      byId('art-title').textContent = state.title.join(' ');
-      byId('configuration').textContent = state.layout;
-      byId('metric-name').textContent = state.metric;
-      byId('metric').textContent = state.count;
-      lastPhase = phase;
+  function annotations(t) {
+    const opacity = ease(4.35,5.22,t) * (1 - ease(7.04,7.72,t));
+    if (opacity <= 0) return;
+    ctx.save();
+    ctx.font = '16px "SFMono-Regular", Consolas, "Liberation Mono", monospace';
+    ctx.textBaseline = 'middle';
+    for (const label of labels) {
+      const tile = cells[label.row * COLS + label.col];
+      const {x,y} = coilPose(tile,t);
+      const a = opacity * ease(4.35 + .17 * tile.turn,5.25 + .17 * tile.turn,t);
+      const ex = x + label.dx;
+      const ey = y + label.dy;
+      const width = Math.ceil(ctx.measureText(label.text).width) + 22;
+      const left = label.left ? ex - width : ex;
+      ctx.globalAlpha = a;
+      ctx.strokeStyle = '#31312d';
+      ctx.lineWidth = 1.1;
+      ctx.beginPath();
+      const sign = Math.sign(label.dx);
+      ctx.moveTo(x + sign * 4, y);
+      ctx.lineTo(x + sign * 9, y);
+      ctx.lineTo(x + sign * (9 + Math.abs(label.dy)), ey);
+      ctx.lineTo(ex, ey);
+      ctx.stroke();
+      ctx.strokeRect(x - 4,y - 5,8,10);
+      ctx.fillStyle = '#171615';
+      ctx.fillRect(left,ey - 15,width,30);
+      ctx.fillStyle = '#fffaf0';
+      ctx.fillText(label.text,left + 11,ey + .5);
     }
-    const curtain = ease(clamp((t - .28) / .22)) - ease(clamp((t - .5) / .22));
-    fade(heading, 1 - curtain);
-    transform(heading, 'translate(0 ' + curtain * (t < .5 ? -12 : 12) + ')');
-    const weight = (id, k) => mix(Number(slot === id), Number(next === id), k);
-    renderGuides(slot, next, progress, weight(2, progress));
-    for (let i = 0; i < 3; i++) {
-      const k = ease(clamp((t - i * .055) / .89));
-      const a = poses[slot][i], b = poses[next][i];
-      const p = {};
-      for (const key of Object.keys(a)) p[key] = mix(a[key], b[key], k);
-      p.y -= Math.sin(Math.PI * k) * (12 + 5 * i);
-      const spread = weight(0, k);
-      p.y += spread * 2.5 * Math.sin(time * Math.PI / 2 + i * .85);
-      renderUnit(i, p, spread, weight(1, k), weight(2, k));
+    ctx.restore();
+  }
+
+  function draw(t) {
+    ctx.setTransform(canvas.width / W, 0, 0, canvas.height / H, 0, 0);
+    const exit = ease(10.92,11.98,t);
+    const pearl = Math.max(1 - ease(1.55,4.12,t), exit);
+    const night = ease(7.65,9.42,t) * (1 - exit);
+    field(t, pearl, night);
+    for (const cell of cells) {
+      const delay = .38 * cell.u + .16 * cell.turn;
+      const wrap = ease(1.12 + delay,3.98 + delay,t);
+      const open = ease(7.12 + .42 * (1 - cell.u),9.28 + .26 * cell.turn,t);
+      const rewind = ease(10.88 + .16 * cell.u,11.96,t);
+      const rack = cabinetPose(cell,t);
+      const coil = coilPose(cell,t);
+      const wave = wavePose(cell,t);
+      let b = between(rack,coil,wrap);
+      if (wrap > 0 && wrap < 1) {
+        // Neighbouring pieces peel away along a common arc and meet again.
+        const lift = Math.sin(Math.PI * wrap);
+        b.x += (cell.turn - 1) * 70 * lift;
+        b.y -= (36 + 44 * Math.sin(Math.PI * cell.u)) * lift;
+      }
+      b = between(b,wave,open);
+      b = between(b,rack,rewind);
+      if (b.h < .35) continue;
+      const w = b.w + .55;
+      const h = b.h + .48;
+      ctx.save();
+      ctx.translate(b.x,b.y);
+      if (b.a !== 0) ctx.rotate(b.a);
+      const ink = Math.max(1 - ease(.06,.74,wrap), rewind);
+      if (ink < 1) {
+        if (open < 1) {
+          printStrip(ringPaint[cell.turn][cell.face], cell, w, h);
+          // Two fragments of the cabinet slot travel with the lowest turn.
+          if (cell.row === 3 && ((cell.col >= 3 && cell.col <= 7) ||
+              (cell.col >= 15 && cell.col <= 20))) {
+            ctx.fillStyle = p.ink;
+            ctx.fillRect(-w / 2,-h * .12,w,h * .24);
+            if (cell.col === 7 || cell.col === 20) {
+              ctx.fillStyle = p.mint;
+              ctx.beginPath();
+              ctx.arc(w * .16,0,2.3,0,TAU);
+              ctx.fill();
+            }
+          }
+        }
+        if (open > 0) {
+          ctx.globalAlpha = open;
+          printStrip(wavePaint[cell.row], cell, w, h);
+          ctx.globalAlpha = 1;
+        }
+      }
+      if (ink > 0) {
+        ctx.globalAlpha = ink;
+        drawCabinet(cell,w,h);
+      }
+      if (cell.marked && h > 16 && ink < 1 && cell.face !== 4) {
+        ctx.globalAlpha = (1 - ink) * (1 - .8 * open) * .88;
+        ctx.strokeStyle = '#fffcee';
+        ctx.lineWidth = 1.3;
+        const mw = cell.seed > .5 ? 7.5 : 6.5;
+        ctx.strokeRect(-mw / 2,-5.3,mw,10.6);
+      }
+      ctx.restore();
     }
-    renderSignals(weight(1, progress), time);
-    seek.value = time;
-    const stamp = '00:' + String(Math.floor(time)).padStart(2, '0') + ' / 00:12';
-    if (clock.textContent !== stamp) clock.textContent = stamp;
+    annotations(t);
   }
 
-  let time = 0;
-  let paused = false;
-  let scrubbing = false;
-  let animation = 0;
-  let previous = null;
-  const play = byId('play');
-
-  function tick(now) {
-    if (previous !== null) time = (time + (now - previous) / 1000) % duration;
-    previous = now;
-    render(time);
-    animation = requestAnimationFrame(tick);
+  let lastTime = 0;
+  function resize() {
+    const box = canvas.getBoundingClientRect();
+    const dpr = Math.min(window.devicePixelRatio || 1, 2, 1440 / Math.max(1, box.width));
+    canvas.width = Math.max(1, Math.round(box.width * dpr));
+    canvas.height = Math.max(1, Math.round(box.height * dpr));
+    draw(lastTime);
   }
-  function syncPlayback() {
-    cancelAnimationFrame(animation);
-    previous = null;
-    if (!paused && !scrubbing && !document.hidden) animation = requestAnimationFrame(tick);
+  resize();
+  window.addEventListener('resize', resize);
+  const origin = performance.now();
+  function frame(now) {
+    lastTime = (Math.max(0, now - origin) / 1000) % LOOP;
+    draw(lastTime);
+    requestAnimationFrame(frame);
   }
-  play.addEventListener('click', () => {
-    paused = !paused;
-    play.dataset.paused = String(paused);
-    const label = paused ? '继续播放' : '暂停动画';
-    play.setAttribute('aria-label', label);
-    play.title = label;
-    syncPlayback();
-  });
-  seek.addEventListener('pointerdown', event => {
-    seek.setPointerCapture(event.pointerId);
-    scrubbing = true;
-    syncPlayback();
-  });
-  seek.addEventListener('lostpointercapture', () => {
-    scrubbing = false;
-    syncPlayback();
-  });
-  seek.addEventListener('input', () => {
-    time = Number(seek.value);
-    previous = null;
-    render(time);
-  });
-  document.addEventListener('visibilitychange', syncPlayback);
-  render(0);
-  syncPlayback();
+  requestAnimationFrame(frame);
 })();
