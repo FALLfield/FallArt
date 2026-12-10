@@ -1,6 +1,6 @@
 # 总索引
 
-更新：见 git log。共 54 张风格卡；已复刻 54；静态检查通过 54。
+更新：见 git log。共 55 张风格卡；已复刻 55；静态检查通过 55。
 
 | 编号 | 名字 | 复刻状态 | 入口文件 | Codex 耗时(秒) | 静态检查 |
 |---|---|---|---|---|---|
@@ -58,3 +58,4 @@
 | FA-052 | 维多利亚笔记本里的布尔与门 | 已复刻 | [Demo](styles/fa-052-victorian-notebook-collage-logic/demo/index.html) · [SKILL.md](styles/fa-052-victorian-notebook-collage-logic/SKILL.md) | 735 | 通过 |
 | FA-053 | 同一秒的雨巷 | 已复刻 | [Demo](styles/fa-053-frozen-oil-city-dolly/demo/index.html) · [SKILL.md](styles/fa-053-frozen-oil-city-dolly/SKILL.md) | 941 | 通过 |
 | FA-054 | 自由落体与螺旋画廊 | 已复刻 | [Demo](styles/fa-054-freefall-helix-gallery/demo/index.html) · [SKILL.md](styles/fa-054-freefall-helix-gallery/SKILL.md) | 849 | 通过 |
+| FA-055 | 悬浮冷库 | 已复刻 | [Demo](styles/fa-055-calm-antigravity-monolith/demo/index.html) · [SKILL.md](styles/fa-055-calm-antigravity-monolith/SKILL.md) | 949 | 通过 |

@@ -1,0 +1,6 @@
+* { box-sizing: border-box; }
+html, body { width: 100%; height: 100%; margin: 0; overflow: hidden; }
+body { display: grid; place-items: center; background: #141c23; }
+main { width: min(100vw, 56.25vh); aspect-ratio: 9 / 16; overflow: hidden; background: #a3c8e2; }
+@supports (height: 100dvh) { main { width: min(100vw, 56.25dvh); } }
+canvas { display: block; width: 100%; height: 100%; }
