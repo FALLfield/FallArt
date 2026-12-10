@@ -70,6 +70,7 @@ SLUGS={
  'FA-057':'fa-057-sliding-tile-growing-coral-circle',
  'FA-058':'fa-058-shattered-3d-scan-memory',
  'FA-059':'fa-059-ice-shard-refraction-page',
+ 'FA-060':'fa-060-iron-filings-magnetic-macro',
 }
 REQUIRED=['id','slug','title_zh','source.url','preview','entry','published']
 SHOT=os.path.join(os.path.dirname(os.path.abspath(__file__)),'shot.sh')

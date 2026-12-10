@@ -1,0 +1,48 @@
+{
+  "id": "FA-060",
+  "slug": "fa-060-iron-filings-magnetic-macro",
+  "title_zh": "磁场中的铁屑",
+  "title_en": "Iron Filings in a Magnetic Field",
+  "tags": {
+    "technique": [
+      "粒子与颗粒",
+      "程序化纹理"
+    ],
+    "use": [
+      "开场与片头",
+      "讲 AI 风险"
+    ],
+    "tech": [
+      "canvas2d"
+    ]
+  },
+  "tech": [
+    "HTML",
+    "CSS",
+    "JavaScript",
+    "Canvas 2D"
+  ],
+  "source": {
+    "label": "Stash · Sarofsky 与 João Vaz Oliveira《The Altruists》片头提案",
+    "url": "https://www.stashmedia.tv/heres-how-sarofsky-joao-vaz-oliveira-pitched-netflix-on-the-altruists-opening-titles/",
+    "note": "只复刻风格，未用原素材"
+  },
+  "preview": "example.png",
+  "thumb": "thumb.webp",
+  "entry": "demo/index.html",
+  "interactive": false,
+  "needs_mic": false,
+  "license": "MIT",
+  "license_note": "MIT 仅指本仓库复刻代码；原作版权归原作者，未使用原作素材",
+  "date": "2026-12-10",
+  "published": false,
+  "remake": false,
+  "review": "ref",
+  "duration_sec": 12,
+  "shot_times": [
+    0.6,
+    6,
+    10.8
+  ],
+  "representative_time": 6
+}
