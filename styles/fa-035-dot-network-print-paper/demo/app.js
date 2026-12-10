@@ -1,0 +1,530 @@
+(() => {
+  'use strict';
+
+  const W = 540, H = 960, CX = W / 2, CY = H / 2;
+  const TAU = Math.PI * 2, DURATION = 14, DISC = 139;
+  const canvas = document.getElementById('print');
+  const ctx = canvas.getContext('2d', { alpha: false });
+  const hues = [
+    '#cd643c', '#c6a847', '#d0b6a7', '#af8953', '#9a684c', '#8e8266',
+    '#594d3e', '#1c1b17', '#d35421', '#86a9b6', '#69866a', '#bdb8a8'
+  ];
+  const INK = 7, RED = 8, BLUE = 9, GREEN = 10, PUTTY = 11;
+  let seed = 350035;
+  function rand() {
+    seed = (Math.imul(seed, 1664525) + 1013904223) >>> 0;
+    return seed / 4294967296;
+  }
+  const range = (a, b) => a + (b - a) * rand();
+  const normal = () => Math.sqrt(-2 * Math.log(1 - rand())) * Math.cos(TAU * rand());
+  const clamp = x => Math.min(1, Math.max(0, x));
+  const mix = (a, b, f) => a + (b - a) * f;
+  function step(a, b, x) {
+    const f = clamp((x - a) / (b - a));
+    return f * f * (3 - 2 * f);
+  }
+  function surface(width = W, height = H) {
+    const c = document.createElement('canvas');
+    c.width = width;
+    c.height = height;
+    return c;
+  }
+
+  // All three stocks use the same uneven inking at different spatial scales.
+  function noiseField(pitch) {
+    const cols = Math.ceil(W / pitch) + 1;
+    const rows = Math.ceil(H / pitch) + 1;
+    const values = Float32Array.from({ length: cols * rows }, () => range(-1, 1));
+    return (x, y) => {
+      const u = x / pitch, v = y / pitch, i = Math.floor(u), j = Math.floor(v);
+      const n = i + j * cols, fx = u - i, fy = v - j;
+      return mix(mix(values[n], values[n + 1], fx),
+        mix(values[n + cols], values[n + cols + 1], fx), fy);
+    };
+  }
+  const mottle = noiseField(41), pulp = noiseField(7);
+  function stock(base, strength, edgeShade) {
+    const c = surface(), g = c.getContext('2d'), pixels = g.createImageData(W, H);
+    for (let y = 0, k = 0; y < H; y++) {
+      for (let x = 0; x < W; x++, k += 4) {
+        const edge = Math.max(Math.abs(x / CX - 1), Math.abs(y / CY - 1));
+        const variation = (mottle(x, y) * 4 + pulp(x, y) * 2.3 + (rand() - 0.5) * 8)
+          * strength - Math.pow(edge, 12) * edgeShade;
+        for (let j = 0; j < 3; j++) pixels.data[k + j] = base[j] + variation;
+        pixels.data[k + 3] = 255;
+      }
+    }
+    g.putImageData(pixels, 0, 0);
+    return c;
+  }
+  const dark = stock([32, 31, 25], 0.42, 1.8);
+  const orange = stock([215, 89, 31], 0.85, 1.5);
+  const paper = stock([232, 231, 225], 1.55, 7.5);
+
+  function impressDigits() {
+    const g = orange.getContext('2d');
+    g.font = '6.6px "Courier New", monospace';
+    // Slender columns break up into misses as the pressure drops down the sheet.
+    for (let x = -2; x < W + 2; x += 4.7) {
+      const pressure = range(0.45, 1), offset = range(-8, 0);
+      for (let y = offset; y < H + 8; y += 6.5) {
+        if (rand() < 0.075) continue;
+        const a = (0.025 + 0.14 * (1 - y / H)) * pressure * range(0.45, 1.15);
+        g.fillStyle = 'rgba(255,211,150,' + a + ')';
+        g.fillText(String(Math.floor(rand() * 10)), x + mottle(Math.max(0, x), Math.max(0, Math.min(H - 1, y))), y);
+      }
+    }
+  }
+  impressDigits();
+
+  function finishSheet() {
+    const g = paper.getContext('2d');
+    for (let i = 0; i < 6900; i++) {
+      const x = rand() * W, y = rand() * H, length = range(0.4, 3.4);
+      g.strokeStyle = rand() < 0.66 ? 'rgba(53,44,31,0.095)' : 'rgba(255,255,248,0.37)';
+      g.lineWidth = range(0.28, 0.7);
+      g.beginPath();
+      g.moveTo(x, y);
+      g.quadraticCurveTo(x + length * 0.35, y - 0.6, x + length * 0.85, y + range(-2, 2));
+      g.stroke();
+    }
+    // A fan fold has a dark, broken shoulder and a narrow white catching edge.
+    for (const [base, phase] of [[11.5, 2.1], [H - 24, 0.7]]) {
+      for (let x = 0; x < W; x++) {
+        const y = base + 1.0 * Math.sin(x / 87 + phase) + mottle(x, base) * 1.4;
+        const depth = range(0.055, 0.19);
+        g.fillStyle = 'rgba(49,44,34,' + depth + ')';
+        g.fillRect(x, y - range(0.4, 1.8), 1.2, range(1.5, 3.4));
+        g.fillStyle = 'rgba(255,255,248,0.46)';
+        g.fillRect(x, y + 1.5, 1.1, range(0.9, 2.6));
+      }
+    }
+    for (const x of [14, W - 14]) {
+      for (let y = 26; y < H; y += 35.5) {
+        const r = 4.9, dx = x + range(-0.25, 0.25);
+        const lip = g.createLinearGradient(dx - 3, y - 5, dx + 2, y + 5);
+        lip.addColorStop(0, '#a8a79f');
+        lip.addColorStop(0.28, '#d5d4cd');
+        lip.addColorStop(0.67, '#eae9e3');
+        lip.addColorStop(1, '#f3f1eb');
+        g.fillStyle = lip;
+        g.beginPath();
+        g.arc(dx, y, r, 0, TAU);
+        g.fill();
+        g.strokeStyle = 'rgba(83,78,68,0.36)';
+        g.lineWidth = 0.7;
+        g.beginPath();
+        g.arc(dx + 0.15, y + 0.45, r, Math.PI * 0.96, Math.PI * 1.71);
+        g.stroke();
+      }
+    }
+  }
+  finishSheet();
+
+  // One fixed layer of emulsion and a much lighter moving layer of film grain.
+  function grain(width, height, opacity) {
+    const c = surface(width, height), g = c.getContext('2d');
+    const img = g.createImageData(width, height);
+    for (let i = 0; i < img.data.length; i += 4) {
+      const value = rand() > 0.5 ? 250 : 19;
+      img.data[i] = value;
+      img.data[i + 1] = value;
+      img.data[i + 2] = value - 4;
+      img.data[i + 3] = rand() * rand() * opacity;
+    }
+    g.putImageData(img, 0, 0);
+    return c;
+  }
+  const tooth = grain(810, 1440, 39);
+  const flicker = ctx.createPattern(grain(157, 163, 14), 'repeat');
+
+  // Concentric sets of eight: outer registration points, interstitial joints, hub spokes.
+  const nodes = [{ x: 0, y: 0, radius: 6.3, hue: RED }];
+  const rimSize = [1.9, 6.6, 10.4, 6.6, 2.2, 6.4, 2.8, 6.4];
+  const midSize = [6.4, 6.3, 4.9, 6.6, 6.2, 4.0, 10.3, 10.1];
+  const innerSize = [6.6, 10.4, 3.0, 6.2, 6.5, 10.0, 6.5, 4.8];
+  const rimHue = [INK, BLUE, GREEN, RED, BLUE, INK, INK, RED];
+  const midHue = [INK, INK, INK, INK, INK, BLUE, BLUE, INK];
+  const innerHue = [RED, INK, INK, GREEN, INK, RED, INK, GREEN];
+  for (const [distance, phase, sizes, colors] of [
+    [1, 0, rimSize, rimHue], [0.762, 0.5, midSize, midHue], [0.5, 0, innerSize, innerHue]
+  ]) {
+    for (let i = 0; i < 8; i++) {
+      const a = (i + phase) * TAU / 8 - Math.PI / 2;
+      nodes.push({ x: distance * Math.cos(a), y: distance * Math.sin(a), radius: sizes[i], hue: colors[i] });
+    }
+  }
+  const edges = [];
+  for (let i = 0; i < 8; i++) {
+    const next = (i + 1) % 8, rim = 1 + i, joint = 9 + i, spoke = 17 + i;
+    edges.push([0, spoke], [spoke, rim], [spoke, joint], [joint, 17 + next],
+      [rim, joint], [joint, 1 + next]);
+  }
+
+  const GRID_COUNT = 77, FIELD_COUNT = 535, APERTURE_COUNT = 1670, TOTAL = 7980;
+  // A shuffled grid prevents the first row from owning all of the network points.
+  const cells = Array.from({ length: GRID_COUNT }, (_, i) => i);
+  for (let i = cells.length - 1; i > 0; i--) {
+    const j = Math.floor(rand() * (i + 1));
+    [cells[i], cells[j]] = [cells[j], cells[i]];
+  }
+  const scatter = [];
+  // Leave a little air for the two slips of type on the coloured sheet.
+  function fieldClear(x, y) {
+    return Math.abs(y - CY) > 16 || Math.abs(x - CX) > 181;
+  }
+  // A best-candidate distribution still leaves irregular spaces between impressions.
+  for (let i = 0; i < FIELD_COUNT; i++) {
+    let best, score = -1;
+    for (let trial = 0; trial < 8; trial++) {
+      let x, y;
+      do { x = range(-5, W + 5); y = range(-5, H + 5); } while (!fieldClear(x, y));
+      let near = Infinity;
+      for (const s of scatter) near = Math.min(near, (x - s.x) ** 2 + (y - s.y) ** 2);
+      if (near > score) { best = { x, y }; score = near; }
+    }
+    scatter.push(best);
+  }
+  const pools = [
+    [0.14, -0.018, 0.090], [0.86, 0.058, 0.052], [0.60, 0.184, 0.038],
+    [0.245, 0.318, 0.058], [1.019, 0.395, 0.088], [0.715, 0.541, 0.045],
+    [0.191, 0.748, 0.087], [0.57, 0.868, 0.032], [0.803, 1.003, 0.134]
+  ];
+  const inkSites = [];
+  function inkSite(i) {
+    if (i < pools.length) {
+      const [x, y, r] = pools[i];
+      return { x: x * W, y: y * H, r: r * W };
+    }
+    // Local satellites and a broad, wandering area of unprinted paper.
+    if (i > 42 && rand() < 0.31) {
+      const parent = inkSites[Math.floor(rand() * Math.min(i, 108))];
+      const phi = rand() * TAU, distance = parent.r + range(-2, 36);
+      return { x: parent.x + Math.cos(phi) * distance, y: parent.y + Math.sin(phi) * distance, r: range(1, 5.7) };
+    }
+    let x, y;
+    do {
+      x = range(-8, W + 8); y = range(-9, H + 9);
+    } while (Math.abs(x - (CX + 108 * Math.sin(y / 146))) < 64 && rand() < 0.77);
+    const r = i < 42 ? range(8.5, 18.4) : 0.8 + 10.3 * Math.pow(rand(), 2.45);
+    return { x, y, r };
+  }
+  const particles = [];
+  for (let i = 0; i < TOTAL; i++) {
+    const phase = rand() * TAU, value = rand(), kind = rand();
+    const airy = i < APERTURE_COUNT;
+    const tone = value < 0.41 ? 0 : value < 0.63 ? 1 : value < 0.82 ? 2 :
+      value < 0.89 ? 3 : value < 0.95 ? 4 : 5;
+    let ax, ay;
+    do {
+      ax = range(-27, W + 27); ay = range(-36, H + 36);
+    } while (airy && ((ax - CX) / 124) ** 2 + ((ay - CY) / 38) ** 2 < range(0.85, 1.5));
+    const p = {
+      phase, theta: rand() * TAU, section: rand() * TAU, tube: range(18, 62),
+      d: normal() * 26, ex: normal() * 12, ey: normal() * 15,
+      x: range(-18, W + 18), y: range(-26, H + 26), air: kind < 0.23,
+      cr: 0.25 + 1.18 * Math.pow(rand(), 1.6),
+      ax, ay, ar: airy ? 0.38 + 6.2 * Math.pow(rand(), 3.5) : 0,
+      tone, hatch: rand(), drag: rand(), node: i < nodes.length ? i : Math.floor(rand() * nodes.length),
+      cell: cells[i % GRID_COUNT]
+    };
+    if (p.air) {
+      p.cr = 0.28 + Math.pow(rand(), 4) * 2.55;
+      if (rand() < 0.019) p.cr = range(4.1, 8.7);
+    }
+    if (airy && rand() < 0.019) p.ar = range(8.4, 17.3);
+    if (i < FIELD_COUNT) {
+      p.field = scatter[i];
+      p.fieldHue = [RED, RED, RED, RED, RED, BLUE, GREEN, PUTTY, PUTTY][Math.floor(rand() * 9)];
+      p.fieldRadius = range(2.55, 3.65);
+      p.ink = inkSite(i);
+      inkSites.push(p.ink);
+    }
+    particles.push(p);
+  }
+
+  const point = { x: 0, y: 0, r: 0, color: 0 };
+  const target = { ...point };
+  function setPoint(out, x, y, r, color) {
+    out.x = x; out.y = y; out.r = r; out.color = color;
+  }
+  function travel(out, to, f, bend) {
+    const vx = to.x - out.x, vy = to.y - out.y;
+    const arc = f * (1 - f) * bend;
+    out.x += vx * f - vy * arc;
+    out.y += vy * f + vx * arc;
+    out.r = mix(out.r, to.r, f);
+  }
+  function cloudPoint(p, t, out) {
+    const a = p.theta + t * (0.12 + p.drag * 0.21);
+    const v = p.section - 0.39 * t;
+    const ring = 106 + 14 * Math.sin(3 * a + 0.4) + p.d + p.tube * Math.cos(v);
+    let x = ring * Math.cos(a) + p.ex;
+    let y = ring * Math.sin(a) * 0.90 + p.tube * Math.sin(v) * 0.94 + p.ey;
+    // A broad belt folds through the centre of the cloud instead of outlining a perfect ring.
+    y += 12 * Math.sin(x / 76 + t * 0.32);
+    if (p.hatch < 0.17) { x *= 0.81; y *= 0.54; }
+    if (p.air) {
+      const drift = 1 + p.cr * 0.5;
+      x = p.x - CX + drift * 3.5 * Math.sin(p.phase + t * 0.64);
+      y = p.y - CY + drift * 4.2 * Math.cos(p.phase + t * 0.53);
+    }
+    const ink = p.cr < 0.66 && p.hatch > 0.62 ? 6 : p.tone;
+    setPoint(out, CX + x + (p.air ? 0 : y * 0.12), CY + y, p.cr, ink);
+  }
+  function aperturePoint(p, t, out) {
+    const depth = p.ar * 0.17 + 0.2, lift = (t - 2.2) * depth;
+    const x = p.ax + (p.ax - CX) * lift * 0.083 + 4 * Math.sin(p.phase + t * 0.6);
+    const y = p.ay + (p.ay - CY) * lift * 0.073 + 4 * Math.cos(p.phase + t * 0.45);
+    setPoint(out, x, y, p.ar * (1 + lift * 0.08), p.tone);
+  }
+  function gridPoint(i, p, out) {
+    const col = p.cell % 7, row = Math.floor(p.cell / 7);
+    const corner = (Math.abs(col - 3) / 3) ** 4 + (Math.abs(row - 5) / 5) ** 4;
+    const size = corner > 1.8 ? 0 : corner > 1.18 ? 5.0 : 7.3;
+    const color = p.cell === 57 ? RED : p.cell === 15 ? PUTTY : p.cell === 33 ? BLUE : INK;
+    setPoint(out, CX + (col - 3) * 65, CY + (row - 5) * 61, i < GRID_COUNT ? size : 0, color);
+  }
+  let netPositions = [];
+  function positionNetwork(t) {
+    const rise = step(5.79, 6.36, t);
+    const scale = (t >= 5.79 ? mix(0.41, 1, rise) : 0.68) * DISC;
+    netPositions = nodes.map((n, i) => {
+      const motion = i > 8 ? 1.7 * Math.sin(t * 1.67 + i * 1.46) : 0;
+      return { x: CX + n.x * scale + motion, y: CY + n.y * scale + motion * 0.53 };
+    });
+    return scale;
+  }
+  function networkPoint(i, p, out) {
+    const n = nodes[p.node], xy = netPositions[p.node];
+    setPoint(out, xy.x, xy.y, i < nodes.length ? n.radius : 0, n.hue);
+  }
+  function fieldPoint(i, t, out) {
+    const p = particles[i];
+    if (i === 0) {
+      setPoint(out, CX - 2 * Math.sin(t), CY - 3.5, 10.5, INK);
+      return;
+    }
+    const f = p.field;
+    setPoint(out, f.x + 3.2 * Math.sin(p.phase + t * 0.91),
+      f.y + 4.0 * Math.cos(p.phase + t * 0.76), p.fieldRadius, p.fieldHue);
+  }
+  function inkPoint(i, t, out) {
+    const p = particles[i % FIELD_COUNT], print = p.ink;
+    const x = print.x + Math.sin(t * 0.92 + p.phase) * (1.6 + p.drag * 2.7);
+    const y = print.y - (t - 12.6) * (5 + print.r * 0.19) + Math.cos(t + p.phase) * 2.1;
+    setPoint(out, x, y, i < FIELD_COUNT ? print.r : 0, INK);
+  }
+  function dispersedPoint(i, t, out) {
+    const p = particles[i], f = step(7.96 + p.drag * 0.26, 9.11 + p.drag * 0.32, t);
+    networkPoint(i, p, out);
+    fieldPoint(i, t, target);
+    travel(out, target, f, (p.hatch - 0.5) * 0.87);
+    if (f > p.hatch * 0.64) out.color = target.color;
+  }
+
+  // Evaluate the same particle ID at any time, including on a frozen frame.
+  function samplePoint(i, t, out) {
+    const p = particles[i];
+    if (t < 1.34) {
+      cloudPoint(p, t, out);
+    } else if (t < 3.14) {
+      cloudPoint(p, t, out);
+      aperturePoint(p, t, target);
+      const f = step(1.34 + 0.23 * p.drag, 2.57 + 0.25 * p.drag, t);
+      travel(out, target, f, (p.hatch - 0.24) * 0.72);
+      if (f > 0.55) out.color = target.color;
+    } else if (t < 4.10) {
+      aperturePoint(p, t, out);
+      gridPoint(i, p, target);
+      const f = step(3.14 + 0.14 * p.drag, 3.91 + 0.19 * p.drag, t);
+      travel(out, target, f, (p.hatch - 0.5) * 0.38);
+      if (t >= 3.55) out.color = target.color;
+    } else if (t < 5.00) {
+      gridPoint(i, p, out);
+    } else if (t < 5.65) {
+      gridPoint(i, p, out);
+      networkPoint(i, p, target);
+      const f = step(5.00 + 0.09 * p.drag, 5.57 + 0.08 * p.drag, t);
+      travel(out, target, f, (p.hatch - 0.5) * 0.56);
+      if (f > 0.72) out.color = target.color;
+    } else if (t < 7.96) {
+      networkPoint(i, p, out);
+    } else if (t < 9.44) {
+      dispersedPoint(i, t, out);
+    } else if (t < 10.24) {
+      fieldPoint(i, t, out);
+    } else if (t < 11.95) {
+      fieldPoint(i, t, out);
+      inkPoint(i, t, target);
+      const f = step(10.24 + p.drag * 0.36, 11.48 + p.drag * 0.47, t);
+      travel(out, target, f, (p.hatch - 0.37) * 0.69);
+      if (f >= 0.14 + p.hatch * 0.40) out.color = INK;
+    } else if (t < 13.07) {
+      inkPoint(i, t, out);
+    } else {
+      inkPoint(i, t, out);
+      cloudPoint(p, t - DURATION, target);
+      const f = step(13.07 + p.drag * 0.14, 13.94 + p.drag * 0.06, t);
+      travel(out, target, f, (p.hatch - 0.30) * 0.76);
+      if (t >= 13.62) out.color = target.color;
+    }
+  }
+
+  // Small deviations around a round die leave an ink edge visible on the larger dots.
+  const dies = Array.from({ length: 12 }, () => {
+    const count = 36;
+    return Array.from({ length: count }, (_, i) => {
+      const a = i * TAU / count, r = range(0.983, 1.016);
+      return [Math.cos(a) * r, Math.sin(a) * r];
+    });
+  });
+  function impression(path, x, y, r, die) {
+    let prev = die[die.length - 1];
+    path.moveTo(x + (prev[0] + die[0][0]) * r / 2, y + (prev[1] + die[0][1]) * r / 2);
+    for (let k = 0; k < die.length; k++) {
+      prev = die[k];
+      const next = die[(k + 1) % die.length];
+      path.quadraticCurveTo(x + prev[0] * r, y + prev[1] * r,
+        x + (prev[0] + next[0]) * r / 2, y + (prev[1] + next[1]) * r / 2);
+    }
+    path.closePath();
+  }
+  function drawParticles(t) {
+    let count = TOTAL;
+    if (t >= 2.83 && t < 4.10) count = APERTURE_COUNT;
+    if (t >= 4.10 && t < 5.65) count = GRID_COUNT;
+    if (t >= 5.65 && t < 7.96) count = nodes.length;
+    if (t >= 7.96 && t < 13.07) count = FIELD_COUNT;
+    const paths = hues.map(() => new Path2D());
+    for (let i = 0; i < count; i++) {
+      samplePoint(i, t, point);
+      const { x, y, r, color } = point;
+      if (r < 0.16 || x + r < 0 || y + r < 0 || x - r > W || y - r > H) continue;
+      const path = paths[color];
+      if (r > 6 && t > 10.24 && t < 13.62) {
+        impression(path, x, y, r, dies[i % dies.length]);
+      } else {
+        path.moveTo(x + r, y);
+        path.arc(x, y, r, 0, TAU);
+      }
+    }
+    for (let i = 0; i < paths.length; i++) {
+      ctx.fillStyle = hues[i];
+      ctx.fill(paths[i]);
+    }
+  }
+  function networkLines(t, scale) {
+    if (t < 5.79 || t >= 8.61) return;
+    const xy = netPositions.map((pos, i) => {
+      if (t < 7.96) return pos;
+      dispersedPoint(i, t, point);
+      return { x: point.x, y: point.y };
+    });
+    ctx.strokeStyle = '#302d25';
+    ctx.lineWidth = 0.96;
+    ctx.lineCap = 'round';
+    ctx.globalAlpha = 1 - step(8.02, 8.61, t);
+    ctx.beginPath();
+    for (let i = 0; i < edges.length; i++) {
+      const [a, b] = edges[i], lag = ((i * 19) % 17) * 0.021;
+      const f = step(5.88 + lag, 6.33 + lag, t) * (1 - step(8.08 + lag / 3, 8.60, t));
+      ctx.moveTo(xy[a].x, xy[a].y);
+      ctx.lineTo(mix(xy[a].x, xy[b].x, f), mix(xy[a].y, xy[b].y, f));
+    }
+    ctx.stroke();
+    const arc = step(6.06, 6.69, t);
+    ctx.lineWidth = 0.78;
+    ctx.beginPath();
+    ctx.arc(CX, CY, scale * 0.5, -Math.PI / 2, -Math.PI / 2 + TAU * arc);
+    ctx.stroke();
+    ctx.globalAlpha = 1;
+  }
+  function typeLine(line, x, y, t, start, stop, color, align = 'center', size = 10.5, rate = 34) {
+    if (t < start || t >= stop) return;
+    const count = Math.min(line.length, Math.floor((t - start) * rate) + 1);
+    ctx.font = size + 'px "Courier New", Courier, monospace';
+    ctx.textAlign = 'left';
+    ctx.textBaseline = 'middle';
+    const width = ctx.measureText(line).width;
+    const offset = align === 'center' ? width / 2 : align === 'right' ? width : 0;
+    ctx.fillStyle = color;
+    ctx.fillText(line.slice(0, count), x - offset, y + 0.5);
+  }
+  function drawType(t) {
+    typeLine('A signal drifts into reach.', CX, CY, t, 2.17, 3.21, '#e4dfd1', 'center', 10.5, 43);
+    if (t >= 3.80 && t < 5.20) {
+      const f = step(3.80, 4.08, t) * (1 - step(4.99, 5.20, t));
+      const w = 32 + 118 * f;
+      ctx.save();
+      ctx.beginPath();
+      ctx.roundRect(CX - w / 2, CY - 16.5, w, 33, 16.5);
+      ctx.clip();
+      ctx.drawImage(paper, 0, 0);
+      ctx.strokeStyle = hues[INK];
+      ctx.lineWidth = 2;
+      ctx.stroke();
+      typeLine('Find a thread' + (Math.floor(t * 4) % 2 === 0 ? '_' : ' '),
+        CX - 58, CY, t, 4.01, 5.10, '#3c3931', 'left', 10.3, 23);
+      ctx.restore();
+    }
+    typeLine('one asks', CX - DISC - 22, CY, t, 6.13, 8.09, '#f4ead5', 'right', 9.8);
+    typeLine('others reply', CX + DISC + 22, CY, t, 6.45, 8.09, '#f4ead5', 'left', 9.8);
+    typeLine('a thread passes', CX - 30, CY, t, 9.06, 10.38, hues[INK], 'right', 10.2);
+    typeLine('from dot to dot', CX + 31, CY, t, 9.34, 10.38, hues[INK], 'left', 10.2);
+  }
+  function draw(t) {
+    ctx.setTransform(canvas.width / W, 0, 0, canvas.height / H, 0, 0);
+    const blackout = t >= 5.65 && t < 5.79;
+    if (blackout) {
+      ctx.fillStyle = '#141410';
+      ctx.fillRect(0, 0, W, H);
+      return;
+    }
+    const scale = positionNetwork(t);
+    if (t >= 5.79 && t < 8.99) {
+      ctx.drawImage(orange, 0, 0);
+      const r = mix(scale, 558, step(8.06, 8.99, t));
+      ctx.save();
+      ctx.beginPath();
+      ctx.arc(CX, CY, r, 0, TAU);
+      ctx.clip();
+      ctx.drawImage(paper, 0, 0);
+      ctx.restore();
+      ctx.strokeStyle = '#373228';
+      ctx.lineWidth = 1.15;
+      ctx.stroke();
+    } else {
+      ctx.drawImage(t < 3.55 || t >= 13.62 ? dark : paper, 0, 0);
+    }
+    networkLines(t, scale);
+    drawParticles(t);
+    drawType(t);
+    ctx.drawImage(tooth, 0, 0, W, H);
+    ctx.save();
+    const frame = Math.floor(t * 12);
+    const dx = (frame * 37) % 157, dy = (frame * 23) % 163;
+    ctx.translate(-dx, -dy);
+    ctx.fillStyle = flicker;
+    ctx.fillRect(dx, dy, W, H);
+    ctx.restore();
+  }
+
+  let lastTime = 0;
+  function fit() {
+    const rect = canvas.getBoundingClientRect();
+    const density = Math.min(2, (window.devicePixelRatio || 1) * rect.width / W);
+    canvas.width = Math.max(1, Math.round(W * density));
+    canvas.height = Math.max(1, Math.round(H * density));
+    draw(lastTime);
+  }
+  fit();
+  window.addEventListener('resize', fit);
+  const epoch = performance.now();
+  function frame(stamp) {
+    lastTime = (Math.max(0, stamp - epoch) / 1000) % DURATION;
+    draw(lastTime);
+    requestAnimationFrame(frame);
+  }
+  requestAnimationFrame(frame);
+})();

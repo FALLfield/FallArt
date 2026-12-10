@@ -38,7 +38,7 @@
 | FA-032 | 怪核：进水的旧客厅 | 已复刻 | [Demo](styles/fa-032-weirdcore-surreal/demo/index.html) · [SKILL.md](styles/fa-032-weirdcore-surreal/SKILL.md) | 863 | 通过 |
 | FA-033 | 梦核 | 已复刻 | [Demo](styles/fa-033-dreamcore-liminal/demo/index.html) · [SKILL.md](styles/fa-033-dreamcore-liminal/SKILL.md) | 858 | 通过 |
 | FA-034 | 抽象形状讲数据 | 已复刻 · remake | [Demo](styles/fa-034-abstract-shapes-data/demo/index.html) · [SKILL.md](styles/fa-034-abstract-shapes-data/SKILL.md) | 529 | 通过 |
-| FA-035 | 点阵网络配打印纸 | 已复刻 | [Demo](styles/fa-035-dot-network-print-paper/demo/index.html) · [SKILL.md](styles/fa-035-dot-network-print-paper/SKILL.md) | 665 | 通过 |
+| FA-035 | 点阵网络配打印纸 | 已复刻 · remake | [Demo](styles/fa-035-dot-network-print-paper/demo/index.html) · [SKILL.md](styles/fa-035-dot-network-print-paper/SKILL.md) | 523 | 通过 |
 | FA-036 | 等高线地形加声音驱动 | 已复刻 | [Demo](styles/fa-036-contour-terrain-sound/demo/index.html) · [SKILL.md](styles/fa-036-contour-terrain-sound/SKILL.md) | 642 | 通过 |
 | FA-037 | 噪声域扭曲的有机纹理 | 已复刻 | [Demo](styles/fa-037-domain-warp-organic-texture/demo/index.html) · [SKILL.md](styles/fa-037-domain-warp-organic-texture/SKILL.md) | 643 | 通过 |
 | FA-038 | 光学抽象从混沌到几何 | 已复刻 | [Demo](styles/fa-038-optical-abstraction-chaos-to-geometry/demo/index.html) · [SKILL.md](styles/fa-038-optical-abstraction-chaos-to-geometry/SKILL.md) | 1291 | 通过 |
