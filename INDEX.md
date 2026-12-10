@@ -1,6 +1,6 @@
 # 总索引
 
-更新：见 git log。共 57 张风格卡；已复刻 57；静态检查通过 57。
+更新：见 git log。共 58 张风格卡；已复刻 58；静态检查通过 58。
 
 | 编号 | 名字 | 复刻状态 | 入口文件 | Codex 耗时(秒) | 静态检查 |
 |---|---|---|---|---|---|
@@ -61,3 +61,4 @@
 | FA-055 | 悬浮冷库 | 已复刻 | [Demo](styles/fa-055-calm-antigravity-monolith/demo/index.html) · [SKILL.md](styles/fa-055-calm-antigravity-monolith/SKILL.md) | 949 | 通过 |
 | FA-056 | 同心线纹变形球 | 已复刻 | [Demo](styles/fa-056-morphing-sphere-concentric-lines/demo/index.html) · [SKILL.md](styles/fa-056-morphing-sphere-concentric-lines/SKILL.md) | 716 | 通过 |
 | FA-057 | 滑块拼图与跨段生长的珊瑚圆 | 已复刻 | [Demo](styles/fa-057-sliding-tile-growing-coral-circle/demo/index.html) · [SKILL.md](styles/fa-057-sliding-tile-growing-coral-circle/SKILL.md) | 562 | 通过 |
+| FA-058 | 灰庭 · 故意打碎的 3D 扫描记忆场景 | 已复刻 | [Demo](styles/fa-058-shattered-3d-scan-memory/demo/index.html) · [SKILL.md](styles/fa-058-shattered-3d-scan-memory/SKILL.md) | 908 | 通过 |
