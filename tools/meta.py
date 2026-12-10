@@ -66,6 +66,7 @@ SLUGS={
  'FA-053':'fa-053-frozen-oil-city-dolly',
  'FA-054':'fa-054-freefall-helix-gallery',
  'FA-055':'fa-055-calm-antigravity-monolith',
+ 'FA-056':'fa-056-morphing-sphere-concentric-lines',
 }
 REQUIRED=['id','slug','title_zh','source.url','preview','entry','published']
 SHOT=os.path.join(os.path.dirname(os.path.abspath(__file__)),'shot.sh')

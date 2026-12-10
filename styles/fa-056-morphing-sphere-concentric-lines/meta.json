@@ -1,0 +1,50 @@
+{
+  "id": "FA-056",
+  "slug": "fa-056-morphing-sphere-concentric-lines",
+  "title_zh": "同心线纹变形球",
+  "title_en": "Morphing Sphere with Concentric Lines",
+  "tags": {
+    "technique": [
+      "程序化纹理",
+      "抽象几何与形状隐喻"
+    ],
+    "use": [
+      "讲 AI 原理",
+      "背景与转场"
+    ],
+    "tech": [
+      "webgl",
+      "canvas2d"
+    ]
+  },
+  "tech": [
+    "HTML",
+    "CSS",
+    "JavaScript",
+    "WebGL",
+    "Canvas 2D"
+  ],
+  "source": {
+    "label": "Codrops · Houmahani Kane 作品集",
+    "url": "https://tympanus.net/codrops/2026/11/26/houmahani-kane-portfolio/",
+    "note": "只复刻风格，未用原素材"
+  },
+  "preview": "example.png",
+  "thumb": "thumb.webp",
+  "entry": "demo/index.html",
+  "interactive": true,
+  "needs_mic": false,
+  "license": "MIT",
+  "license_note": "MIT 仅指本仓库复刻代码；原作版权归原作者，未使用原作素材",
+  "date": "2026-12-10",
+  "published": false,
+  "remake": false,
+  "review": "ref",
+  "duration_sec": 12,
+  "shot_times": [
+    0.6,
+    6,
+    10.8
+  ],
+  "representative_time": 6
+}

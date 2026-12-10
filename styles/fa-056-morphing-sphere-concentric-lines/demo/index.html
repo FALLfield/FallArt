@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en" data-reduced-motion-t="6">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f2eee5">
+  <title>Form study</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="stage" aria-label="Animated form study">
+    <canvas class="surround" aria-hidden="true"></canvas>
+    <header class="masthead">
+      <h1>Form<br>study</h1>
+      <p>Surface<br>&amp; motion</p>
+      <button class="view" type="button" aria-label="Change view">
+        <span class="view-mark" aria-hidden="true"><i></i><i></i><i></i></span>
+        view
+      </button>
+    </header>
+    <div class="soft-shadow" aria-hidden="true"></div>
+    <canvas class="surface" tabindex="0" role="img" aria-label="Rotating ivory form with indigo contours. Drag or use the arrow keys to rotate."></canvas>
+    <nav class="forms" aria-label="Select a form">
+      <button type="button" aria-current="true">Form 01</button>
+      <button type="button">Form 02</button>
+      <button type="button">Form 03</button>
+    </nav>
+  </main>
+  <script src="seek.js"></script>
+  <script src="motion.js"></script>
+  <script src="surface.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
