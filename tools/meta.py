@@ -71,6 +71,7 @@ SLUGS={
  'FA-058':'fa-058-shattered-3d-scan-memory',
  'FA-059':'fa-059-ice-shard-refraction-page',
  'FA-060':'fa-060-iron-filings-magnetic-macro',
+ 'FA-061':'fa-061-gritty-creator-manifesto',
 }
 REQUIRED=['id','slug','title_zh','source.url','preview','entry','published']
 SHOT=os.path.join(os.path.dirname(os.path.abspath(__file__)),'shot.sh')
