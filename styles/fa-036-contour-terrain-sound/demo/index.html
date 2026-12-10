@@ -1,60 +1,37 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-reduced-motion-t="6.4">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#deddd4">
-  <title>Listening terrain · field study</title>
-  <link rel="stylesheet" href="style.css">
+  <meta name="color-scheme" content="dark">
+  <title>Listening notes</title>
+  <style>
+    * { box-sizing: border-box; }
+    html, body { margin: 0; width: 100%; height: 100%; }
+    body {
+      display: grid;
+      place-items: center;
+      overflow: hidden;
+      background: #121211;
+    }
+    main {
+      width: min(100vw, 56.25vh);
+      width: min(100vw, 56.25dvh);
+      aspect-ratio: 9 / 16;
+      background: #19191b;
+    }
+    canvas { display: block; width: 100%; height: 100%; }
+  </style>
 </head>
 <body>
-  <main class="mount" aria-label="Audio-reactive annual listening profile">
-    <div class="register top-left" aria-hidden="true"></div>
-    <div class="register top-right" aria-hidden="true"></div>
-    <div class="register bottom-left" aria-hidden="true"></div>
-    <div class="register bottom-right" aria-hidden="true"></div>
-    <article class="sheet" aria-labelledby="study-title">
-      <canvas id="atlas" width="480" height="680" aria-label="Contour relief of twelve months of sample listening data"></canvas>
-      <div class="mast">
-        <span class="mast-label"><i class="ink-dot"></i> ACOUSTIC SURVEY</span>
-        <span>PLATE&nbsp; 036</span>
-      </div>
-      <header class="heading">
-        <h1 id="study-title">Listening<br><em>Terrain</em></h1>
-        <p><span class="short-rule"></span> Annual sound profile</p>
-      </header>
-      <div class="legend">
-        <div class="elevation"><span class="palette" aria-hidden="true"></span><span>Elevation</span></div>
-        <span class="span-year">Jan <i></i> Dec</span>
-      </div>
-      <footer class="paper">
-        <div class="trace-title">
-          <h2>Signal trace</h2>
-          <span class="counter"><span id="readout">00:00</span><b>/</b>00:12</span>
-        </div>
-        <div class="timeline">
-          <canvas id="trace" width="420" height="46" aria-hidden="true"></canvas>
-          <input id="scrubber" type="range" min="0" max="11.999" step="0.001" value="0" aria-label="Time within the twelve-second loop">
-        </div>
-        <div class="transport">
-          <button id="playback" type="button" aria-label="Pause animation">
-            <span class="transport-disc"><span class="play-icon"></span></span><span id="play-label">Pause</span>
-          </button>
-          <button id="sound" type="button" aria-label="Enable synthesized audio" aria-pressed="false">
-            <svg viewBox="0 0 24 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <path d="M3 7h4l5-4v14l-5-4H3z"></path>
-              <path class="muted" d="m16 7 6 6m0-6-6 6"></path>
-              <path class="audible" d="M16 6q4 4 0 8m3-11q7 7 0 14"></path>
-            </svg>
-            <span id="sound-label">Sound off</span>
-          </button>
-        </div>
-      </footer>
-      <div class="patina" aria-hidden="true"></div>
-    </article>
+  <main aria-label="Annual listening notes">
+    <canvas id="print" width="432" height="768" role="img"
+      aria-label="Play it again. An animated listening print with imaginary data. You hit repeat 128 times this year. Your peak replay time was 02:14.">
+      You hit repeat 128 times this year. Peak replay time was 02:14.
+    </canvas>
   </main>
   <script src="seek.js"></script>
-<script src="motion.js"></script>
+  <script src="motion.js"></script>
   <script src="app.js"></script>
 </body>
 </html>
