@@ -1,55 +1,30 @@
 <!doctype html>
-<html lang="en">
+<html lang="zh-CN" data-reduced-motion-t="6">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta name="theme-color" content="#171817">
-  <title>Texture study · 037</title>
-  <link rel="stylesheet" href="style.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>灰阶有机纹理</title>
+  <style>
+    html, body { margin: 0; background: #161616; }
+    body {
+      height: 100vh;
+      height: 100dvh;
+      display: grid;
+      place-items: center;
+      overflow: hidden;
+    }
+    canvas {
+      display: block;
+      width: min(100vw, 56.25vh);
+      width: min(100vw, 56.25dvh);
+      height: auto;
+    }
+  </style>
 </head>
 <body>
-  <main class="viewer" aria-label="Organic texture viewer">
-    <header class="topbar">
-      <h1>Texture study <span class="slash">/</span> <span class="index">037</span></h1>
-      <div class="view-tools">
-        <span class="status" id="status"><i></i><span>Playing</span></span>
-        <button class="expand" id="expand" aria-label="Enter full screen" title="Full screen">
-          <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 7V3h4m6 0h4v4m0 6v4h-4m-6 0H3v-4"/></svg>
-        </button>
-      </div>
-    </header>
-
-    <section class="well" aria-label="9 by 16 texture plate">
-      <figure class="mount">
-        <div class="corners" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
-        <canvas id="plate" width="540" height="960" role="img"
-          aria-label="Slowly folding veins of vermilion, charcoal and warm ivory"></canvas>
-        <div class="scale" aria-hidden="true"></div>
-        <figcaption>
-          <span>Fig. 01</span>
-          <span class="color-key" aria-label="Charcoal, ash, ivory and vermilion"><i></i><i></i><i></i><i></i></span>
-          <span>9:16</span>
-        </figcaption>
-      </figure>
-    </section>
-
-    <footer class="controls">
-      <div class="transport">
-        <button id="play" class="play" aria-label="Pause" title="Pause">
-          <svg viewBox="0 0 16 16" aria-hidden="true"><path class="pause-glyph" d="M5 3v10m6-10v10"/><path class="play-glyph" d="M5 2.7 13 8l-8 5.3z"/></svg>
-        </button>
-        <output id="readout" aria-label="Loop time" aria-live="off">00.00<span> / 12 s</span></output>
-        <input id="time" class="track" type="range" min="0" max="12" step="0.01" value="0" aria-label="Loop position in seconds">
-      </div>
-      <div class="warp-control">
-        <label for="warp">Warp</label>
-        <input id="warp" class="track" type="range" min="0" max="2" step="0.01" value="1.20">
-        <output id="strength" for="warp">1.20</output>
-      </div>
-    </footer>
-  </main>
+  <canvas width="720" height="1280" role="img" aria-label="从灰雾逐渐聚成褶皱与灰白矿脉的流动纹理"></canvas>
   <script src="seek.js"></script>
-<script src="motion.js"></script>
+  <script src="motion.js"></script>
   <script src="app.js"></script>
 </body>
 </html>

@@ -40,7 +40,7 @@
 | FA-034 | 抽象形状讲数据 | 已复刻 · remake | [Demo](styles/fa-034-abstract-shapes-data/demo/index.html) · [SKILL.md](styles/fa-034-abstract-shapes-data/SKILL.md) | 529 | 通过 |
 | FA-035 | 点阵网络配打印纸 | 已复刻 · remake | [Demo](styles/fa-035-dot-network-print-paper/demo/index.html) · [SKILL.md](styles/fa-035-dot-network-print-paper/SKILL.md) | 523 | 通过 |
 | FA-036 | 等高线地形加声音驱动 | 已复刻 · remake | [Demo](styles/fa-036-contour-terrain-sound/demo/index.html) · [SKILL.md](styles/fa-036-contour-terrain-sound/SKILL.md) | 570 | 通过 |
-| FA-037 | 噪声域扭曲的有机纹理 | 已复刻 | [Demo](styles/fa-037-domain-warp-organic-texture/demo/index.html) · [SKILL.md](styles/fa-037-domain-warp-organic-texture/SKILL.md) | 643 | 通过 |
+| FA-037 | 噪声域扭曲的有机纹理 | 已复刻 · remake | [Demo](styles/fa-037-domain-warp-organic-texture/demo/index.html) · [SKILL.md](styles/fa-037-domain-warp-organic-texture/SKILL.md) | 457 | 通过 |
 | FA-038 | 光学抽象从混沌到几何 | 已复刻 | [Demo](styles/fa-038-optical-abstraction-chaos-to-geometry/demo/index.html) · [SKILL.md](styles/fa-038-optical-abstraction-chaos-to-geometry/SKILL.md) | 1291 | 通过 |
 | FA-039 | 字母嵌进画面加动作匹配剪 | 已复刻 | [Demo](styles/fa-039-letter-in-scene-match-cut/demo/index.html) · [SKILL.md](styles/fa-039-letter-in-scene-match-cut/SKILL.md) | 780 | 通过 |
 | FA-040 | 明亮圆润形状里的小人与入画名字卡 | 已复刻 | [Demo](styles/fa-040-rounded-shapes-figures-name-cards/demo/index.html) · [SKILL.md](styles/fa-040-rounded-shapes-figures-name-cards/SKILL.md) | 827 | 通过 |
