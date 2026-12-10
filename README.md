@@ -2,7 +2,7 @@
 <p align="center"><strong>纯代码动态审美 Skill 库</strong><br>
 <em>Visual Style Skill Library</em></p>
 
-<p align="center"><sub>54 套可复用 Skill · 离线可运行 Demo · 零外部素材 · 零生图模型 · MIT 复刻代码</sub></p>
+<p align="center"><sub>61 套看图复刻 Skill · 离线可运行 Demo · 零外部素材 · 零生图模型 · MIT 复刻代码</sub></p>
 
 **如何使用本 Skill 库**　选中一件作品，打开「技法」，将对应的 `SKILL.md` 交给 Claude Code、Codex、Cursor 或 Antigravity。告诉它你的主题与输出尺寸，便可复用这套风格的构图、材质和运动节奏。
 
@@ -18,9 +18,9 @@
 <a href="styles/fa-042-specimen-card-neon-monster/SKILL.md">技法</a> · <a href="styles/fa-042-specimen-card-neon-monster/demo/index.html">Demo</a>
 </td>
 <td width="33%" align="center" valign="top">
-<a href="styles/fa-044-exploded-teardown-cool-macro/SKILL.md"><img src="styles/fa-044-exploded-teardown-cool-macro/thumb.webp" alt="镜环、镜片与黑色机身沿竖轴逐层分解" width="320"></a><br>
-<strong>冷色拆机微距</strong><br><sub>FA-044 · WebGL 2</sub><br>
-<a href="styles/fa-044-exploded-teardown-cool-macro/SKILL.md">技法</a> · <a href="styles/fa-044-exploded-teardown-cool-macro/demo/index.html">Demo</a>
+<a href="styles/fa-059-ice-shard-refraction-page/SKILL.md"><img src="styles/fa-059-ice-shard-refraction-page/thumb.webp" alt="半透明冰面折射纸页上的文字与网格" width="320"></a><br>
+<strong>冰晶档案</strong><br><sub>FA-059 · WebGL · Canvas 2D</sub><br>
+<a href="styles/fa-059-ice-shard-refraction-page/SKILL.md">技法</a> · <a href="styles/fa-059-ice-shard-refraction-page/demo/index.html">Demo</a>
 </td>
 <td width="33%" align="center" valign="top">
 <a href="styles/fa-050-handpainted-street-sign-maximalist/SKILL.md"><img src="styles/fa-050-handpainted-street-sign-maximalist/thumb.webp" alt="理发椅映在手绘金字招牌的拱形镜框里" width="320"></a><br>
@@ -52,9 +52,9 @@
 <a href="styles/fa-010-dark-art-deco/SKILL.md">技法</a> · <a href="styles/fa-010-dark-art-deco/demo/index.html">Demo</a>
 </td>
 <td width="33%" align="center" valign="top">
-<a href="styles/fa-054-freefall-helix-gallery/SKILL.md"><img src="styles/fa-054-freefall-helix-gallery/thumb.webp" alt="黑色角色悬浮在一圈彩色作品卡片之间" width="320"></a><br>
-<strong>自由落体与螺旋画廊</strong><br><sub>FA-054 · WebGL 2 · Canvas 2D</sub><br>
-<a href="styles/fa-054-freefall-helix-gallery/SKILL.md">技法</a> · <a href="styles/fa-054-freefall-helix-gallery/demo/index.html">Demo</a>
+<a href="styles/fa-060-iron-filings-magnetic-macro/SKILL.md"><img src="styles/fa-060-iron-filings-magnetic-macro/thumb.webp" alt="黑色铁屑聚集成粗笔画，粒链间露出白底" width="320"></a><br>
+<strong>磁场中的铁屑</strong><br><sub>FA-060 · Canvas 2D</sub><br>
+<a href="styles/fa-060-iron-filings-magnetic-macro/SKILL.md">技法</a> · <a href="styles/fa-060-iron-filings-magnetic-macro/demo/index.html">Demo</a>
 </td>
 <td width="33%" align="center" valign="top">
 <a href="styles/fa-025-steampunk-clockwork/SKILL.md"><img src="styles/fa-025-steampunk-clockwork/thumb.webp" alt="黄铜齿轮嵌在镶有红色宝石的金属机芯里" width="320"></a><br>
@@ -71,52 +71,52 @@
 - **可以停下来细看。** 所有演示都支持用 `?t=<秒>` 定帧，并响应系统的 `prefers-reduced-motion` 减弱动效偏好。
 - **技法可以复用。** 每份 `SKILL.md` 记录构图、配色、运动节奏、关键参数与常见失误。取用其中的「最短提示词模板」，换入自己的主题即可。
 
-## 风格目录 · 54 套
+## 风格目录 · 61 套
 
-展开任一分区即可浏览。「技法」打开手册，「Demo」链接到可在本地运行的 HTML 源文件。逐项复刻状态与静态检查结果见[总索引](INDEX.md)。后续对旧作重制改版时会标记 `remake`。
+展开任一分区即可浏览。「技法」打开手册，「Demo」链接到可在本地运行的 HTML 源文件。逐项复刻状态与静态检查结果见[总索引](INDEX.md)。其中 8 套早期作品已重新看图制作，在下方以 <code>remake</code> 标出。
 
 <details>
-<summary><strong>动态视觉与商业片头</strong> · 21 套</summary>
+<summary><strong>动态视觉与商业片头</strong> · 28 套</summary>
 
 <table>
 <tr>
 <td width="33%" align="center" valign="top">
 <a href="styles/fa-034-abstract-shapes-data/SKILL.md"><img src="styles/fa-034-abstract-shapes-data/thumb.webp" alt="抽象形状讲数据的演示截图" width="320"></a><br>
-<sub>FA-034</sub><br><strong>抽象形状讲数据</strong><br><sub>SVG</sub><br>
+<sub>FA-034 · <code>remake</code></sub><br><strong>抽象形状讲数据</strong><br><sub>Canvas 2D</sub><br>
 <a href="styles/fa-034-abstract-shapes-data/SKILL.md">技法</a> · <a href="styles/fa-034-abstract-shapes-data/demo/index.html">Demo</a>
 </td>
 <td width="33%" align="center" valign="top">
 <a href="styles/fa-035-dot-network-print-paper/SKILL.md"><img src="styles/fa-035-dot-network-print-paper/thumb.webp" alt="点阵网络配打印纸的演示截图" width="320"></a><br>
-<sub>FA-035</sub><br><strong>点阵网络配打印纸</strong><br><sub>Canvas 2D · SVG</sub><br>
+<sub>FA-035 · <code>remake</code></sub><br><strong>点阵网络配打印纸</strong><br><sub>Canvas 2D</sub><br>
 <a href="styles/fa-035-dot-network-print-paper/SKILL.md">技法</a> · <a href="styles/fa-035-dot-network-print-paper/demo/index.html">Demo</a>
 </td>
 <td width="33%" align="center" valign="top">
 <a href="styles/fa-036-contour-terrain-sound/SKILL.md"><img src="styles/fa-036-contour-terrain-sound/thumb.webp" alt="等高线地形加声音驱动的演示截图" width="320"></a><br>
-<sub>FA-036</sub><br><strong>等高线地形加声音驱动</strong><br><sub>Canvas 2D</sub><br>
+<sub>FA-036 · <code>remake</code></sub><br><strong>等高线地形加声音驱动</strong><br><sub>Canvas 2D</sub><br>
 <a href="styles/fa-036-contour-terrain-sound/SKILL.md">技法</a> · <a href="styles/fa-036-contour-terrain-sound/demo/index.html">Demo</a>
 </td>
 </tr>
 <tr>
 <td width="33%" align="center" valign="top">
 <a href="styles/fa-037-domain-warp-organic-texture/SKILL.md"><img src="styles/fa-037-domain-warp-organic-texture/thumb.webp" alt="噪声域扭曲的有机纹理的演示截图" width="320"></a><br>
-<sub>FA-037</sub><br><strong>噪声域扭曲的有机纹理</strong><br><sub>WebGL</sub><br>
+<sub>FA-037 · <code>remake</code></sub><br><strong>噪声域扭曲的有机纹理</strong><br><sub>WebGL</sub><br>
 <a href="styles/fa-037-domain-warp-organic-texture/SKILL.md">技法</a> · <a href="styles/fa-037-domain-warp-organic-texture/demo/index.html">Demo</a>
 </td>
 <td width="33%" align="center" valign="top">
 <a href="styles/fa-038-optical-abstraction-chaos-to-geometry/SKILL.md"><img src="styles/fa-038-optical-abstraction-chaos-to-geometry/thumb.webp" alt="光学抽象从混沌到几何的演示截图" width="320"></a><br>
-<sub>FA-038</sub><br><strong>光学抽象从混沌到几何</strong><br><sub>WebGL · Canvas 2D</sub><br>
+<sub>FA-038 · <code>remake</code></sub><br><strong>光学抽象从混沌到几何</strong><br><sub>WebGL</sub><br>
 <a href="styles/fa-038-optical-abstraction-chaos-to-geometry/SKILL.md">技法</a> · <a href="styles/fa-038-optical-abstraction-chaos-to-geometry/demo/index.html">Demo</a>
 </td>
 <td width="33%" align="center" valign="top">
 <a href="styles/fa-039-letter-in-scene-match-cut/SKILL.md"><img src="styles/fa-039-letter-in-scene-match-cut/thumb.webp" alt="字母嵌进画面加动作匹配剪的演示截图" width="320"></a><br>
-<sub>FA-039</sub><br><strong>字母嵌进画面加动作匹配剪</strong><br><sub>Canvas 2D</sub><br>
+<sub>FA-039 · <code>remake</code></sub><br><strong>字母嵌进画面加动作匹配剪</strong><br><sub>WebGL · Canvas 2D</sub><br>
 <a href="styles/fa-039-letter-in-scene-match-cut/SKILL.md">技法</a> · <a href="styles/fa-039-letter-in-scene-match-cut/demo/index.html">Demo</a>
 </td>
 </tr>
 <tr>
 <td width="33%" align="center" valign="top">
 <a href="styles/fa-040-rounded-shapes-figures-name-cards/SKILL.md"><img src="styles/fa-040-rounded-shapes-figures-name-cards/thumb.webp" alt="明亮圆润形状里的小人与入画名字卡的演示截图" width="320"></a><br>
-<sub>FA-040</sub><br><strong>明亮圆润形状里的小人与入画名字卡</strong><br><sub>Canvas 2D</sub><br>
+<sub>FA-040 · <code>remake</code></sub><br><strong>明亮圆润形状里的小人与入画名字卡</strong><br><sub>Canvas 2D</sub><br>
 <a href="styles/fa-040-rounded-shapes-figures-name-cards/SKILL.md">技法</a> · <a href="styles/fa-040-rounded-shapes-figures-name-cards/demo/index.html">Demo</a>
 </td>
 <td width="33%" align="center" valign="top">
@@ -133,7 +133,7 @@
 <tr>
 <td width="33%" align="center" valign="top">
 <a href="styles/fa-043-sound-sand-particles/SKILL.md"><img src="styles/fa-043-sound-sand-particles/thumb.webp" alt="声音可视化加实拍土砂与粒子的演示截图" width="320"></a><br>
-<sub>FA-043</sub><br><strong>声音可视化加实拍土砂与粒子</strong><br><sub>Canvas 2D · WebGL</sub><br>
+<sub>FA-043 · <code>remake</code></sub><br><strong>声音可视化加实拍土砂与粒子</strong><br><sub>WebGL · Canvas 2D</sub><br>
 <a href="styles/fa-043-sound-sand-particles/SKILL.md">技法</a> · <a href="styles/fa-043-sound-sand-particles/demo/index.html">Demo</a>
 </td>
 <td width="33%" align="center" valign="top">
@@ -196,6 +196,47 @@
 <a href="styles/fa-054-freefall-helix-gallery/SKILL.md"><img src="styles/fa-054-freefall-helix-gallery/thumb.webp" alt="自由落体与螺旋画廊的演示截图" width="320"></a><br>
 <sub>FA-054</sub><br><strong>自由落体与螺旋画廊</strong><br><sub>WebGL 2 · Canvas 2D</sub><br>
 <a href="styles/fa-054-freefall-helix-gallery/SKILL.md">技法</a> · <a href="styles/fa-054-freefall-helix-gallery/demo/index.html">Demo</a>
+</td>
+</tr>
+<tr>
+<td width="33%" align="center" valign="top">
+<a href="styles/fa-055-calm-antigravity-monolith/SKILL.md"><img src="styles/fa-055-calm-antigravity-monolith/thumb.webp" alt="悬浮冷库的演示截图" width="320"></a><br>
+<sub>FA-055</sub><br><strong>悬浮冷库</strong><br><sub>Canvas 2D</sub><br>
+<a href="styles/fa-055-calm-antigravity-monolith/SKILL.md">技法</a> · <a href="styles/fa-055-calm-antigravity-monolith/demo/index.html">Demo</a>
+</td>
+<td width="33%" align="center" valign="top">
+<a href="styles/fa-056-morphing-sphere-concentric-lines/SKILL.md"><img src="styles/fa-056-morphing-sphere-concentric-lines/thumb.webp" alt="同心线纹变形球的演示截图" width="320"></a><br>
+<sub>FA-056</sub><br><strong>同心线纹变形球</strong><br><sub>WebGL · Canvas 2D</sub><br>
+<a href="styles/fa-056-morphing-sphere-concentric-lines/SKILL.md">技法</a> · <a href="styles/fa-056-morphing-sphere-concentric-lines/demo/index.html">Demo</a>
+</td>
+<td width="33%" align="center" valign="top">
+<a href="styles/fa-057-sliding-tile-growing-coral-circle/SKILL.md"><img src="styles/fa-057-sliding-tile-growing-coral-circle/thumb.webp" alt="滑块拼图与跨段生长的珊瑚圆的演示截图" width="320"></a><br>
+<sub>FA-057</sub><br><strong>滑块拼图与跨段生长的珊瑚圆</strong><br><sub>Canvas 2D · CSS</sub><br>
+<a href="styles/fa-057-sliding-tile-growing-coral-circle/SKILL.md">技法</a> · <a href="styles/fa-057-sliding-tile-growing-coral-circle/demo/index.html">Demo</a>
+</td>
+</tr>
+<tr>
+<td width="33%" align="center" valign="top">
+<a href="styles/fa-058-shattered-3d-scan-memory/SKILL.md"><img src="styles/fa-058-shattered-3d-scan-memory/thumb.webp" alt="灰庭 · 故意打碎的 3D 扫描记忆场景的演示截图" width="320"></a><br>
+<sub>FA-058</sub><br><strong>灰庭 · 故意打碎的 3D 扫描记忆场景</strong><br><sub>WebGL · Canvas 2D</sub><br>
+<a href="styles/fa-058-shattered-3d-scan-memory/SKILL.md">技法</a> · <a href="styles/fa-058-shattered-3d-scan-memory/demo/index.html">Demo</a>
+</td>
+<td width="33%" align="center" valign="top">
+<a href="styles/fa-059-ice-shard-refraction-page/SKILL.md"><img src="styles/fa-059-ice-shard-refraction-page/thumb.webp" alt="冰晶档案：触碰后碎开的折射页面的演示截图" width="320"></a><br>
+<sub>FA-059</sub><br><strong>冰晶档案：触碰后碎开的折射页面</strong><br><sub>WebGL · Canvas 2D</sub><br>
+<a href="styles/fa-059-ice-shard-refraction-page/SKILL.md">技法</a> · <a href="styles/fa-059-ice-shard-refraction-page/demo/index.html">Demo</a>
+</td>
+<td width="33%" align="center" valign="top">
+<a href="styles/fa-060-iron-filings-magnetic-macro/SKILL.md"><img src="styles/fa-060-iron-filings-magnetic-macro/thumb.webp" alt="磁场中的铁屑的演示截图" width="320"></a><br>
+<sub>FA-060</sub><br><strong>磁场中的铁屑</strong><br><sub>Canvas 2D</sub><br>
+<a href="styles/fa-060-iron-filings-magnetic-macro/SKILL.md">技法</a> · <a href="styles/fa-060-iron-filings-magnetic-macro/demo/index.html">Demo</a>
+</td>
+</tr>
+<tr>
+<td width="33%" align="center" valign="top">
+<a href="styles/fa-061-gritty-creator-manifesto/SKILL.md"><img src="styles/fa-061-gritty-creator-manifesto/thumb.webp" alt="创作者宣言：从单像到群像的演示截图" width="320"></a><br>
+<sub>FA-061</sub><br><strong>创作者宣言：从单像到群像</strong><br><sub>Canvas 2D</sub><br>
+<a href="styles/fa-061-gritty-creator-manifesto/SKILL.md">技法</a> · <a href="styles/fa-061-gritty-creator-manifesto/demo/index.html">Demo</a>
 </td>
 </tr>
 </table>
@@ -461,7 +502,7 @@ tools/                     生成与校验脚本
 | 用途 | 工具 | 说明 |
 | --- | --- | --- |
 | 复刻单张风格卡 | [mkprompt.py](tools/mkprompt.py) · [run_card.sh](tools/run_card.sh) | 从风格卡生成文字提示，运行单张复刻。 |
-| 看图复刻 | [mkprompt_ref.py](tools/mkprompt_ref.py) · [run_ref.sh](tools/run_ref.sh) | 生成看图提示，随本地参考图交给 Codex。 |
+| 看图复刻 | [提示词生成](tools/mkprompt_ref.py) · [单张运行](tools/run_ref.sh) | 生成看图提示，随本地参考图交给 Codex。 |
 | 检查提示与产物 | [sanitize_check.py](tools/sanitize_check.py) · [check.py](tools/check.py) | 前者检查提示词中的私有信息，后者检查工作目录中的 HTML、JS、外链与手册结构。 |
 | 汇总入库 | [build.py](tools/build.py) | 收取工作目录中的产物并重建总索引。仅更新索引可加 `--index-only`。 |
 | 定帧与减弱动效 | [seek.js](tools/seek.js) · [motion.js](tools/motion.js) | 演示共用的时间定位与系统动效偏好脚本。 |
