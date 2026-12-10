@@ -1,0 +1,48 @@
+{
+  "id": "FA-057",
+  "slug": "fa-057-sliding-tile-growing-coral-circle",
+  "title_zh": "滑块拼图与跨段生长的珊瑚圆",
+  "title_en": "Sliding Tiles and a Growing Coral Circle",
+  "tags": {
+    "technique": [
+      "抽象几何与形状隐喻"
+    ],
+    "use": [
+      "讲系统与平台",
+      "背景与转场"
+    ],
+    "tech": [
+      "canvas2d",
+      "css"
+    ]
+  },
+  "tech": [
+    "HTML",
+    "CSS",
+    "JavaScript",
+    "Canvas 2D"
+  ],
+  "source": {
+    "label": "Codrops · Building Loopsii",
+    "url": "https://tympanus.net/codrops/2026/11/28/loopsii/",
+    "note": "只复刻风格，未用原素材"
+  },
+  "preview": "example.png",
+  "thumb": "thumb.webp",
+  "entry": "demo/index.html",
+  "interactive": true,
+  "needs_mic": false,
+  "license": "MIT",
+  "license_note": "MIT 仅指本仓库复刻代码；原作版权归原作者，未使用原作素材",
+  "date": "2026-12-10",
+  "published": false,
+  "remake": false,
+  "review": "ref",
+  "duration_sec": 12,
+  "shot_times": [
+    0.6,
+    6,
+    10.8
+  ],
+  "representative_time": 6
+}

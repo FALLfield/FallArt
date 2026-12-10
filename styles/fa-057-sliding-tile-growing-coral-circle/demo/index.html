@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en" data-reduced-motion-t="6">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f0efed">
+  <title>Workflow study</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="frame" aria-label="Animated workflow study">
+    <div class="stage">
+      <canvas id="art" width="720" height="1280" role="img" aria-label="A sliding geometric puzzle opens into a grid. Its coral circle grows and eight colored shapes orbit it."></canvas>
+
+      <section class="intro">
+        <h1>Plan, edit,<br>repeat.</h1>
+        <p>Tasks, notes and time<br>in one place.</p>
+      </section>
+
+      <section class="cycle" aria-hidden="true">
+        <span class="margin-note">The cycle</span>
+        <h2>One task<br>after another.</h2>
+      </section>
+      <p class="cycle-caption" aria-hidden="true">Capture, review,<br>then repeat.</p>
+
+      <nav aria-label="Animation sections">
+        <span class="nav-title">Overview</span>
+        <div class="chapters">
+          <button type="button" id="layout">Layout</button>
+          <button type="button" id="cycle">Cycle</button>
+        </div>
+        <button class="replay" id="replay" type="button">
+          <span class="arrow" aria-hidden="true">↗</span>
+          <span class="replay-label">Replay</span>
+        </button>
+      </nav>
+    </div>
+  </main>
+  <script src="seek.js"></script>
+  <script src="motion.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
