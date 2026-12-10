@@ -46,7 +46,7 @@
 | FA-040 | 明亮圆润形状里的小人与入画名字卡 | 已复刻 · remake | [Demo](styles/fa-040-rounded-shapes-figures-name-cards/demo/index.html) · [SKILL.md](styles/fa-040-rounded-shapes-figures-name-cards/SKILL.md) | 694 | 通过 |
 | FA-041 | 远看一体、近看千物的程序化生长雕塑 | 已复刻 | [Demo](styles/fa-041-organic-growth-sculpture/demo/index.html) · [SKILL.md](styles/fa-041-organic-growth-sculpture/SKILL.md) | 1435 | 通过 |
 | FA-042 | 标本卡开场加霓虹怪物 | 已复刻 | [Demo](styles/fa-042-specimen-card-neon-monster/demo/index.html) · [SKILL.md](styles/fa-042-specimen-card-neon-monster/SKILL.md) | 680 | 通过 |
-| FA-043 | 声音可视化加实拍土砂与粒子 | 已复刻 | [Demo](styles/fa-043-sound-sand-particles/demo/index.html) · [SKILL.md](styles/fa-043-sound-sand-particles/SKILL.md) | 680 | 通过 |
+| FA-043 | 声音可视化加实拍土砂与粒子 | 已复刻 · remake | [Demo](styles/fa-043-sound-sand-particles/demo/index.html) · [SKILL.md](styles/fa-043-sound-sand-particles/SKILL.md) | 900 | 通过 |
 | FA-044 | 拆机爆炸图加冷色微距 | 已复刻 | [Demo](styles/fa-044-exploded-teardown-cool-macro/demo/index.html) · [SKILL.md](styles/fa-044-exploded-teardown-cool-macro/SKILL.md) | 840 | 通过 |
 | FA-045 | 字在说唱：涂鸦占位文字 MV | 已复刻 | [Demo](styles/fa-045-lorem-ipsum-rap-kinetic-type/demo/index.html) · [SKILL.md](styles/fa-045-lorem-ipsum-rap-kinetic-type/SKILL.md) | 805 | 通过 |
 | FA-046 | 3D 图标加 2D 界面讲 AI 产品 | 已复刻 | [Demo](styles/fa-046-3d-icons-2d-ui-ai-platform/demo/index.html) · [SKILL.md](styles/fa-046-3d-icons-2d-ui-ai-platform/SKILL.md) | 705 | 通过 |

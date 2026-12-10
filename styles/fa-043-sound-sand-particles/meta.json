@@ -6,6 +6,7 @@
   "tech": [
     "HTML",
     "CSS",
+    "WebGL",
     "Canvas 2D",
     "JavaScript"
   ],
@@ -21,7 +22,7 @@
   "needs_mic": false,
   "license": "MIT",
   "license_note": "MIT 仅指本仓库复刻代码；原作版权归原作者，未使用原作素材",
-  "date": "2026-12-08",
+  "date": "2026-12-10",
   "published": false,
   "duration_sec": 12,
   "tags": {
@@ -33,10 +34,16 @@
       "开场与片头"
     ],
     "tech": [
-      "canvas2d",
-      "webgl"
+      "webgl",
+      "canvas2d"
     ]
   },
-  "review": "v1",
-  "remake": false
+  "review": "ref",
+  "remake": true,
+  "shot_times": [
+    0.6,
+    6,
+    10.8
+  ],
+  "representative_time": 6
 }
