@@ -1,0 +1,50 @@
+{
+  "id": "FA-059",
+  "slug": "fa-059-ice-shard-refraction-page",
+  "title_zh": "冰晶档案：触碰后碎开的折射页面",
+  "title_en": "Material Index — Through the Ice",
+  "tags": {
+    "technique": [
+      "程序化纹理",
+      "轴测与几何体"
+    ],
+    "use": [
+      "背景与转场",
+      "开场与片头"
+    ],
+    "tech": [
+      "webgl",
+      "canvas2d"
+    ]
+  },
+  "tech": [
+    "HTML",
+    "CSS",
+    "JavaScript",
+    "Canvas 2D",
+    "WebGL"
+  ],
+  "source": {
+    "label": "Codrops · Daiki Fujita Portfolio 2026",
+    "url": "https://tympanus.net/codrops/2026/12/09/daiki-fujita-portfolio-2026/",
+    "note": "只复刻风格，未用原素材"
+  },
+  "preview": "example.png",
+  "thumb": "thumb.webp",
+  "entry": "demo/index.html",
+  "interactive": true,
+  "needs_mic": false,
+  "license": "MIT",
+  "license_note": "MIT 仅指本仓库复刻代码；原作版权归原作者，未使用原作素材",
+  "date": "2026-12-10",
+  "published": false,
+  "remake": false,
+  "review": "ref",
+  "duration_sec": 12,
+  "shot_times": [
+    0.6,
+    6,
+    10.8
+  ],
+  "representative_time": 0.6
+}

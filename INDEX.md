@@ -1,6 +1,6 @@
 # 总索引
 
-更新：见 git log。共 58 张风格卡；已复刻 58；静态检查通过 58。
+更新：见 git log。共 59 张风格卡；已复刻 59；静态检查通过 59。
 
 | 编号 | 名字 | 复刻状态 | 入口文件 | Codex 耗时(秒) | 静态检查 |
 |---|---|---|---|---|---|
@@ -62,3 +62,4 @@
 | FA-056 | 同心线纹变形球 | 已复刻 | [Demo](styles/fa-056-morphing-sphere-concentric-lines/demo/index.html) · [SKILL.md](styles/fa-056-morphing-sphere-concentric-lines/SKILL.md) | 716 | 通过 |
 | FA-057 | 滑块拼图与跨段生长的珊瑚圆 | 已复刻 | [Demo](styles/fa-057-sliding-tile-growing-coral-circle/demo/index.html) · [SKILL.md](styles/fa-057-sliding-tile-growing-coral-circle/SKILL.md) | 562 | 通过 |
 | FA-058 | 灰庭 · 故意打碎的 3D 扫描记忆场景 | 已复刻 | [Demo](styles/fa-058-shattered-3d-scan-memory/demo/index.html) · [SKILL.md](styles/fa-058-shattered-3d-scan-memory/SKILL.md) | 908 | 通过 |
+| FA-059 | 冰晶档案：触碰后碎开的折射页面 | 已复刻 | [Demo](styles/fa-059-ice-shard-refraction-page/demo/index.html) · [SKILL.md](styles/fa-059-ice-shard-refraction-page/SKILL.md) | 1007 | 通过 |
