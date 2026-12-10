@@ -43,7 +43,7 @@
 | FA-037 | 噪声域扭曲的有机纹理 | 已复刻 · remake | [Demo](styles/fa-037-domain-warp-organic-texture/demo/index.html) · [SKILL.md](styles/fa-037-domain-warp-organic-texture/SKILL.md) | 457 | 通过 |
 | FA-038 | 光学抽象从混沌到几何 | 已复刻 · remake | [Demo](styles/fa-038-optical-abstraction-chaos-to-geometry/demo/index.html) · [SKILL.md](styles/fa-038-optical-abstraction-chaos-to-geometry/SKILL.md) | 791 | 通过 |
 | FA-039 | 字母嵌进画面加动作匹配剪 | 已复刻 · remake | [Demo](styles/fa-039-letter-in-scene-match-cut/demo/index.html) · [SKILL.md](styles/fa-039-letter-in-scene-match-cut/SKILL.md) | 1111 | 通过 |
-| FA-040 | 明亮圆润形状里的小人与入画名字卡 | 已复刻 | [Demo](styles/fa-040-rounded-shapes-figures-name-cards/demo/index.html) · [SKILL.md](styles/fa-040-rounded-shapes-figures-name-cards/SKILL.md) | 827 | 通过 |
+| FA-040 | 明亮圆润形状里的小人与入画名字卡 | 已复刻 · remake | [Demo](styles/fa-040-rounded-shapes-figures-name-cards/demo/index.html) · [SKILL.md](styles/fa-040-rounded-shapes-figures-name-cards/SKILL.md) | 694 | 通过 |
 | FA-041 | 远看一体、近看千物的程序化生长雕塑 | 已复刻 | [Demo](styles/fa-041-organic-growth-sculpture/demo/index.html) · [SKILL.md](styles/fa-041-organic-growth-sculpture/SKILL.md) | 1435 | 通过 |
 | FA-042 | 标本卡开场加霓虹怪物 | 已复刻 | [Demo](styles/fa-042-specimen-card-neon-monster/demo/index.html) · [SKILL.md](styles/fa-042-specimen-card-neon-monster/SKILL.md) | 680 | 通过 |
 | FA-043 | 声音可视化加实拍土砂与粒子 | 已复刻 | [Demo](styles/fa-043-sound-sand-particles/demo/index.html) · [SKILL.md](styles/fa-043-sound-sand-particles/SKILL.md) | 680 | 通过 |

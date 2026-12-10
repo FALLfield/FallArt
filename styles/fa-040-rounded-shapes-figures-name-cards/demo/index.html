@@ -1,45 +1,25 @@
 <!doctype html>
-<html lang="en" data-reduced-motion-t="5.8">
+<html lang="zh-Hans" data-reduced-motion-t="6">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f6f5ef">
-  <title>Motion study · 040</title>
-  <link rel="stylesheet" href="style.css">
-  <script src="seek.js"></script>
-  <script src="motion.js"></script>
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#191824">
+  <title>形状习作</title>
+  <style>
+    * { box-sizing: border-box; }
+    html, body { width: 100%; height: 100%; margin: 0; }
+    body { background: #191824; display: grid; place-items: center; overflow: hidden; }
+    main { width: min(100vw, 56.25vh); aspect-ratio: 9 / 16; }
+    @supports (height: 100dvh) { main { width: min(100vw, 56.25dvh); } }
+    canvas { display: block; width: 100%; height: 100%; }
+  </style>
 </head>
 <body>
-  <header class="mast">
-    <div class="heading"><h1>Motion study</h1><span class="index">040</span></div>
-    <span class="rule"></span>
-    <span id="status"><i aria-hidden="true"></i><span>Looping</span></span>
-    <button id="expand" class="icon-button" aria-label="Enter full screen" title="Enter full screen">
-      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5H5v4m10-4h4v4M5 15v4h4m10-4v4h-4"/></svg>
-    </button>
-  </header>
-  <main class="viewer">
-    <figure class="plate">
-      <div class="frame">
-        <canvas id="scene" width="540" height="960" role="img" aria-label="A tiny clay figure reaches toward a cream speaker ticket tied to a blue sculpture, among a yellow flower, an orange ribbed form and a green arch.">An animated study of shapes, scale and an in-scene name card.</canvas>
-        <span class="corner tl"></span><span class="corner tr"></span>
-        <span class="corner bl"></span><span class="corner br"></span>
-      </div>
-      <figcaption class="transport">
-        <button id="play" class="icon-button" aria-label="Pause" title="Pause">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path class="pause-mark" d="M8 5v14m8-14v14"/><path class="play-mark" d="m8 5 11 7-11 7z"/></svg>
-        </button>
-        <output id="time" for="scrub">00:00</output>
-        <input id="scrub" type="range" min="0" max="12" step="0.01" value="0" aria-label="Animation time in seconds">
-        <span class="duration">00:12</span>
-        <svg class="loop-icon" viewBox="0 0 24 24" aria-label="Loop"><path d="m16 3 3 3-3 3M19 6H8a4 4 0 0 0-4 4m4 11-3-3 3-3m-3 3h11a4 4 0 0 0 4-4"/></svg>
-      </figcaption>
-    </figure>
+  <main aria-label="形状习作，十二秒循环">
+    <canvas id="stage" width="720" height="1280" role="img" aria-label="小小的护目镜角色穿过彩色岩丘，站上蓝色岩雕，再走进一组重新排列的几何样片。">形状习作</canvas>
   </main>
-  <aside class="palette" aria-label="Sculpture palette"><span>Palette</span><div class="chips">
-    <i style="--chip:#374de8" title="#374DE8"></i><i style="--chip:#ffdb43" title="#FFDB43"></i><i style="--chip:#fa693e" title="#FA693E"></i><i style="--chip:#b4da73" title="#B4DA73"></i>
-  </div></aside>
-  <div class="format"><span class="ratio-icon" aria-hidden="true"></span>9:16</div>
+  <script src="seek.js"></script>
+  <script src="motion.js"></script>
   <script src="app.js"></script>
 </body>
 </html>
