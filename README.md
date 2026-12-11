@@ -2,7 +2,7 @@
 <p align="center"><strong>纯代码动态审美 Skill 库</strong><br>
 <em>Visual Style Skill Library</em></p>
 
-<p align="center"><sub>61 套看图复刻 Skill · 离线可运行 Demo · 零外部素材 · 零生图模型 · MIT 复刻代码</sub></p>
+<p align="center"><sub>64 套看图复刻 Skill · 离线可运行 Demo · 零外部素材 · 零生图模型 · MIT 复刻代码</sub></p>
 
 **如何使用本 Skill 库**　选中一件作品，打开「技法」，将对应的 `SKILL.md` 交给 Claude Code、Codex、Cursor 或 Antigravity。告诉它你的主题与输出尺寸，便可复用这套风格的构图、材质和运动节奏。
 
@@ -71,12 +71,12 @@
 - **可以停下来细看。** 所有演示都支持用 `?t=<秒>` 定帧，并响应系统的 `prefers-reduced-motion` 减弱动效偏好。
 - **技法可以复用。** 每份 `SKILL.md` 记录构图、配色、运动节奏、关键参数与常见失误。取用其中的「最短提示词模板」，换入自己的主题即可。
 
-## 风格目录 · 61 套
+## 风格目录 · 64 套
 
 展开任一分区即可浏览。「技法」打开手册，「Demo」链接到可在本地运行的 HTML 源文件。逐项复刻状态与静态检查结果见[总索引](INDEX.md)。其中 8 套早期作品已重新看图制作，在下方以 <code>remake</code> 标出。
 
 <details>
-<summary><strong>动态视觉与商业片头</strong> · 28 套</summary>
+<summary><strong>动态视觉与商业片头</strong> · 31 套</summary>
 
 <table>
 <tr>
@@ -237,6 +237,23 @@
 <a href="styles/fa-061-gritty-creator-manifesto/SKILL.md"><img src="styles/fa-061-gritty-creator-manifesto/thumb.webp" alt="创作者宣言：从单像到群像的演示截图" width="320"></a><br>
 <sub>FA-061</sub><br><strong>创作者宣言：从单像到群像</strong><br><sub>Canvas 2D</sub><br>
 <a href="styles/fa-061-gritty-creator-manifesto/SKILL.md">技法</a> · <a href="styles/fa-061-gritty-creator-manifesto/demo/index.html">Demo</a>
+</td>
+<td width="33%" align="center" valign="top">
+<a href="styles/fa-062-foil-stopmotion-metallic-graphic/SKILL.md"><img src="styles/fa-062-foil-stopmotion-metallic-graphic/thumb.webp" alt="黑箔上的蛾、光圈与双燕的演示截图" width="320"></a><br>
+<sub>FA-062</sub><br><strong>黑箔上的蛾、光圈与双燕</strong><br><sub>Canvas 2D</sub><br>
+<a href="styles/fa-062-foil-stopmotion-metallic-graphic/SKILL.md">技法</a> · <a href="styles/fa-062-foil-stopmotion-metallic-graphic/demo/index.html">Demo</a>
+</td>
+<td width="33%" align="center" valign="top">
+<a href="styles/fa-063-organic-ink-engraving-shader/SKILL.md"><img src="styles/fa-063-organic-ink-engraving-shader/thumb.webp" alt="会呼吸的墨迹与版画排线的演示截图" width="320"></a><br>
+<sub>FA-063</sub><br><strong>会呼吸的墨迹与版画排线</strong><br><sub>Canvas 2D</sub><br>
+<a href="styles/fa-063-organic-ink-engraving-shader/SKILL.md">技法</a> · <a href="styles/fa-063-organic-ink-engraving-shader/demo/index.html">Demo</a>
+</td>
+</tr>
+<tr>
+<td width="33%" align="center" valign="top">
+<a href="styles/fa-064-minoan-fresco-2d-myth/SKILL.md"><img src="styles/fa-064-minoan-fresco-2d-myth/thumb.webp" alt="潮声来信 · 米诺斯壁画剪纸短片的演示截图" width="320"></a><br>
+<sub>FA-064</sub><br><strong>潮声来信 · 米诺斯壁画剪纸短片</strong><br><sub>Canvas 2D</sub><br>
+<a href="styles/fa-064-minoan-fresco-2d-myth/SKILL.md">技法</a> · <a href="styles/fa-064-minoan-fresco-2d-myth/demo/index.html">Demo</a>
 </td>
 </tr>
 </table>
