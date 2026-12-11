@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="zh-CN" data-reduced-motion-t="6">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <title>FA-064</title>
+  <style>
+    * { box-sizing: border-box }
+    html, body { width: 100%; height: 100%; margin: 0; overflow: hidden }
+    body { display: grid; place-items: center; background: #19191e }
+    canvas { display: block; width: min(100vw, 56.25vh); height: min(100vh, 177.777778vw) }
+    @supports (height: 100dvh) {
+      canvas { width: min(100vw, 56.25dvh); height: min(100dvh, 177.777778vw) }
+    }
+  </style>
+</head>
+<body>
+  <canvas id="stage" width="720" height="1280" role="img" aria-label="信使在云庭举起收声陶罐。釉色陶鸟穿过被风撕开的纸门，在橄榄树下俯身倾听。"></canvas>
+  <script src="seek.js"></script>
+  <script src="motion.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
