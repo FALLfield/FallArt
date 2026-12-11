@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="zh-Hans" data-reduced-motion-t="6">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#0a1011">
+  <title>箔片习作</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="stage" aria-label="十二秒循环的箔片动画">
+    <canvas id="picture" width="540" height="960" role="img" aria-label="蓝绿黑箔上的暖银剪影，依次展翅、回旋、掠过">请使用支持 Canvas 的浏览器观看。</canvas>
+    <nav class="chapters" aria-label="选择动作">
+      <button type="button" aria-label="A 展翅" data-chapter="0"></button>
+      <button type="button" aria-label="B 回旋" data-chapter="1"></button>
+      <button type="button" aria-label="C 掠过" data-chapter="2"></button>
+    </nav>
+    <button class="sound" type="button" aria-label="开启节拍声" aria-pressed="false"></button>
+  </main>
+  <script src="seek.js"></script>
+  <script src="motion.js"></script>
+  <script src="foil.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

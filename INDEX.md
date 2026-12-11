@@ -1,6 +1,6 @@
 # 总索引
 
-更新：见 git log。共 61 张风格卡；已复刻 61；静态检查通过 61。
+更新：见 git log。共 62 张风格卡；已复刻 62；静态检查通过 62。
 
 | 编号 | 名字 | 复刻状态 | 入口文件 | Codex 耗时(秒) | 静态检查 |
 |---|---|---|---|---|---|
@@ -65,3 +65,4 @@
 | FA-059 | 冰晶档案：触碰后碎开的折射页面 | 已复刻 | [Demo](styles/fa-059-ice-shard-refraction-page/demo/index.html) · [SKILL.md](styles/fa-059-ice-shard-refraction-page/SKILL.md) | 1007 | 通过 |
 | FA-060 | 磁场中的铁屑 | 已复刻 | [Demo](styles/fa-060-iron-filings-magnetic-macro/demo/index.html) · [SKILL.md](styles/fa-060-iron-filings-magnetic-macro/SKILL.md) | 825 | 通过 |
 | FA-061 | 创作者宣言：从单像到群像 | 已复刻 | [Demo](styles/fa-061-gritty-creator-manifesto/demo/index.html) · [SKILL.md](styles/fa-061-gritty-creator-manifesto/SKILL.md) | 786 | 通过 |
+| FA-062 | 黑箔上的蛾、光圈与双燕 | 已复刻 | [Demo](styles/fa-062-foil-stopmotion-metallic-graphic/demo/index.html) · [SKILL.md](styles/fa-062-foil-stopmotion-metallic-graphic/SKILL.md) | 753 | 通过 |

@@ -1,0 +1,34 @@
+* { box-sizing: border-box; }
+html, body { width: 100%; height: 100%; margin: 0; }
+body {
+  display: grid;
+  place-items: center;
+  background: #0a1011;
+  overflow: hidden;
+}
+.stage {
+  position: relative;
+  width: min(100vw, 56.25vh);
+  width: min(100vw, 56.25dvh);
+  aspect-ratio: 9 / 16;
+  overflow: hidden;
+  background: #16383c;
+  isolation: isolate;
+}
+canvas { display: block; width: 100%; height: 100%; }
+.chapters, .sound { position: absolute; bottom: 1.67%; height: 5%; }
+.chapters { left: 4.07%; width: 23.33%; display: flex; }
+button {
+  appearance: none;
+  border: 0;
+  padding: 0;
+  margin: 0;
+  background: transparent;
+  color: inherit;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+  touch-action: manipulation;
+}
+.chapters button { flex: 1; }
+.sound { right: 3.89%; width: 8.89%; }
+button:focus-visible { outline: 1px dashed #efe6d2; outline-offset: -4px; }
