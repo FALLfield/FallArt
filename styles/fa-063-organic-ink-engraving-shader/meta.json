@@ -1,0 +1,48 @@
+{
+  "id": "FA-063",
+  "slug": "fa-063-organic-ink-engraving-shader",
+  "title_zh": "会呼吸的墨迹与版画排线",
+  "title_en": "Breathing Ink and Engraved Lines",
+  "tags": {
+    "technique": [
+      "程序化纹理",
+      "粒子与颗粒"
+    ],
+    "use": [
+      "背景与转场",
+      "开场与片头"
+    ],
+    "tech": [
+      "canvas2d"
+    ]
+  },
+  "tech": [
+    "HTML",
+    "CSS",
+    "Canvas 2D",
+    "JavaScript"
+  ],
+  "source": {
+    "label": "Codrops · Propagande",
+    "url": "https://tympanus.net/codrops/2026/12/03/procedural-organic-texture/",
+    "note": "只复刻风格，未用原素材"
+  },
+  "preview": "example.png",
+  "thumb": "thumb.webp",
+  "entry": "demo/index.html",
+  "interactive": false,
+  "needs_mic": false,
+  "license": "MIT",
+  "license_note": "MIT 仅指本仓库复刻代码；原作版权归原作者，未使用原作素材",
+  "date": "2026-12-11",
+  "published": false,
+  "remake": false,
+  "review": "ref",
+  "duration_sec": 14,
+  "shot_times": [
+    0.7,
+    6.8,
+    12.6
+  ],
+  "representative_time": 6.8
+}

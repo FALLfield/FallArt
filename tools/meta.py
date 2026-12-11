@@ -73,6 +73,7 @@ SLUGS={
  'FA-060':'fa-060-iron-filings-magnetic-macro',
  'FA-061':'fa-061-gritty-creator-manifesto',
  'FA-062':'fa-062-foil-stopmotion-metallic-graphic',
+ 'FA-063':'fa-063-organic-ink-engraving-shader',
 }
 REQUIRED=['id','slug','title_zh','source.url','preview','entry','published']
 SHOT=os.path.join(os.path.dirname(os.path.abspath(__file__)),'shot.sh')
