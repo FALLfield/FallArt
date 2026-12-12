@@ -2,7 +2,7 @@
 <p align="center"><strong>纯代码动态审美 Skill 库</strong><br>
 <em>Visual Style Skill Library</em></p>
 
-<p align="center"><sub>65 套看图复刻 Skill · 离线可运行 Demo · 零外部素材 · 零生图模型 · MIT 复刻代码</sub></p>
+<p align="center"><sub>73 套看图复刻 Skill · 离线可运行 Demo · 零外部素材 · 零生图模型 · MIT 复刻代码</sub></p>
 
 **如何使用本 Skill 库**　选中一件作品，打开「技法」，将对应的 `SKILL.md` 交给 Claude Code、Codex、Cursor 或 Antigravity。告诉它你的主题与输出尺寸，便可复用这套风格的构图、材质和运动节奏。
 
@@ -71,14 +71,14 @@
 - **可以停下来细看。** 所有演示都支持用 `?t=<秒>` 定帧，并响应系统的 `prefers-reduced-motion` 减弱动效偏好。
 - **技法可以复用。** 每份 `SKILL.md` 记录构图、配色、运动节奏、关键参数与常见失误。取用其中的「最短提示词模板」，换入自己的主题即可。
 
-## 风格目录 · 65 套
+## 风格目录 · 73 套
 
-65 套作品均已看图复刻，其中 57 套首次制作，8 套为早期作品的重制版。
+73 套作品均已看图复刻，其中 65 套首次制作，8 套为早期作品的重制版。
 
 展开任一分区即可浏览。「技法」打开手册，「Demo」链接到可在本地运行的 HTML 源文件。逐项复刻状态与静态检查结果见[总索引](INDEX.md)。
 
 <details>
-<summary><strong>动态视觉与商业片头</strong> · 32 套</summary>
+<summary><strong>动态视觉与商业片头</strong> · 40 套</summary>
 
 <table>
 <tr>
@@ -261,6 +261,52 @@
 <a href="styles/fa-065-quote-wall-stippled-globe/SKILL.md"><img src="styles/fa-065-quote-wall-stippled-globe/thumb.webp" alt="夜读调查文字下方，绿灰色墨点勾勒出地球" width="320"></a><br>
 <sub>FA-065</sub><br><strong>引语墙与点绘地球</strong><br><sub>Canvas 2D · SVG</sub><br>
 <a href="styles/fa-065-quote-wall-stippled-globe/SKILL.md">技法</a> · <a href="styles/fa-065-quote-wall-stippled-globe/demo/index.html">Demo</a>
+</td>
+<td width="33%" align="center" valign="top">
+<a href="styles/fa-066-grainy-brutalist-singing-stones/SKILL.md"><img src="styles/fa-066-grainy-brutalist-singing-stones/thumb.webp" alt="橙色探测器停在高耸的灰色石柱下，柱身闪着点点白光" width="320"></a><br>
+<sub>FA-066</sub><br><strong>粗颗粒粗野主义巨构与会唱歌的石头</strong><br><sub>Canvas 2D</sub><br>
+<a href="styles/fa-066-grainy-brutalist-singing-stones/SKILL.md">技法</a> · <a href="styles/fa-066-grainy-brutalist-singing-stones/demo/index.html">Demo</a>
+</td>
+</tr>
+<tr>
+<td width="33%" align="center" valign="top">
+<a href="styles/fa-067-screenprint-rube-goldberg-factory/SKILL.md"><img src="styles/fa-067-screenprint-rube-goldberg-factory/thumb.webp" alt="彩色小工人在齿轮与传送带之间组装纸风车" width="320"></a><br>
+<sub>FA-067</sub><br><strong>丝网印刷手绘的连锁机关工厂</strong><br><sub>Canvas 2D</sub><br>
+<a href="styles/fa-067-screenprint-rube-goldberg-factory/SKILL.md">技法</a> · <a href="styles/fa-067-screenprint-rube-goldberg-factory/demo/index.html">Demo</a>
+</td>
+<td width="33%" align="center" valign="top">
+<a href="styles/fa-068-3d-still-houdini-smoke-racing/SKILL.md"><img src="styles/fa-068-3d-still-houdini-smoke-racing/thumb.webp" alt="黑橙相间的赛车紧贴画面左侧，白烟从轮胎旁翻涌而起" width="320"></a><br>
+<sub>FA-068</sub><br><strong>赛车与烟雾 · 从 3D 定帧到动态烟浪</strong><br><sub>Canvas 2D</sub><br>
+<a href="styles/fa-068-3d-still-houdini-smoke-racing/SKILL.md">技法</a> · <a href="styles/fa-068-3d-still-houdini-smoke-racing/demo/index.html">Demo</a>
+</td>
+<td width="33%" align="center" valign="top">
+<a href="styles/fa-069-perforated-label-match-point/SKILL.md"><img src="styles/fa-069-perforated-label-match-point/thumb.webp" alt="琥珀色瓶身贴着绿紫相间的网球场标签，圆孔中透出金色" width="320"></a><br>
+<sub>FA-069</sub><br><strong>穿孔酒标里的赛点</strong><br><sub>Canvas 2D</sub><br>
+<a href="styles/fa-069-perforated-label-match-point/SKILL.md">技法</a> · <a href="styles/fa-069-perforated-label-match-point/demo/index.html">Demo</a>
+</td>
+</tr>
+<tr>
+<td width="33%" align="center" valign="top">
+<a href="styles/fa-070-interactive-seven-level-bars/SKILL.md"><img src="styles/fa-070-interactive-seven-level-bars/thumb.webp" alt="七根橙黄色圆角电平柱悬在黑底白字上方" width="320"></a><br>
+<sub>FA-070</sub><br><strong>能试听的七根电平柱</strong><br><sub>SVG · CSS</sub><br>
+<a href="styles/fa-070-interactive-seven-level-bars/SKILL.md">技法</a> · <a href="styles/fa-070-interactive-seven-level-bars/demo/index.html">Demo</a>
+</td>
+<td width="33%" align="center" valign="top">
+<a href="styles/fa-071-handdrawn-street-sign-neighbors/SKILL.md"><img src="styles/fa-071-handdrawn-street-sign-neighbors/thumb.webp" alt="黄色卷尺从街角伸向发光的星星，手绘角色散布在车道和店铺间" width="320"></a><br>
+<sub>FA-071</sub><br><strong>街角招牌里的手绘邻居</strong><br><sub>Canvas 2D</sub><br>
+<a href="styles/fa-071-handdrawn-street-sign-neighbors/SKILL.md">技法</a> · <a href="styles/fa-071-handdrawn-street-sign-neighbors/demo/index.html">Demo</a>
+</td>
+<td width="33%" align="center" valign="top">
+<a href="styles/fa-072-parting-floating-flower-garden/SKILL.md"><img src="styles/fa-072-parting-floating-flower-garden/thumb.webp" alt="两盏台灯照亮紫白花丛中的条纹纸帘，下方镜面映出倒影" width="320"></a><br>
+<sub>FA-072</sub><br><strong>为人让路的悬空花园</strong><br><sub>Canvas 2D</sub><br>
+<a href="styles/fa-072-parting-floating-flower-garden/SKILL.md">技法</a> · <a href="styles/fa-072-parting-floating-flower-garden/demo/index.html">Demo</a>
+</td>
+</tr>
+<tr>
+<td width="33%" align="center" valign="top">
+<a href="styles/fa-073-bobbin-lace-four-beat-rabbit/SKILL.md"><img src="styles/fa-073-bobbin-lace-four-beat-rabbit/thumb.webp" alt="黑布上铺着米白色网眼花边，密织的短袜向右扬起" width="320"></a><br>
+<sub>FA-073</sub><br><strong>网眼花边里的四拍兔跳</strong><br><sub>Canvas 2D</sub><br>
+<a href="styles/fa-073-bobbin-lace-four-beat-rabbit/SKILL.md">技法</a> · <a href="styles/fa-073-bobbin-lace-four-beat-rabbit/demo/index.html">Demo</a>
 </td>
 </tr>
 </table>
