@@ -1,6 +1,6 @@
 # 总索引
 
-更新：见 git log。共 69 张风格卡；已复刻 69；静态检查通过 69。
+更新：见 git log。共 70 张风格卡；已复刻 70；静态检查通过 70。
 
 | 编号 | 名字 | 复刻状态 | 入口文件 | Codex 耗时(秒) | 静态检查 |
 |---|---|---|---|---|---|
@@ -73,3 +73,4 @@
 | FA-067 | 丝网印刷手绘的连锁机关工厂 | 已复刻 | [Demo](styles/fa-067-screenprint-rube-goldberg-factory/demo/index.html) · [SKILL.md](styles/fa-067-screenprint-rube-goldberg-factory/SKILL.md) | 878 | 通过 |
 | FA-068 | 赛车与烟雾 · 从 3D 定帧到动态烟浪 | 已复刻 | [Demo](styles/fa-068-3d-still-houdini-smoke-racing/demo/index.html) · [SKILL.md](styles/fa-068-3d-still-houdini-smoke-racing/SKILL.md) | 869 | 通过 |
 | FA-069 | 穿孔酒标里的赛点 | 已复刻 | [Demo](styles/fa-069-perforated-label-match-point/demo/index.html) · [SKILL.md](styles/fa-069-perforated-label-match-point/SKILL.md) | 1264 | 通过 |
+| FA-070 | 能试听的七根电平柱 | 已复刻 | [Demo](styles/fa-070-interactive-seven-level-bars/demo/index.html) · [SKILL.md](styles/fa-070-interactive-seven-level-bars/SKILL.md) | 893 | 通过 |

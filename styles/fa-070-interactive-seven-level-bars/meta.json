@@ -1,0 +1,50 @@
+{
+  "id": "FA-070",
+  "slug": "fa-070-interactive-seven-level-bars",
+  "title_zh": "能试听的七根电平柱",
+  "title_en": "Seven Playable Level Meters",
+  "tags": {
+    "technique": [
+      "声音可视化",
+      "抽象几何与形状隐喻"
+    ],
+    "use": [
+      "讲数据",
+      "讲 AI 原理"
+    ],
+    "tech": [
+      "svg",
+      "css"
+    ]
+  },
+  "tech": [
+    "HTML",
+    "CSS",
+    "SVG",
+    "JavaScript",
+    "Web Audio API"
+  ],
+  "source": {
+    "label": "Codrops · Hear It Before You Read It: The Making of DKTON, a Sound Designer’s Website",
+    "url": "https://tympanus.net/codrops/2026/11/12/dkton/",
+    "note": "只复刻风格，未用原素材"
+  },
+  "preview": "example.png",
+  "thumb": "thumb.webp",
+  "entry": "demo/index.html",
+  "interactive": true,
+  "needs_mic": false,
+  "license": "MIT",
+  "license_note": "MIT 仅指本仓库复刻代码；原作版权归原作者，未使用原作素材",
+  "date": "2026-12-12",
+  "published": false,
+  "remake": false,
+  "review": "ref",
+  "duration_sec": 12,
+  "shot_times": [
+    0.6,
+    6,
+    10.8
+  ],
+  "representative_time": 6
+}
