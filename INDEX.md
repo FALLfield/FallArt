@@ -1,6 +1,6 @@
 # 总索引
 
-更新：见 git log。共 67 张风格卡；已复刻 67；静态检查通过 67。
+更新：见 git log。共 68 张风格卡；已复刻 68；静态检查通过 68。
 
 | 编号 | 名字 | 复刻状态 | 入口文件 | Codex 耗时(秒) | 静态检查 |
 |---|---|---|---|---|---|
@@ -71,3 +71,4 @@
 | FA-065 | 引语墙与点绘地球 | 已复刻 | [Demo](styles/fa-065-quote-wall-stippled-globe/demo/index.html) · [SKILL.md](styles/fa-065-quote-wall-stippled-globe/SKILL.md) | 690 | 通过 |
 | FA-066 | 粗颗粒粗野主义巨构与会唱歌的石头 | 已复刻 | [Demo](styles/fa-066-grainy-brutalist-singing-stones/demo/index.html) · [SKILL.md](styles/fa-066-grainy-brutalist-singing-stones/SKILL.md) | 1200 | 通过 |
 | FA-067 | 丝网印刷手绘的连锁机关工厂 | 已复刻 | [Demo](styles/fa-067-screenprint-rube-goldberg-factory/demo/index.html) · [SKILL.md](styles/fa-067-screenprint-rube-goldberg-factory/SKILL.md) | 878 | 通过 |
+| FA-068 | 赛车与烟雾 · 从 3D 定帧到动态烟浪 | 已复刻 | [Demo](styles/fa-068-3d-still-houdini-smoke-racing/demo/index.html) · [SKILL.md](styles/fa-068-3d-still-houdini-smoke-racing/SKILL.md) | 869 | 通过 |

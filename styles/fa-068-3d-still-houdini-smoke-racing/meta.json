@@ -1,0 +1,48 @@
+{
+  "id": "FA-068",
+  "slug": "fa-068-3d-still-houdini-smoke-racing",
+  "title_zh": "赛车与烟雾 · 从 3D 定帧到动态烟浪",
+  "title_en": "Racing Through Smoke · From 3D Stills to Rolling Plumes",
+  "tags": {
+    "technique": [
+      "程序化纹理",
+      "粒子与颗粒"
+    ],
+    "use": [
+      "开场与片头",
+      "背景与转场"
+    ],
+    "tech": [
+      "canvas2d"
+    ]
+  },
+  "tech": [
+    "HTML",
+    "CSS",
+    "Canvas 2D",
+    "JavaScript"
+  ],
+  "source": {
+    "label": "Stash Magazine · JVG · Barcelona-Catalunya Grand Prix",
+    "url": "https://www.stashmedia.tv/jvg-smokes-the-barcelona-catalunya-grand-prix-for-audi/",
+    "note": "只复刻风格，未用原素材"
+  },
+  "preview": "example.png",
+  "thumb": "thumb.webp",
+  "entry": "demo/index.html",
+  "interactive": false,
+  "needs_mic": false,
+  "license": "MIT",
+  "license_note": "MIT 仅指本仓库复刻代码；原作版权归原作者，未使用原作素材",
+  "date": "2026-12-12",
+  "published": false,
+  "remake": false,
+  "review": "ref",
+  "duration_sec": 12,
+  "shot_times": [
+    0.6,
+    6,
+    10.8
+  ],
+  "representative_time": 6
+}
