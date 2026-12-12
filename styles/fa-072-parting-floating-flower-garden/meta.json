@@ -1,0 +1,48 @@
+{
+  "id": "FA-072",
+  "slug": "fa-072-parting-floating-flower-garden",
+  "title_zh": "为人让路的悬空花园",
+  "title_en": "A Floating Garden That Parts for You",
+  "tags": {
+    "technique": [
+      "程序化纹理",
+      "拼贴与手绘"
+    ],
+    "use": [
+      "开场与片头",
+      "背景与转场"
+    ],
+    "tech": [
+      "canvas2d"
+    ]
+  },
+  "tech": [
+    "HTML",
+    "CSS",
+    "Canvas 2D",
+    "JavaScript"
+  ],
+  "source": {
+    "label": "Motionographer · The Flowers Look Back（悬空花园访谈）",
+    "url": "https://motionographer.com/2026/10/21/the-flowers-look-back-teamlab-at-offf-barcelona-2026/",
+    "note": "只复刻风格，未用原素材"
+  },
+  "preview": "example.png",
+  "thumb": "thumb.webp",
+  "entry": "demo/index.html",
+  "interactive": false,
+  "needs_mic": false,
+  "license": "MIT",
+  "license_note": "MIT 仅指本仓库复刻代码；原作版权归原作者，未使用原作素材",
+  "date": "2026-12-12",
+  "published": false,
+  "remake": false,
+  "review": "ref",
+  "duration_sec": 12,
+  "shot_times": [
+    0.6,
+    6,
+    10.8
+  ],
+  "representative_time": 6
+}

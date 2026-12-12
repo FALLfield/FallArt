@@ -82,6 +82,7 @@ SLUGS={
  'FA-069':'fa-069-perforated-label-match-point',
  'FA-070':'fa-070-interactive-seven-level-bars',
  'FA-071':'fa-071-handdrawn-street-sign-neighbors',
+ 'FA-072':'fa-072-parting-floating-flower-garden',
 }
 REQUIRED=['id','slug','title_zh','source.url','preview','entry','published']
 SHOT=os.path.join(os.path.dirname(os.path.abspath(__file__)),'shot.sh')
