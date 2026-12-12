@@ -77,6 +77,7 @@ SLUGS={
  'FA-064':'fa-064-minoan-fresco-2d-myth',
  'FA-065':'fa-065-quote-wall-stippled-globe',
  'FA-066':'fa-066-grainy-brutalist-singing-stones',
+ 'FA-067':'fa-067-screenprint-rube-goldberg-factory',
 }
 REQUIRED=['id','slug','title_zh','source.url','preview','entry','published']
 SHOT=os.path.join(os.path.dirname(os.path.abspath(__file__)),'shot.sh')

@@ -1,6 +1,6 @@
 # 总索引
 
-更新：见 git log。共 66 张风格卡；已复刻 66；静态检查通过 66。
+更新：见 git log。共 67 张风格卡；已复刻 67；静态检查通过 67。
 
 | 编号 | 名字 | 复刻状态 | 入口文件 | Codex 耗时(秒) | 静态检查 |
 |---|---|---|---|---|---|
@@ -70,3 +70,4 @@
 | FA-064 | 潮声来信 · 米诺斯壁画剪纸短片 | 已复刻 | [Demo](styles/fa-064-minoan-fresco-2d-myth/demo/index.html) · [SKILL.md](styles/fa-064-minoan-fresco-2d-myth/SKILL.md) | 1033 | 通过 |
 | FA-065 | 引语墙与点绘地球 | 已复刻 | [Demo](styles/fa-065-quote-wall-stippled-globe/demo/index.html) · [SKILL.md](styles/fa-065-quote-wall-stippled-globe/SKILL.md) | 690 | 通过 |
 | FA-066 | 粗颗粒粗野主义巨构与会唱歌的石头 | 已复刻 | [Demo](styles/fa-066-grainy-brutalist-singing-stones/demo/index.html) · [SKILL.md](styles/fa-066-grainy-brutalist-singing-stones/SKILL.md) | 1200 | 通过 |
+| FA-067 | 丝网印刷手绘的连锁机关工厂 | 已复刻 | [Demo](styles/fa-067-screenprint-rube-goldberg-factory/demo/index.html) · [SKILL.md](styles/fa-067-screenprint-rube-goldberg-factory/SKILL.md) | 878 | 通过 |
