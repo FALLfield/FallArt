@@ -81,6 +81,7 @@ SLUGS={
  'FA-068':'fa-068-3d-still-houdini-smoke-racing',
  'FA-069':'fa-069-perforated-label-match-point',
  'FA-070':'fa-070-interactive-seven-level-bars',
+ 'FA-071':'fa-071-handdrawn-street-sign-neighbors',
 }
 REQUIRED=['id','slug','title_zh','source.url','preview','entry','published']
 SHOT=os.path.join(os.path.dirname(os.path.abspath(__file__)),'shot.sh')

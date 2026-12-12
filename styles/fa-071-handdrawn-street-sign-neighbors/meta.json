@@ -1,0 +1,49 @@
+{
+  "id": "FA-071",
+  "slug": "fa-071-handdrawn-street-sign-neighbors",
+  "title_zh": "街角招牌里的手绘邻居",
+  "title_en": "Hand-Drawn Neighbors on a Street Corner Sign",
+  "tags": {
+    "technique": [
+      "拼贴与手绘",
+      "程序化纹理"
+    ],
+    "use": [
+      "开场与片头",
+      "背景与转场"
+    ],
+    "tech": [
+      "canvas2d"
+    ]
+  },
+  "tech": [
+    "HTML",
+    "CSS",
+    "Canvas 2D",
+    "JavaScript",
+    "Web Audio API"
+  ],
+  "source": {
+    "label": "Stash Media · Retail Personality: Polyester’s Weekend Characters",
+    "url": "https://www.stashmedia.tv/retail-personality-polyesters-weekend-characters/",
+    "note": "只复刻风格，未用原素材"
+  },
+  "preview": "example.png",
+  "thumb": "thumb.webp",
+  "entry": "demo/index.html",
+  "interactive": true,
+  "needs_mic": false,
+  "license": "MIT",
+  "license_note": "MIT 仅指本仓库复刻代码；原作版权归原作者，未使用原作素材",
+  "date": "2026-12-12",
+  "published": false,
+  "remake": false,
+  "review": "ref",
+  "duration_sec": 12,
+  "shot_times": [
+    0.6,
+    6,
+    10.8
+  ],
+  "representative_time": 6
+}
