@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en" data-reduced-motion-t="6">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Night reading · Fictional survey</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="style.css">
+  <script src="seek.js"></script>
+  <script src="motion.js"></script>
+</head>
+<body>
+  <main aria-label="A fictional illustrated survey of reading after dark">
+    <canvas width="1440" height="2560" aria-label="A reader’s story, a world of readers and a comparison of reading at home and in transit"></canvas>
+    <header>
+      <button id="home">Night reading <span>· Fictional survey</span></button>
+      <nav>
+        <button id="overview" aria-current="page">
+          <svg viewBox="0 0 20 20"><path d="M1.8 9.1 10 2l8.2 7.1M4 7.5v9.7h4V12h4v5.2h4V7.5"/></svg>Voices</button>
+        <button id="explore">
+          <svg viewBox="0 0 20 20"><circle cx="5" cy="13" r="3.5"/><circle cx="15" cy="13" r="3.5"/><path d="m1.7 12 2.7-8q4-3 4 1v8m10-1-2.8-8q-4-3-4 1v8M8.5 8h3m-3 3h3"/></svg>Atlas</button>
+        <button id="analysis">
+          <svg viewBox="0 0 20 20"><path d="M3 3h11v12c0 3 3.5 3 3.5 0V8H14M16 17H5q-2 0-2-2Z M5.8 6h5.4v3H5.8ZM6 12h5M6 14.5h3"/></svg>Findings</button>
+        <button id="download" aria-label="Download sample CSV">
+          <svg viewBox="0 0 20 20"><circle cx="10" cy="10" r="8.7"/><path d="M10 5v9m-4-4 4 4 4-4"/></svg>CSV</button>
+      </nav>
+    </header>
+    <div id="targets"></div>
+    <aside hidden aria-label="Reader interview">
+      <div><button id="close" aria-label="Close interview">×</button><small></small><article></article></div>
+    </aside>
+  </main>
+  <script src="earth.js"></script>
+  <script src="print.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

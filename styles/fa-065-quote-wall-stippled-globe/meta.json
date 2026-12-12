@@ -1,0 +1,50 @@
+{
+  "id": "FA-065",
+  "slug": "fa-065-quote-wall-stippled-globe",
+  "title_zh": "引语墙与点绘地球",
+  "title_en": "A Wall of Voices and a Stippled Globe",
+  "tags": {
+    "technique": [
+      "点阵与节点网络",
+      "粒子与颗粒"
+    ],
+    "use": [
+      "讲数据",
+      "讲科研与研究生日常"
+    ],
+    "tech": [
+      "canvas2d",
+      "svg"
+    ]
+  },
+  "tech": [
+    "HTML",
+    "CSS",
+    "Canvas 2D",
+    "SVG",
+    "JavaScript"
+  ],
+  "source": {
+    "label": "Your thoughts on AI · Overview",
+    "url": "https://institute.anthropic.com/your-thoughts-on-ai/",
+    "note": "仅研究排版与点绘叙事。夜读主题、引语和统计均为虚构示例，未使用原作素材。"
+  },
+  "preview": "example.png",
+  "thumb": "thumb.webp",
+  "entry": "demo/index.html",
+  "interactive": true,
+  "needs_mic": false,
+  "license": "MIT",
+  "license_note": "MIT 仅指本仓库复刻代码；原作版权归原作者，未使用原作素材",
+  "date": "2026-12-12",
+  "published": false,
+  "remake": false,
+  "review": "ref",
+  "duration_sec": 12,
+  "shot_times": [
+    0.6,
+    6,
+    10.8
+  ],
+  "representative_time": 6
+}

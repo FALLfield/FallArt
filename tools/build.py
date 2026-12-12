@@ -85,12 +85,21 @@ for sid in ids:
         if m: fm=m.group(0); body=body[m.end():]
         body=re.sub(r'^\s*# .*\n','',body,count=1)
         src='\n'.join(f'  - {u}' for u in ci['links']) or '- （见风格卡）'
+        # 生成信息以本次看图复刻日志为准，避免模型升级后沿用旧版本号。
+        run_info='Codex'
+        log=Path(WORK,'logs',f'{work_id}.ref.log')
+        if log.is_file():
+            with log.open(encoding='utf-8',errors='replace') as f:
+                header=f.read(2048).split('\nuser\n',1)[0]
+            model=re.search(r'^model: ([\w.-]+)$',header,re.M)
+            effort=re.search(r'^reasoning effort: ([\w-]+)$',header,re.M)
+            if model and effort: run_info+=f' {model[1]}，reasoning {effort[1]}'
         hdr=f"""# {sid} {ci['name']}
 
 - 复刻状态：{'已复刻，静态检查通过' if chk else '已复刻，静态检查未通过（见 INDEX）'}
 - 预览图：`example.png`（画廊图 1600×1000）、`shot_vertical.png`（竖屏 1080×1920），均为 demo 的真实截图（无头浏览器，仅静态截图）
 - 入口：`demo/index.html`（双击打开；9:16 竖屏，自动循环；未做画面录屏，可用 ?t=<秒> 跳到指定时刻；视觉效果待人工打开预览确认）
-- 生成：Codex gpt-6.2-astra，reasoning xhigh，耗时约 {timing[work_id][1]} 秒（见 INDEX）
+- 生成：{run_info}，耗时约 {timing[work_id][1]} 秒（见 INDEX）
 - 许可：{ci['lic']}；demo 为代码生成的原创复刻，不含原作代码或素材
 - 来源链接（原作与文章，仅供查阅）：
 {src}

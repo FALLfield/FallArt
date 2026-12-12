@@ -25,6 +25,6 @@ done
 [ ${#imgs[@]} -eq 0 ] && { echo "NO REFS for $sid"; exit 4; }
 cp "$here/seek.js" "$here/motion.js" "$base/work/$sid/"
 echo "attach: ${#imgs[@]} args (-i x image)"; s=$(date +%s)
-( cd "$base" && "${RUN[@]}" exec -m gpt-6.2-astra -c model_reasoning_effort="xhigh" -s workspace-write --skip-git-repo-check -C "work/$sid" "${imgs[@]}" -o "logs/$sid.ref.last.txt" - < "$prompt" > "logs/$sid.ref.log" 2>&1 )
+( cd "$base" && "${RUN[@]}" exec -m gpt-6.3-astra -c model_reasoning_effort="xhigh" -s workspace-write --skip-git-repo-check -C "work/$sid" "${imgs[@]}" -o "logs/$sid.ref.last.txt" - < "$prompt" > "logs/$sid.ref.log" 2>&1 )
 rc=$?; e=$(date +%s)
 echo "$sid(ref) rc=$rc secs=$((e-s))" | tee -a "$base/logs/timing.txt"

@@ -1,6 +1,6 @@
 # 总索引
 
-更新：见 git log。共 64 张风格卡；已复刻 64；静态检查通过 64。
+更新：见 git log。共 65 张风格卡；已复刻 65；静态检查通过 65。
 
 | 编号 | 名字 | 复刻状态 | 入口文件 | Codex 耗时(秒) | 静态检查 |
 |---|---|---|---|---|---|
@@ -68,3 +68,4 @@
 | FA-062 | 黑箔上的蛾、光圈与双燕 | 已复刻 | [Demo](styles/fa-062-foil-stopmotion-metallic-graphic/demo/index.html) · [SKILL.md](styles/fa-062-foil-stopmotion-metallic-graphic/SKILL.md) | 753 | 通过 |
 | FA-063 | 会呼吸的墨迹与版画排线 | 已复刻 | [Demo](styles/fa-063-organic-ink-engraving-shader/demo/index.html) · [SKILL.md](styles/fa-063-organic-ink-engraving-shader/SKILL.md) | 521 | 通过 |
 | FA-064 | 潮声来信 · 米诺斯壁画剪纸短片 | 已复刻 | [Demo](styles/fa-064-minoan-fresco-2d-myth/demo/index.html) · [SKILL.md](styles/fa-064-minoan-fresco-2d-myth/SKILL.md) | 1033 | 通过 |
+| FA-065 | 引语墙与点绘地球 | 已复刻 | [Demo](styles/fa-065-quote-wall-stippled-globe/demo/index.html) · [SKILL.md](styles/fa-065-quote-wall-stippled-globe/SKILL.md) | 690 | 通过 |
