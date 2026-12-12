@@ -1,0 +1,48 @@
+{
+  "id": "FA-066",
+  "slug": "fa-066-grainy-brutalist-singing-stones",
+  "title_zh": "粗颗粒粗野主义巨构与会唱歌的石头",
+  "title_en": "Grainy Brutalist Megastructures and Singing Stones",
+  "tags": {
+    "technique": [
+      "粒子与颗粒",
+      "程序化纹理"
+    ],
+    "use": [
+      "开场与片头",
+      "背景与转场"
+    ],
+    "tech": [
+      "canvas2d"
+    ]
+  },
+  "tech": [
+    "HTML",
+    "CSS",
+    "Canvas 2D",
+    "JavaScript"
+  ],
+  "source": {
+    "label": "Motionographer · Lofsöng and the Language That Outlives Us",
+    "url": "https://motionographer.com/2026/11/10/lofsong-and-the-language-that-outlives-us/",
+    "note": "只复刻风格，未用原素材"
+  },
+  "preview": "example.png",
+  "thumb": "thumb.webp",
+  "entry": "demo/index.html",
+  "interactive": false,
+  "needs_mic": false,
+  "license": "MIT",
+  "license_note": "MIT 仅指本仓库复刻代码；原作版权归原作者，未使用原作素材",
+  "date": "2026-12-12",
+  "published": false,
+  "remake": false,
+  "review": "ref",
+  "duration_sec": 12,
+  "shot_times": [
+    0.6,
+    6,
+    10.8
+  ],
+  "representative_time": 6
+}
