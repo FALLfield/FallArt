@@ -1,6 +1,6 @@
 # 总索引
 
-更新：见 git log。共 74 张风格卡；已复刻 74；静态检查通过 74。
+更新：见 git log。共 75 张风格卡；已复刻 75；静态检查通过 75。
 
 | 编号 | 名字 | 复刻状态 | 入口文件 | Codex 耗时(秒) | 静态检查 |
 |---|---|---|---|---|---|
@@ -78,3 +78,4 @@
 | FA-072 | 为人让路的悬空花园 | 已复刻 | [Demo](styles/fa-072-parting-floating-flower-garden/demo/index.html) · [SKILL.md](styles/fa-072-parting-floating-flower-garden/SKILL.md) | 1052 | 通过 |
 | FA-073 | 网眼花边里的四拍兔跳 | 已复刻 | [Demo](styles/fa-073-bobbin-lace-four-beat-rabbit/demo/index.html) · [SKILL.md](styles/fa-073-bobbin-lace-four-beat-rabbit/SKILL.md) | 1019 | 通过 |
 | FA-074 | 纸燕穿过斜街，飞入暖光云海 | 已复刻 | [Demo](styles/fa-074-tilted-handdrawn-neighborhood-liveaction/demo/index.html) · [SKILL.md](styles/fa-074-tilted-handdrawn-neighborhood-liveaction/SKILL.md) | 1319 | 通过 |
+| FA-075 | 泡泡糖花靠声音表演 | 已复刻 | [Demo](styles/fa-075-procedural-bubblegum-plant-sound/demo/index.html) · [SKILL.md](styles/fa-075-procedural-bubblegum-plant-sound/SKILL.md) | 1014 | 通过 |
