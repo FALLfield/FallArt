@@ -1,0 +1,9 @@
+* { box-sizing: border-box; }
+html,body { margin: 0; height: 100%; overflow: hidden; background: #0a1019; }
+body { display:grid; place-items:center; background: radial-gradient(ellipse at 50% 42%, #233448, #0d141f 70%); }
+canvas {
+  display:block; width:min(100vw,56.25vh); height:auto;
+  width:min(100vw,56.25dvh); aspect-ratio:9/16; touch-action:none;
+  user-select:none; -webkit-user-select:none; -webkit-tap-highlight-color:transparent;
+  box-shadow: 0 0 6vh #03080db3; cursor:grab;
+}
