@@ -86,6 +86,7 @@ SLUGS={
  'FA-073':'fa-073-bobbin-lace-four-beat-rabbit',
  'FA-074':'fa-074-tilted-handdrawn-neighborhood-liveaction',
  'FA-075':'fa-075-procedural-bubblegum-plant-sound',
+ 'FA-076':'fa-076-plush-toy-spider-web-type',
 }
 REQUIRED=['id','slug','title_zh','source.url','preview','entry','published']
 SHOT=os.path.join(os.path.dirname(os.path.abspath(__file__)),'shot.sh')
