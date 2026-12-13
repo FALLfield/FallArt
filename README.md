@@ -2,7 +2,7 @@
 <p align="center"><strong>纯代码动态审美 Skill 库</strong><br>
 <em>Visual Style Skill Library</em></p>
 
-<p align="center"><sub>73 套看图复刻 Skill · 离线可运行 Demo · 零外部素材 · 零生图模型 · MIT 复刻代码</sub></p>
+<p align="center"><sub>84 套看图复刻 Skill · 离线可运行 Demo · 零外部素材 · 零生图模型 · MIT 复刻代码</sub></p>
 
 **如何使用本 Skill 库**　选中一件作品，打开「技法」，将对应的 `SKILL.md` 交给 Claude Code、Codex、Cursor 或 Antigravity。告诉它你的主题与输出尺寸，便可复用这套风格的构图、材质和运动节奏。
 
@@ -71,14 +71,14 @@
 - **可以停下来细看。** 所有演示都支持用 `?t=<秒>` 定帧，并响应系统的 `prefers-reduced-motion` 减弱动效偏好。
 - **技法可以复用。** 每份 `SKILL.md` 记录构图、配色、运动节奏、关键参数与常见失误。取用其中的「最短提示词模板」，换入自己的主题即可。
 
-## 风格目录 · 73 套
+## 风格目录 · 84 套
 
-73 套作品均已看图复刻，其中 65 套首次制作，8 套为早期作品的重制版。
+84 套作品均已看图复刻，其中 76 套首次制作，8 套为早期作品的重制版。
 
 展开任一分区即可浏览。「技法」打开手册，「Demo」链接到可在本地运行的 HTML 源文件。逐项复刻状态与静态检查结果见[总索引](INDEX.md)。
 
 <details>
-<summary><strong>动态视觉与商业片头</strong> · 40 套</summary>
+<summary><strong>动态视觉与商业片头</strong> · 51 套</summary>
 
 <table>
 <tr>
@@ -307,6 +307,67 @@
 <a href="styles/fa-073-bobbin-lace-four-beat-rabbit/SKILL.md"><img src="styles/fa-073-bobbin-lace-four-beat-rabbit/thumb.webp" alt="黑布上铺着米白色网眼花边，密织的短袜向右扬起" width="320"></a><br>
 <sub>FA-073</sub><br><strong>网眼花边里的四拍兔跳</strong><br><sub>Canvas 2D</sub><br>
 <a href="styles/fa-073-bobbin-lace-four-beat-rabbit/SKILL.md">技法</a> · <a href="styles/fa-073-bobbin-lace-four-beat-rabbit/demo/index.html">Demo</a>
+</td>
+<td width="33%" align="center" valign="top">
+<a href="styles/fa-074-tilted-handdrawn-neighborhood-liveaction/SKILL.md"><img src="styles/fa-074-tilted-handdrawn-neighborhood-liveaction/thumb.webp" alt="金色纸燕拖着红飘带，飞过倾斜街道上的斑马线" width="320"></a><br>
+<sub>FA-074</sub><br><strong>纸燕穿过斜街，飞入暖光云海</strong><br><sub>Canvas 2D</sub><br>
+<a href="styles/fa-074-tilted-handdrawn-neighborhood-liveaction/SKILL.md">技法</a> · <a href="styles/fa-074-tilted-handdrawn-neighborhood-liveaction/demo/index.html">Demo</a>
+</td>
+<td width="33%" align="center" valign="top">
+<a href="styles/fa-075-procedural-bubblegum-plant-sound/SKILL.md"><img src="styles/fa-075-procedural-bubblegum-plant-sound/thumb.webp" alt="粉色花朵悬在陶盆上方，细细的糖丝牵住花茎" width="320"></a><br>
+<sub>FA-075</sub><br><strong>泡泡糖花靠声音表演</strong><br><sub>Canvas 2D · Web Audio</sub><br>
+<a href="styles/fa-075-procedural-bubblegum-plant-sound/SKILL.md">技法</a> · <a href="styles/fa-075-procedural-bubblegum-plant-sound/demo/index.html">Demo</a>
+</td>
+</tr>
+<tr>
+<td width="33%" align="center" valign="top">
+<a href="styles/fa-076-plush-toy-spider-web-type/SKILL.md"><img src="styles/fa-076-plush-toy-spider-web-type/thumb.webp" alt="头戴白花的橘红色毛绒蜘蛛在草丛中微笑" width="320"></a><br>
+<sub>FA-076</sub><br><strong>毛绒几何玩具蜘蛛与蛛网字</strong><br><sub>Canvas 2D</sub><br>
+<a href="styles/fa-076-plush-toy-spider-web-type/SKILL.md">技法</a> · <a href="styles/fa-076-plush-toy-spider-web-type/demo/index.html">Demo</a>
+</td>
+<td width="33%" align="center" valign="top">
+<a href="styles/fa-077-miniature-stopmotion-fracture-crack/SKILL.md"><img src="styles/fa-077-miniature-stopmotion-fracture-crack/thumb.webp" alt="蓝光从夜街的裂缝里透出，路边放着一碗热汤" width="320"></a><br>
+<sub>FA-077</sub><br><strong>一碗热汤让裂缝停步 · 微缩定格城市</strong><br><sub>Canvas 2D</sub><br>
+<a href="styles/fa-077-miniature-stopmotion-fracture-crack/SKILL.md">技法</a> · <a href="styles/fa-077-miniature-stopmotion-fracture-crack/demo/index.html">Demo</a>
+</td>
+<td width="33%" align="center" valign="top">
+<a href="styles/fa-078-locked-rider-collage-mount-swap/SKILL.md"><img src="styles/fa-078-locked-rider-collage-mount-swap/thumb.webp" alt="戴礼帽的骑手跨坐在金色木马上，身后是彩色曲线" width="320"></a><br>
+<sub>FA-078</sub><br><strong>骑手不动，坐骑一帧一换</strong><br><sub>Canvas 2D</sub><br>
+<a href="styles/fa-078-locked-rider-collage-mount-swap/SKILL.md">技法</a> · <a href="styles/fa-078-locked-rider-collage-mount-swap/demo/index.html">Demo</a>
+</td>
+</tr>
+<tr>
+<td width="33%" align="center" valign="top">
+<a href="styles/fa-079-twelve-sided-clock-wipe-transition/SKILL.md"><img src="styles/fa-079-twelve-sided-clock-wipe-transition/thumb.webp" alt="黑色大字下方，彩色扇面围住海上的一轮红日" width="320"></a><br>
+<sub>FA-079</sub><br><strong>十二边钟面斜向擦除转场</strong><br><sub>Canvas 2D</sub><br>
+<a href="styles/fa-079-twelve-sided-clock-wipe-transition/SKILL.md">技法</a> · <a href="styles/fa-079-twelve-sided-clock-wipe-transition/demo/index.html">Demo</a>
+</td>
+<td width="33%" align="center" valign="top">
+<a href="styles/fa-080-light-stencil-developing-title/SKILL.md"><img src="styles/fa-080-light-stencil-developing-title/thumb.webp" alt="青蓝、橙红的光在深紫色背景上勾出「夜航」二字" width="320"></a><br>
+<sub>FA-080</sub><br><strong>黑场里慢慢显影的光字</strong><br><sub>Canvas 2D</sub><br>
+<a href="styles/fa-080-light-stencil-developing-title/SKILL.md">技法</a> · <a href="styles/fa-080-light-stencil-developing-title/demo/index.html">Demo</a>
+</td>
+<td width="33%" align="center" valign="top">
+<a href="styles/fa-081-scroll-speed-shadow-halftone-comic/SKILL.md"><img src="styles/fa-081-scroll-speed-shadow-halftone-comic/thumb.webp" alt="系红围巾的少年背着书包奔向列车，身后拖着网点阴影" width="320"></a><br>
+<sub>FA-081</sub><br><strong>滚得越快，漫画里的影子越长</strong><br><sub>Canvas 2D</sub><br>
+<a href="styles/fa-081-scroll-speed-shadow-halftone-comic/SKILL.md">技法</a> · <a href="styles/fa-081-scroll-speed-shadow-halftone-comic/demo/index.html">Demo</a>
+</td>
+</tr>
+<tr>
+<td width="33%" align="center" valign="top">
+<a href="styles/fa-082-felt-billboard-breakout-tongue/SKILL.md"><img src="styles/fa-082-felt-billboard-breakout-tongue/thumb.webp" alt="紫色招牌伸出一条长舌，撑起蓝伞为路人挡雨" width="320"></a><br>
+<sub>FA-082</sub><br><strong>伸出广告牌的羊毛毡长舌</strong><br><sub>Canvas 2D</sub><br>
+<a href="styles/fa-082-felt-billboard-breakout-tongue/SKILL.md">技法</a> · <a href="styles/fa-082-felt-billboard-breakout-tongue/demo/index.html">Demo</a>
+</td>
+<td width="33%" align="center" valign="top">
+<a href="styles/fa-083-upstairs-noise-brushstroke-bedroom/SKILL.md"><img src="styles/fa-083-upstairs-noise-brushstroke-bedroom/thumb.webp" alt="白瓷杯里的水旋成漩涡，红黑笔触围绕杯子和手写小票打转" width="320"></a><br>
+<sub>FA-083</sub><br><strong>把楼上的噪声画进卧室</strong><br><sub>Canvas 2D</sub><br>
+<a href="styles/fa-083-upstairs-noise-brushstroke-bedroom/SKILL.md">技法</a> · <a href="styles/fa-083-upstairs-noise-brushstroke-bedroom/demo/index.html">Demo</a>
+</td>
+<td width="33%" align="center" valign="top">
+<a href="styles/fa-084-curved-gallery-fingertip-bulge/SKILL.md"><img src="styles/fa-084-curved-gallery-fingertip-bulge/thumb.webp" alt="弧形画廊中央的照片里，帘边灯串映衬着黄昏的湖面" width="320"></a><br>
+<sub>FA-084</sub><br><strong>从指尖鼓起的弧形画廊</strong><br><sub>Canvas 2D · SVG</sub><br>
+<a href="styles/fa-084-curved-gallery-fingertip-bulge/SKILL.md">技法</a> · <a href="styles/fa-084-curved-gallery-fingertip-bulge/demo/index.html">Demo</a>
 </td>
 </tr>
 </table>
