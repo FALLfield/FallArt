@@ -1,6 +1,6 @@
 # 总索引
 
-更新：见 git log。共 73 张风格卡；已复刻 73；静态检查通过 73。
+更新：见 git log。共 74 张风格卡；已复刻 74；静态检查通过 74。
 
 | 编号 | 名字 | 复刻状态 | 入口文件 | Codex 耗时(秒) | 静态检查 |
 |---|---|---|---|---|---|
@@ -77,3 +77,4 @@
 | FA-071 | 街角招牌里的手绘邻居 | 已复刻 | [Demo](styles/fa-071-handdrawn-street-sign-neighbors/demo/index.html) · [SKILL.md](styles/fa-071-handdrawn-street-sign-neighbors/SKILL.md) | 1194 | 通过 |
 | FA-072 | 为人让路的悬空花园 | 已复刻 | [Demo](styles/fa-072-parting-floating-flower-garden/demo/index.html) · [SKILL.md](styles/fa-072-parting-floating-flower-garden/SKILL.md) | 1052 | 通过 |
 | FA-073 | 网眼花边里的四拍兔跳 | 已复刻 | [Demo](styles/fa-073-bobbin-lace-four-beat-rabbit/demo/index.html) · [SKILL.md](styles/fa-073-bobbin-lace-four-beat-rabbit/SKILL.md) | 1019 | 通过 |
+| FA-074 | 纸燕穿过斜街，飞入暖光云海 | 已复刻 | [Demo](styles/fa-074-tilted-handdrawn-neighborhood-liveaction/demo/index.html) · [SKILL.md](styles/fa-074-tilted-handdrawn-neighborhood-liveaction/SKILL.md) | 1319 | 通过 |
