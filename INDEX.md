@@ -1,6 +1,6 @@
 # 总索引
 
-更新：见 git log。共 77 张风格卡；已复刻 77；静态检查通过 77。
+更新：见 git log。共 78 张风格卡；已复刻 78；静态检查通过 78。
 
 | 编号 | 名字 | 复刻状态 | 入口文件 | Codex 耗时(秒) | 静态检查 |
 |---|---|---|---|---|---|
@@ -81,3 +81,4 @@
 | FA-075 | 泡泡糖花靠声音表演 | 已复刻 | [Demo](styles/fa-075-procedural-bubblegum-plant-sound/demo/index.html) · [SKILL.md](styles/fa-075-procedural-bubblegum-plant-sound/SKILL.md) | 1014 | 通过 |
 | FA-076 | 毛绒几何玩具蜘蛛与蛛网字 | 已复刻 | [Demo](styles/fa-076-plush-toy-spider-web-type/demo/index.html) · [SKILL.md](styles/fa-076-plush-toy-spider-web-type/SKILL.md) | 1148 | 通过 |
 | FA-077 | 一碗热汤让裂缝停步 · 微缩定格城市 | 已复刻 | [Demo](styles/fa-077-miniature-stopmotion-fracture-crack/demo/index.html) · [SKILL.md](styles/fa-077-miniature-stopmotion-fracture-crack/SKILL.md) | 866 | 通过 |
+| FA-078 | 骑手不动，坐骑一帧一换 | 已复刻 | [Demo](styles/fa-078-locked-rider-collage-mount-swap/demo/index.html) · [SKILL.md](styles/fa-078-locked-rider-collage-mount-swap/SKILL.md) | 1182 | 通过 |
