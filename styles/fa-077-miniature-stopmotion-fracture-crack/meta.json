@@ -1,0 +1,48 @@
+{
+  "id": "FA-077",
+  "slug": "fa-077-miniature-stopmotion-fracture-crack",
+  "title_zh": "一碗热汤让裂缝停步 · 微缩定格城市",
+  "title_en": "A Bowl of Soup Stops the Rift · A Stop-Motion Miniature City",
+  "tags": {
+    "technique": [
+      "程序化纹理",
+      "抽象几何与形状隐喻"
+    ],
+    "use": [
+      "讲 AI 风险",
+      "讲系统与平台"
+    ],
+    "tech": [
+      "canvas2d"
+    ]
+  },
+  "tech": [
+    "HTML",
+    "CSS",
+    "Canvas 2D",
+    "JavaScript"
+  ],
+  "source": {
+    "label": "Motionographer · Mathematic《La Fracture》",
+    "url": "https://motionographer.com/news/mathematic-la-fracture-restos-du-coeur-thomas-bertrand/",
+    "note": "只复刻风格，未用原素材"
+  },
+  "preview": "example.png",
+  "thumb": "thumb.webp",
+  "entry": "demo/index.html",
+  "interactive": false,
+  "needs_mic": false,
+  "license": "MIT",
+  "license_note": "MIT 仅指本仓库复刻代码；原作版权归原作者，未使用原作素材",
+  "date": "2026-12-13",
+  "published": false,
+  "remake": false,
+  "review": "ref",
+  "duration_sec": 12,
+  "shot_times": [
+    0.6,
+    6,
+    10.8
+  ],
+  "representative_time": 6
+}
