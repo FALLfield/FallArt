@@ -1,6 +1,6 @@
 # 总索引
 
-更新：见 git log。共 82 张风格卡；已复刻 82；静态检查通过 82。
+更新：见 git log。共 83 张风格卡；已复刻 83；静态检查通过 83。
 
 | 编号 | 名字 | 复刻状态 | 入口文件 | Codex 耗时(秒) | 静态检查 |
 |---|---|---|---|---|---|
@@ -86,3 +86,4 @@
 | FA-080 | 黑场里慢慢显影的光字 | 已复刻 | [Demo](styles/fa-080-light-stencil-developing-title/demo/index.html) · [SKILL.md](styles/fa-080-light-stencil-developing-title/SKILL.md) | 1041 | 通过 |
 | FA-081 | 滚得越快，漫画里的影子越长 | 已复刻 | [Demo](styles/fa-081-scroll-speed-shadow-halftone-comic/demo/index.html) · [SKILL.md](styles/fa-081-scroll-speed-shadow-halftone-comic/SKILL.md) | 1268 | 通过 |
 | FA-082 | 伸出广告牌的羊毛毡长舌 | 已复刻 | [Demo](styles/fa-082-felt-billboard-breakout-tongue/demo/index.html) · [SKILL.md](styles/fa-082-felt-billboard-breakout-tongue/SKILL.md) | 1268 | 通过 |
+| FA-083 | 把楼上的噪声画进卧室 | 已复刻 | [Demo](styles/fa-083-upstairs-noise-brushstroke-bedroom/demo/index.html) · [SKILL.md](styles/fa-083-upstairs-noise-brushstroke-bedroom/SKILL.md) | 1070 | 通过 |

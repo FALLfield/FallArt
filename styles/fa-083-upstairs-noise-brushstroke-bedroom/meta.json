@@ -1,0 +1,48 @@
+{
+  "id": "FA-083",
+  "slug": "fa-083-upstairs-noise-brushstroke-bedroom",
+  "title_zh": "把楼上的噪声画进卧室",
+  "title_en": "Painting Upstairs Noise into the Bedroom",
+  "tags": {
+    "technique": [
+      "拼贴与手绘",
+      "声音可视化"
+    ],
+    "use": [
+      "背景与转场",
+      "开场与片头"
+    ],
+    "tech": [
+      "canvas2d"
+    ]
+  },
+  "tech": [
+    "HTML",
+    "CSS",
+    "Canvas 2D",
+    "JavaScript"
+  ],
+  "source": {
+    "label": "Motionographer · Dear Upstairs Neighbors",
+    "url": "https://motionographer.com/2026/09/28/dear-upstairs-neighbors-how-connie-he-taught-a-machine-to-see-the-way-she-draws/",
+    "note": "只复刻风格，未用原素材"
+  },
+  "preview": "example.png",
+  "thumb": "thumb.webp",
+  "entry": "demo/index.html",
+  "interactive": false,
+  "needs_mic": false,
+  "license": "MIT",
+  "license_note": "MIT 仅指本仓库复刻代码；原作版权归原作者，未使用原作素材",
+  "date": "2026-12-13",
+  "published": false,
+  "remake": false,
+  "review": "ref",
+  "duration_sec": 9,
+  "shot_times": [
+    0.45,
+    4.5,
+    8.1
+  ],
+  "representative_time": 4.5
+}
