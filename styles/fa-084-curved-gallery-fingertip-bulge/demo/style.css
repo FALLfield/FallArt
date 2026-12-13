@@ -1,0 +1,78 @@
+:root {
+  background: #060e0c;
+  color: #f7f7f7;
+  font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+}
+* { box-sizing: border-box }
+html, body {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  overflow: hidden;
+  overscroll-behavior: none;
+}
+body { display: grid; place-items: center }
+#stage {
+  width: min(100vw, 56.25vh);
+  width: min(100vw, 56.25dvh);
+  aspect-ratio: 9 / 16;
+  position: relative;
+  overflow: hidden;
+  container-type: inline-size;
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-tap-highlight-color: transparent;
+}
+canvas { display: block; width: 100%; height: 100%; outline: none }
+header {
+  display: flex;
+  position: absolute;
+  inset: 6.35cqw 6.5cqw auto;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 2.62cqw;
+  line-height: 3.8cqw;
+  letter-spacing: .008em;
+  pointer-events: none;
+}
+button {
+  border: none;
+  color: inherit;
+  cursor: pointer;
+  padding: 0;
+  appearance: none;
+  background: none;
+  font: inherit;
+  letter-spacing: inherit;
+  pointer-events: auto;
+}
+button:focus-visible { outline: 1px solid currentColor; outline-offset: 3px }
+#nav { margin: -3cqw; padding: 3cqw }
+#caption {
+  width: 48%;
+  height: 21cqw;
+  position: absolute;
+  left: 26%;
+  bottom: 3.7cqw;
+  overflow: hidden;
+  font-size: 2.94cqw;
+  line-height: 4.6cqw;
+  letter-spacing: .003em;
+}
+#caption svg {
+  width: 16.5cqw;
+  position: absolute;
+  top: .5cqw;
+  left: 50%;
+  transform: translateX(-50%);
+  fill: none;
+  stroke: rgba(247,247,247,.39);
+  stroke-width: 1.75;
+}
+#mark { stroke: #f7f7f7 }
+#name {
+  position: absolute;
+  inset: auto 0 5.3cqw;
+  display: block;
+}
