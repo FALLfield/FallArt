@@ -1,0 +1,48 @@
+{
+  "id": "FA-080",
+  "slug": "fa-080-light-stencil-developing-title",
+  "title_zh": "黑场里慢慢显影的光字",
+  "title_en": "Projected Letterforms Emerging from Darkness",
+  "tags": {
+    "technique": [
+      "程序化纹理",
+      "粒子与颗粒"
+    ],
+    "use": [
+      "开场与片头"
+    ],
+    "tech": [
+      "canvas2d",
+      "css"
+    ]
+  },
+  "tech": [
+    "HTML",
+    "CSS",
+    "Canvas 2D",
+    "JavaScript"
+  ],
+  "source": {
+    "label": "It’s Nice That · Marina Willer / Pentagram London · 2026 伦敦电影节视觉识别",
+    "url": "https://www.itsnicethat.com/articles/marina-willer-pentagram-bfi-london-film-festival-graphic-design-160926",
+    "note": "只复刻风格，未用原素材"
+  },
+  "preview": "example.png",
+  "thumb": "thumb.webp",
+  "entry": "demo/index.html",
+  "interactive": false,
+  "needs_mic": false,
+  "license": "MIT",
+  "license_note": "MIT 仅指本仓库复刻代码；原作版权归原作者，未使用原作素材",
+  "date": "2026-12-13",
+  "published": false,
+  "remake": false,
+  "review": "ref",
+  "duration_sec": 10,
+  "shot_times": [
+    0.5,
+    5,
+    9
+  ],
+  "representative_time": 9
+}

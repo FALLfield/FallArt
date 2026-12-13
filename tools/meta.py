@@ -90,6 +90,7 @@ SLUGS={
  'FA-077':'fa-077-miniature-stopmotion-fracture-crack',
  'FA-078':'fa-078-locked-rider-collage-mount-swap',
  'FA-079':'fa-079-twelve-sided-clock-wipe-transition',
+ 'FA-080':'fa-080-light-stencil-developing-title',
 }
 REQUIRED=['id','slug','title_zh','source.url','preview','entry','published']
 SHOT=os.path.join(os.path.dirname(os.path.abspath(__file__)),'shot.sh')

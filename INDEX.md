@@ -1,6 +1,6 @@
 # 总索引
 
-更新：见 git log。共 79 张风格卡；已复刻 79；静态检查通过 79。
+更新：见 git log。共 80 张风格卡；已复刻 80；静态检查通过 80。
 
 | 编号 | 名字 | 复刻状态 | 入口文件 | Codex 耗时(秒) | 静态检查 |
 |---|---|---|---|---|---|
@@ -83,3 +83,4 @@
 | FA-077 | 一碗热汤让裂缝停步 · 微缩定格城市 | 已复刻 | [Demo](styles/fa-077-miniature-stopmotion-fracture-crack/demo/index.html) · [SKILL.md](styles/fa-077-miniature-stopmotion-fracture-crack/SKILL.md) | 866 | 通过 |
 | FA-078 | 骑手不动，坐骑一帧一换 | 已复刻 | [Demo](styles/fa-078-locked-rider-collage-mount-swap/demo/index.html) · [SKILL.md](styles/fa-078-locked-rider-collage-mount-swap/SKILL.md) | 1182 | 通过 |
 | FA-079 | 十二边钟面斜向擦除转场 | 已复刻 | [Demo](styles/fa-079-twelve-sided-clock-wipe-transition/demo/index.html) · [SKILL.md](styles/fa-079-twelve-sided-clock-wipe-transition/SKILL.md) | 966 | 通过 |
+| FA-080 | 黑场里慢慢显影的光字 | 已复刻 | [Demo](styles/fa-080-light-stencil-developing-title/demo/index.html) · [SKILL.md](styles/fa-080-light-stencil-developing-title/SKILL.md) | 1041 | 通过 |
