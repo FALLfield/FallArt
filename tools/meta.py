@@ -92,6 +92,7 @@ SLUGS={
  'FA-079':'fa-079-twelve-sided-clock-wipe-transition',
  'FA-080':'fa-080-light-stencil-developing-title',
  'FA-081':'fa-081-scroll-speed-shadow-halftone-comic',
+ 'FA-082':'fa-082-felt-billboard-breakout-tongue',
 }
 REQUIRED=['id','slug','title_zh','source.url','preview','entry','published']
 SHOT=os.path.join(os.path.dirname(os.path.abspath(__file__)),'shot.sh')

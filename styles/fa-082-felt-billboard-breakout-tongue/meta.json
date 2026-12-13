@@ -1,0 +1,48 @@
+{
+  "id": "FA-082",
+  "slug": "fa-082-felt-billboard-breakout-tongue",
+  "title_zh": "伸出广告牌的羊毛毡长舌",
+  "title_en": "A Felt Tongue Reaches Beyond the Billboard",
+  "tags": {
+    "technique": [
+      "程序化纹理",
+      "拼贴与手绘"
+    ],
+    "use": [
+      "开场与片头",
+      "讲 AI 原理"
+    ],
+    "tech": [
+      "canvas2d"
+    ]
+  },
+  "tech": [
+    "HTML",
+    "CSS",
+    "Canvas 2D",
+    "JavaScript"
+  ],
+  "source": {
+    "label": "Stash Media · Andrea Love & Hornet Keep it Crafty for Coachella 2026",
+    "url": "https://www.stashmedia.tv/andrea-love-hornet-keep-it-crafty-for-coachella-2026/",
+    "note": "只复刻风格，未用原素材"
+  },
+  "preview": "example.png",
+  "thumb": "thumb.webp",
+  "entry": "demo/index.html",
+  "interactive": false,
+  "needs_mic": false,
+  "license": "MIT",
+  "license_note": "MIT 仅指本仓库复刻代码；原作版权归原作者，未使用原作素材",
+  "date": "2026-12-13",
+  "published": false,
+  "remake": false,
+  "review": "ref",
+  "duration_sec": 12,
+  "shot_times": [
+    0.6,
+    6,
+    10.8
+  ],
+  "representative_time": 6
+}
