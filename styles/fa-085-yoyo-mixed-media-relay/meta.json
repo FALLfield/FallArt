@@ -1,0 +1,48 @@
+{
+  "id": "FA-085",
+  "slug": "fa-085-yoyo-mixed-media-relay",
+  "title_zh": "溜溜球混合媒介接力拼贴",
+  "title_en": "Yo-Yo Mixed-Media Relay",
+  "tags": {
+    "technique": [
+      "拼贴与手绘",
+      "程序化纹理"
+    ],
+    "use": [
+      "开场与片头",
+      "背景与转场"
+    ],
+    "tech": [
+      "canvas2d"
+    ]
+  },
+  "tech": [
+    "HTML",
+    "CSS",
+    "Canvas 2D",
+    "JavaScript"
+  ],
+  "source": {
+    "label": "Coat of Arms · Yo Collage!（STASH）",
+    "url": "https://www.stashmedia.tv/coat-of-arms-crafts-collage-for-adobe-creative-cloud-pro/",
+    "note": "只复刻风格，未用原素材"
+  },
+  "preview": "example.png",
+  "thumb": "thumb.webp",
+  "entry": "demo/index.html",
+  "interactive": false,
+  "needs_mic": false,
+  "license": "MIT",
+  "license_note": "MIT 仅指本仓库复刻代码；原作版权归原作者，未使用原作素材",
+  "date": "2026-12-14",
+  "published": false,
+  "remake": false,
+  "review": "ref",
+  "duration_sec": 12,
+  "shot_times": [
+    0.6,
+    6,
+    10.8
+  ],
+  "representative_time": 6
+}

@@ -1,0 +1,3 @@
+* { box-sizing: border-box }
+body { margin: 0; height: 100vh; height: 100dvh; background: #100f13; overflow: hidden; display: grid; place-items: center }
+canvas { display: block; width: min(100vw, 56.25vh); width: min(100vw, 56.25dvh); height: auto; aspect-ratio: 9/16 }
