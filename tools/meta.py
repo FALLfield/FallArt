@@ -96,6 +96,7 @@ SLUGS={
  'FA-083':'fa-083-upstairs-noise-brushstroke-bedroom',
  'FA-084':'fa-084-curved-gallery-fingertip-bulge',
  'FA-085':'fa-085-yoyo-mixed-media-relay',
+ 'FA-086':'fa-086-night-feeling-tennis-court',
 }
 REQUIRED=['id','slug','title_zh','source.url','preview','entry','published']
 SHOT=os.path.join(os.path.dirname(os.path.abspath(__file__)),'shot.sh')

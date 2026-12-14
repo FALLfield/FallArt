@@ -1,6 +1,6 @@
 # 总索引
 
-更新：见 git log。共 85 张风格卡；已复刻 85；静态检查通过 85。
+更新：见 git log。共 86 张风格卡；已复刻 86；静态检查通过 86。
 
 | 编号 | 名字 | 复刻状态 | 入口文件 | Codex 耗时(秒) | 静态检查 |
 |---|---|---|---|---|---|
@@ -89,3 +89,4 @@
 | FA-083 | 把楼上的噪声画进卧室 | 已复刻 | [Demo](styles/fa-083-upstairs-noise-brushstroke-bedroom/demo/index.html) · [SKILL.md](styles/fa-083-upstairs-noise-brushstroke-bedroom/SKILL.md) | 1070 | 通过 |
 | FA-084 | 从指尖鼓起的弧形画廊 | 已复刻 | [Demo](styles/fa-084-curved-gallery-fingertip-bulge/demo/index.html) · [SKILL.md](styles/fa-084-curved-gallery-fingertip-bulge/SKILL.md) | 1136 | 通过 |
 | FA-085 | 溜溜球混合媒介接力拼贴 | 已复刻 | [Demo](styles/fa-085-yoyo-mixed-media-relay/demo/index.html) · [SKILL.md](styles/fa-085-yoyo-mixed-media-relay/SKILL.md) | 844 | 通过 |
+| FA-086 | 夜感网球场插画世界 | 已复刻 | [Demo](styles/fa-086-night-feeling-tennis-court/demo/index.html) · [SKILL.md](styles/fa-086-night-feeling-tennis-court/SKILL.md) | 901 | 通过 |

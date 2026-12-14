@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="zh-CN" data-reduced-motion-t="6">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>港湾入夜 · 空网球场</title>
+  <style>
+    html, body { margin: 0; width: 100%; height: 100%; overflow: hidden; background: #050811; }
+    body { display: grid; place-items: center; }
+    canvas { display: block; width: min(100vw, 56.25vh); height: auto; }
+    @supports (height: 100dvh) {
+      canvas { width: min(100vw, 56.25dvh); }
+    }
+  </style>
+  <script src="seek.js"></script>
+  <script src="motion.js"></script>
+</head>
+<body>
+  <canvas width="1080" height="1920" role="img" aria-label="暮色笼罩海港，四盏暖灯渐次照亮空荡的网球场。网带在风中轻摆，水面映出星夜的灯火。"></canvas>
+  <script src="app.js"></script>
+</body>
+</html>
