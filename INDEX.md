@@ -1,6 +1,6 @@
 # 总索引
 
-更新：见 git log。共 88 张风格卡；已复刻 88；静态检查通过 88。
+更新：见 git log。共 89 张风格卡；已复刻 89；静态检查通过 89。
 
 | 编号 | 名字 | 复刻状态 | 入口文件 | Codex 耗时(秒) | 静态检查 |
 |---|---|---|---|---|---|
@@ -92,3 +92,4 @@
 | FA-086 | 夜感网球场插画世界 | 已复刻 | [Demo](styles/fa-086-night-feeling-tennis-court/demo/index.html) · [SKILL.md](styles/fa-086-night-feeling-tennis-court/SKILL.md) | 901 | 通过 |
 | FA-087 | 长字标拆开让位城市物件 | 已复刻 | [Demo](styles/fa-087-split-wordmark-city-stage/demo/index.html) · [SKILL.md](styles/fa-087-split-wordmark-city-stage/SKILL.md) | 833 | 通过 |
 | FA-088 | 弹力布上的水下舞者与双重曝光 | 已复刻 | [Demo](styles/fa-088-stretched-lycra-double-exposure/demo/index.html) · [SKILL.md](styles/fa-088-stretched-lycra-double-exposure/SKILL.md) | 689 | 通过 |
+| FA-089 | 直闪厨房翻车记与黄油小沙发 | 已复刻 | [Demo](styles/fa-089-high-flash-chaotic-kitchen/demo/index.html) · [SKILL.md](styles/fa-089-high-flash-chaotic-kitchen/SKILL.md) | 810 | 通过 |
