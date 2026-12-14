@@ -1,0 +1,48 @@
+{
+  "id": "FA-093",
+  "slug": "fa-093-folded-corner-projection-beat",
+  "title_zh": "越过盒角的绿光节拍",
+  "title_en": "Green Pulses Across a Folded Corner",
+  "tags": {
+    "technique": [
+      "轴测与几何体",
+      "粒子与颗粒"
+    ],
+    "use": [
+      "开场与片头",
+      "背景与转场"
+    ],
+    "tech": [
+      "canvas2d"
+    ]
+  },
+  "tech": [
+    "HTML",
+    "CSS",
+    "Canvas 2D",
+    "JavaScript"
+  ],
+  "source": {
+    "label": "Codrops · Patrick Heintzmann · Web-Based Projection Mapping",
+    "url": "https://tympanus.net/codrops/2026/11/13/they-are-coming/",
+    "note": "只复刻风格，未用原素材"
+  },
+  "preview": "example.png",
+  "thumb": "thumb.webp",
+  "entry": "demo/index.html",
+  "interactive": false,
+  "needs_mic": false,
+  "license": "MIT",
+  "license_note": "MIT 仅指本仓库复刻代码；原作版权归原作者，未使用原作素材",
+  "date": "2026-12-14",
+  "published": false,
+  "remake": false,
+  "review": "ref",
+  "duration_sec": 4.8,
+  "shot_times": [
+    0.24,
+    2.4,
+    4.32
+  ],
+  "representative_time": 2.4
+}
