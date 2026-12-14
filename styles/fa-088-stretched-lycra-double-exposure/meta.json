@@ -1,0 +1,50 @@
+{
+  "id": "FA-088",
+  "slug": "fa-088-stretched-lycra-double-exposure",
+  "title_zh": "弹力布上的水下舞者与双重曝光",
+  "title_en": "Underwater Dancer in Double Exposure on Stretched Lycra",
+  "tags": {
+    "technique": [
+      "程序化纹理",
+      "拼贴与手绘"
+    ],
+    "use": [
+      "背景与转场",
+      "开场与片头"
+    ],
+    "tech": [
+      "webgl",
+      "canvas2d"
+    ]
+  },
+  "tech": [
+    "HTML",
+    "CSS",
+    "Canvas 2D",
+    "WebGL",
+    "JavaScript"
+  ],
+  "source": {
+    "label": "Creative Boom · Ellen Hanson",
+    "url": "https://www.creativeboom.com/inspiration/ellen-hanson-stretches-twists-and-distorts-fabric-to-make-paintings-that-mess-with-your-head/",
+    "note": "只复刻风格，未用原素材"
+  },
+  "preview": "example.png",
+  "thumb": "thumb.webp",
+  "entry": "demo/index.html",
+  "interactive": false,
+  "needs_mic": false,
+  "license": "MIT",
+  "license_note": "MIT 仅指本仓库复刻代码；原作版权归原作者，未使用原作素材",
+  "date": "2026-12-14",
+  "published": false,
+  "remake": false,
+  "review": "ref",
+  "duration_sec": 12,
+  "shot_times": [
+    0.6,
+    6,
+    10.8
+  ],
+  "representative_time": 10.8
+}
