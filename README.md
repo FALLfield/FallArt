@@ -2,7 +2,7 @@
 <p align="center"><strong>纯代码动态审美 Skill 库</strong><br>
 <em>Visual Style Skill Library</em></p>
 
-<p align="center"><sub>84 套看图复刻 Skill · 离线可运行 Demo · 零外部素材 · 零生图模型 · MIT 复刻代码</sub></p>
+<p align="center"><sub>95 套看图复刻 Skill · 离线可运行 Demo · 零外部素材 · 零生图模型 · MIT 复刻代码</sub></p>
 
 **如何使用本 Skill 库**　选中一件作品，打开「技法」，将对应的 `SKILL.md` 交给 Claude Code、Codex、Cursor 或 Antigravity。告诉它你的主题与输出尺寸，便可复用这套风格的构图、材质和运动节奏。
 
@@ -71,14 +71,14 @@
 - **可以停下来细看。** 所有演示都支持用 `?t=<秒>` 定帧，并响应系统的 `prefers-reduced-motion` 减弱动效偏好。
 - **技法可以复用。** 每份 `SKILL.md` 记录构图、配色、运动节奏、关键参数与常见失误。取用其中的「最短提示词模板」，换入自己的主题即可。
 
-## 风格目录 · 84 套
+## 风格目录 · 95 套
 
-84 套作品均已看图复刻，其中 76 套首次制作，8 套为早期作品的重制版。
+95 套作品均已看图复刻，其中 87 套首次制作，8 套为早期作品的重制版。
 
 展开任一分区即可浏览。「技法」打开手册，「Demo」链接到可在本地运行的 HTML 源文件。逐项复刻状态与静态检查结果见[总索引](INDEX.md)。
 
 <details>
-<summary><strong>动态视觉与商业片头</strong> · 51 套</summary>
+<summary><strong>动态视觉与商业片头</strong> · 62 套</summary>
 
 <table>
 <tr>
@@ -368,6 +368,69 @@
 <a href="styles/fa-084-curved-gallery-fingertip-bulge/SKILL.md"><img src="styles/fa-084-curved-gallery-fingertip-bulge/thumb.webp" alt="弧形画廊中央的照片里，帘边灯串映衬着黄昏的湖面" width="320"></a><br>
 <sub>FA-084</sub><br><strong>从指尖鼓起的弧形画廊</strong><br><sub>Canvas 2D · SVG</sub><br>
 <a href="styles/fa-084-curved-gallery-fingertip-bulge/SKILL.md">技法</a> · <a href="styles/fa-084-curved-gallery-fingertip-bulge/demo/index.html">Demo</a>
+</td>
+</tr>
+<tr>
+<td width="33%" align="center" valign="top">
+<a href="styles/fa-085-yoyo-mixed-media-relay/SKILL.md"><img src="styles/fa-085-yoyo-mixed-media-relay/thumb.webp" alt="两只手牵起红色溜溜球，蓝色海水中漂着透明水母" width="320"></a><br>
+<sub>FA-085</sub><br><strong>溜溜球混合媒介接力拼贴</strong><br><sub>Canvas 2D</sub><br>
+<a href="styles/fa-085-yoyo-mixed-media-relay/SKILL.md">技法</a> · <a href="styles/fa-085-yoyo-mixed-media-relay/demo/index.html">Demo</a>
+</td>
+<td width="33%" align="center" valign="top">
+<a href="styles/fa-086-night-feeling-tennis-court/SKILL.md"><img src="styles/fa-086-night-feeling-tennis-court/thumb.webp" alt="弯月挂在港湾上空，岸边亮着灯的紫色网球场空无一人" width="320"></a><br>
+<sub>FA-086</sub><br><strong>夜感网球场插画世界</strong><br><sub>Canvas 2D</sub><br>
+<a href="styles/fa-086-night-feeling-tennis-court/SKILL.md">技法</a> · <a href="styles/fa-086-night-feeling-tennis-court/demo/index.html">Demo</a>
+</td>
+<td width="33%" align="center" valign="top">
+<a href="styles/fa-087-split-wordmark-city-stage/SKILL.md"><img src="styles/fa-087-split-wordmark-city-stage/thumb.webp" alt="粉红海报上的黑色长字标从中分开，露出行人信号灯和斑马线" width="320"></a><br>
+<sub>FA-087</sub><br><strong>长字标拆开让位城市物件</strong><br><sub>Canvas 2D</sub><br>
+<a href="styles/fa-087-split-wordmark-city-stage/SKILL.md">技法</a> · <a href="styles/fa-087-split-wordmark-city-stage/demo/index.html">Demo</a>
+</td>
+</tr>
+<tr>
+<td width="33%" align="center" valign="top">
+<a href="styles/fa-088-stretched-lycra-double-exposure/SKILL.md"><img src="styles/fa-088-stretched-lycra-double-exposure/thumb.webp" alt="水下舞者伸手向上，重叠的身影间飘着粉红和亮黄的丝带" width="320"></a><br>
+<sub>FA-088</sub><br><strong>弹力布上的水下舞者与双重曝光</strong><br><sub>Canvas 2D · WebGL</sub><br>
+<a href="styles/fa-088-stretched-lycra-double-exposure/SKILL.md">技法</a> · <a href="styles/fa-088-stretched-lycra-double-exposure/demo/index.html">Demo</a>
+</td>
+<td width="33%" align="center" valign="top">
+<a href="styles/fa-089-high-flash-chaotic-kitchen/SKILL.md"><img src="styles/fa-089-high-flash-chaotic-kitchen/thumb.webp" alt="一张金黄色的黄油小沙发正融化在烤吐司上" width="320"></a><br>
+<sub>FA-089</sub><br><strong>直闪厨房翻车记与黄油小沙发</strong><br><sub>Canvas 2D</sub><br>
+<a href="styles/fa-089-high-flash-chaotic-kitchen/SKILL.md">技法</a> · <a href="styles/fa-089-high-flash-chaotic-kitchen/demo/index.html">Demo</a>
+</td>
+<td width="33%" align="center" valign="top">
+<a href="styles/fa-090-star-chart-animal-ancestry/SKILL.md"><img src="styles/fa-090-star-chart-animal-ancestry/thumb.webp" alt="赤狐侧脸映在深绿色星图前，上方浮着两只奔跑的狐狸轮廓" width="320"></a><br>
+<sub>FA-090</sub><br><strong>小狐座上的赤狐与祖影</strong><br><sub>Canvas 2D</sub><br>
+<a href="styles/fa-090-star-chart-animal-ancestry/SKILL.md">技法</a> · <a href="styles/fa-090-star-chart-animal-ancestry/demo/index.html">Demo</a>
+</td>
+</tr>
+<tr>
+<td width="33%" align="center" valign="top">
+<a href="styles/fa-091-magnifying-loupe-paper-grain/SKILL.md"><img src="styles/fa-091-magnifying-loupe-paper-grain/thumb.webp" alt="圆形放大镜罩住方格纸上的校样，放大了纸边齿孔和橙色校对线" width="320"></a><br>
+<sub>FA-091</sub><br><strong>放大镜下才看得见的纸纹</strong><br><sub>Canvas 2D</sub><br>
+<a href="styles/fa-091-magnifying-loupe-paper-grain/SKILL.md">技法</a> · <a href="styles/fa-091-magnifying-loupe-paper-grain/demo/index.html">Demo</a>
+</td>
+<td width="33%" align="center" valign="top">
+<a href="styles/fa-092-negative-space-contour-reveal/SKILL.md"><img src="styles/fa-092-negative-space-contour-reveal/thumb.webp" alt="夕阳下的街道两侧，深蓝和橙色楼房之间勾出一杯冒着热气的茶" width="320"></a><br>
+<sub>FA-092</sub><br><strong>下班 · 街巷与茶杯的负形共边揭示</strong><br><sub>Canvas 2D</sub><br>
+<a href="styles/fa-092-negative-space-contour-reveal/SKILL.md">技法</a> · <a href="styles/fa-092-negative-space-contour-reveal/demo/index.html">Demo</a>
+</td>
+<td width="33%" align="center" valign="top">
+<a href="styles/fa-093-folded-corner-projection-beat/SKILL.md"><img src="styles/fa-093-folded-corner-projection-beat/thumb.webp" alt="一道绿色光带绕过黑色方盒的棱角，上方亮着数字 08 和 09" width="320"></a><br>
+<sub>FA-093</sub><br><strong>越过盒角的绿光节拍</strong><br><sub>Canvas 2D</sub><br>
+<a href="styles/fa-093-folded-corner-projection-beat/SKILL.md">技法</a> · <a href="styles/fa-093-folded-corner-projection-beat/demo/index.html">Demo</a>
+</td>
+</tr>
+<tr>
+<td width="33%" align="center" valign="top">
+<a href="styles/fa-094-fluoro-poster-member-pass/SKILL.md"><img src="styles/fa-094-fluoro-poster-member-pass/thumb.webp" alt="荧光黄绿海报上写着「今晚谁来剪片」，下方斜贴一张紫色会员证" width="320"></a><br>
+<sub>FA-094</sub><br><strong>荧光招贴上的会员证</strong><br><sub>Canvas 2D</sub><br>
+<a href="styles/fa-094-fluoro-poster-member-pass/SKILL.md">技法</a> · <a href="styles/fa-094-fluoro-poster-member-pass/demo/index.html">Demo</a>
+</td>
+<td width="33%" align="center" valign="top">
+<a href="styles/fa-095-oil-brushstroke-morph-veil/SKILL.md"><img src="styles/fa-095-oil-brushstroke-morph-veil/thumb.webp" alt="手指捏着黄角车票，车窗反光化成弯向远处的蓝白油彩笔触" width="320"></a><br>
+<sub>FA-095</sub><br><strong>卷进油彩里的头纱</strong><br><sub>Canvas 2D</sub><br>
+<a href="styles/fa-095-oil-brushstroke-morph-veil/SKILL.md">技法</a> · <a href="styles/fa-095-oil-brushstroke-morph-veil/demo/index.html">Demo</a>
 </td>
 </tr>
 </table>
