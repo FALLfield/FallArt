@@ -102,6 +102,7 @@ SLUGS={
  'FA-089':'fa-089-high-flash-chaotic-kitchen',
  'FA-090':'fa-090-star-chart-animal-ancestry',
  'FA-091':'fa-091-magnifying-loupe-paper-grain',
+ 'FA-092':'fa-092-negative-space-contour-reveal',
 }
 REQUIRED=['id','slug','title_zh','source.url','preview','entry','published']
 SHOT=os.path.join(os.path.dirname(os.path.abspath(__file__)),'shot.sh')

@@ -1,6 +1,6 @@
 # 总索引
 
-更新：见 git log。共 91 张风格卡；已复刻 91；静态检查通过 91。
+更新：见 git log。共 92 张风格卡；已复刻 92；静态检查通过 92。
 
 | 编号 | 名字 | 复刻状态 | 入口文件 | Codex 耗时(秒) | 静态检查 |
 |---|---|---|---|---|---|
@@ -95,3 +95,4 @@
 | FA-089 | 直闪厨房翻车记与黄油小沙发 | 已复刻 | [Demo](styles/fa-089-high-flash-chaotic-kitchen/demo/index.html) · [SKILL.md](styles/fa-089-high-flash-chaotic-kitchen/SKILL.md) | 810 | 通过 |
 | FA-090 | 小狐座上的赤狐与祖影 | 已复刻 | [Demo](styles/fa-090-star-chart-animal-ancestry/demo/index.html) · [SKILL.md](styles/fa-090-star-chart-animal-ancestry/SKILL.md) | 1029 | 通过 |
 | FA-091 | 放大镜下才看得见的纸纹 | 已复刻 | [Demo](styles/fa-091-magnifying-loupe-paper-grain/demo/index.html) · [SKILL.md](styles/fa-091-magnifying-loupe-paper-grain/SKILL.md) | 646 | 通过 |
+| FA-092 | 下班 · 街巷与茶杯的负形共边揭示 | 已复刻 | [Demo](styles/fa-092-negative-space-contour-reveal/demo/index.html) · [SKILL.md](styles/fa-092-negative-space-contour-reveal/SKILL.md) | 809 | 通过 |
