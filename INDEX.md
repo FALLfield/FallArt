@@ -1,6 +1,6 @@
 # 总索引
 
-更新：见 git log。共 89 张风格卡；已复刻 89；静态检查通过 89。
+更新：见 git log。共 90 张风格卡；已复刻 90；静态检查通过 90。
 
 | 编号 | 名字 | 复刻状态 | 入口文件 | Codex 耗时(秒) | 静态检查 |
 |---|---|---|---|---|---|
@@ -93,3 +93,4 @@
 | FA-087 | 长字标拆开让位城市物件 | 已复刻 | [Demo](styles/fa-087-split-wordmark-city-stage/demo/index.html) · [SKILL.md](styles/fa-087-split-wordmark-city-stage/SKILL.md) | 833 | 通过 |
 | FA-088 | 弹力布上的水下舞者与双重曝光 | 已复刻 | [Demo](styles/fa-088-stretched-lycra-double-exposure/demo/index.html) · [SKILL.md](styles/fa-088-stretched-lycra-double-exposure/SKILL.md) | 689 | 通过 |
 | FA-089 | 直闪厨房翻车记与黄油小沙发 | 已复刻 | [Demo](styles/fa-089-high-flash-chaotic-kitchen/demo/index.html) · [SKILL.md](styles/fa-089-high-flash-chaotic-kitchen/SKILL.md) | 810 | 通过 |
+| FA-090 | 小狐座上的赤狐与祖影 | 已复刻 | [Demo](styles/fa-090-star-chart-animal-ancestry/demo/index.html) · [SKILL.md](styles/fa-090-star-chart-animal-ancestry/SKILL.md) | 1029 | 通过 |
