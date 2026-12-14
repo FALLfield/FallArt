@@ -1,0 +1,48 @@
+{
+  "id": "FA-091",
+  "slug": "fa-091-magnifying-loupe-paper-grain",
+  "title_zh": "放大镜下才看得见的纸纹",
+  "title_en": "Paper Grain Through a Loupe",
+  "tags": {
+    "technique": [
+      "程序化纹理",
+      "拼贴与手绘"
+    ],
+    "use": [
+      "讲 AI 风险",
+      "讲科研与研究生日常"
+    ],
+    "tech": [
+      "canvas2d"
+    ]
+  },
+  "tech": [
+    "HTML",
+    "CSS",
+    "Canvas 2D",
+    "JavaScript"
+  ],
+  "source": {
+    "label": "Marijana Pavlinić & Robert Pavlinić · Codrops",
+    "url": "https://tympanus.net/codrops/2026/06/09/building-an-interactive-digital-stamp-collection-with-shaders-postcards-and-playful-inspection/",
+    "note": "只复刻风格，未用原素材"
+  },
+  "preview": "example.png",
+  "thumb": "thumb.webp",
+  "entry": "demo/index.html",
+  "interactive": true,
+  "needs_mic": false,
+  "license": "MIT",
+  "license_note": "MIT 仅指本仓库复刻代码；原作版权归原作者，未使用原作素材",
+  "date": "2026-12-14",
+  "published": false,
+  "remake": false,
+  "review": "ref",
+  "duration_sec": 8,
+  "shot_times": [
+    0.4,
+    4,
+    7.2
+  ],
+  "representative_time": 4
+}
