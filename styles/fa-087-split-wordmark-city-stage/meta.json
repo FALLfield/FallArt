@@ -1,0 +1,49 @@
+{
+  "id": "FA-087",
+  "slug": "fa-087-split-wordmark-city-stage",
+  "title_zh": "长字标拆开让位城市物件",
+  "title_en": "A Split Wordmark Makes Room for the City",
+  "tags": {
+    "technique": [
+      "拼贴与手绘",
+      "抽象几何与形状隐喻"
+    ],
+    "use": [
+      "开场与片头",
+      "背景与转场"
+    ],
+    "tech": [
+      "canvas2d",
+      "css"
+    ]
+  },
+  "tech": [
+    "HTML",
+    "CSS",
+    "Canvas 2D",
+    "JavaScript"
+  ],
+  "source": {
+    "label": "Creative Boom · JKR × New York Philharmonic",
+    "url": "https://www.creativeboom.com/news/new-york-philharmonic-swaps-its-tilted-monogram-for-a-brand-that-belongs-to-the-street/",
+    "note": "只复刻风格，未用原素材"
+  },
+  "preview": "example.png",
+  "thumb": "thumb.webp",
+  "entry": "demo/index.html",
+  "interactive": false,
+  "needs_mic": false,
+  "license": "MIT",
+  "license_note": "MIT 仅指本仓库复刻代码；原作版权归原作者，未使用原作素材",
+  "date": "2026-12-14",
+  "published": false,
+  "remake": false,
+  "review": "ref",
+  "duration_sec": 12,
+  "shot_times": [
+    0.6,
+    6,
+    10.8
+  ],
+  "representative_time": 6
+}
