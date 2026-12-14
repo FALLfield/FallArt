@@ -1,6 +1,6 @@
 # 总索引
 
-更新：见 git log。共 93 张风格卡；已复刻 93；静态检查通过 93。
+更新：见 git log。共 94 张风格卡；已复刻 94；静态检查通过 94。
 
 | 编号 | 名字 | 复刻状态 | 入口文件 | Codex 耗时(秒) | 静态检查 |
 |---|---|---|---|---|---|
@@ -97,3 +97,4 @@
 | FA-091 | 放大镜下才看得见的纸纹 | 已复刻 | [Demo](styles/fa-091-magnifying-loupe-paper-grain/demo/index.html) · [SKILL.md](styles/fa-091-magnifying-loupe-paper-grain/SKILL.md) | 646 | 通过 |
 | FA-092 | 下班 · 街巷与茶杯的负形共边揭示 | 已复刻 | [Demo](styles/fa-092-negative-space-contour-reveal/demo/index.html) · [SKILL.md](styles/fa-092-negative-space-contour-reveal/SKILL.md) | 809 | 通过 |
 | FA-093 | 越过盒角的绿光节拍 | 已复刻 | [Demo](styles/fa-093-folded-corner-projection-beat/demo/index.html) · [SKILL.md](styles/fa-093-folded-corner-projection-beat/SKILL.md) | 694 | 通过 |
+| FA-094 | 荧光招贴上的会员证 | 已复刻 | [Demo](styles/fa-094-fluoro-poster-member-pass/demo/index.html) · [SKILL.md](styles/fa-094-fluoro-poster-member-pass/SKILL.md) | 944 | 通过 |

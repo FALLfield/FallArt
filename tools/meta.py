@@ -104,6 +104,7 @@ SLUGS={
  'FA-091':'fa-091-magnifying-loupe-paper-grain',
  'FA-092':'fa-092-negative-space-contour-reveal',
  'FA-093':'fa-093-folded-corner-projection-beat',
+ 'FA-094':'fa-094-fluoro-poster-member-pass',
 }
 REQUIRED=['id','slug','title_zh','source.url','preview','entry','published']
 SHOT=os.path.join(os.path.dirname(os.path.abspath(__file__)),'shot.sh')
