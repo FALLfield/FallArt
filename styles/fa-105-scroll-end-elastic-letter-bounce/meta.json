@@ -1,0 +1,48 @@
+{
+  "id": "FA-105",
+  "slug": "fa-105-scroll-end-elastic-letter-bounce",
+  "title_zh": "滚到底，字母被弹了起来",
+  "title_en": "Letters Bounce at the End of the Scroll",
+  "tags": {
+    "technique": [
+      "拼贴与手绘",
+      "抽象几何与形状隐喻"
+    ],
+    "use": [
+      "开场与片头",
+      "背景与转场"
+    ],
+    "tech": [
+      "canvas2d"
+    ]
+  },
+  "tech": [
+    "HTML",
+    "CSS",
+    "Canvas 2D",
+    "JavaScript"
+  ],
+  "source": {
+    "label": "Codrops · Antoine Wodniack · Choreographing Kinetic Typography on Scroll with GSAP",
+    "url": "https://tympanus.net/codrops/2026/11/10/kinetic-typography-gsap/",
+    "note": "只复刻风格，未用原素材"
+  },
+  "preview": "example.png",
+  "thumb": "thumb.webp",
+  "entry": "demo/index.html",
+  "interactive": true,
+  "needs_mic": false,
+  "license": "MIT",
+  "license_note": "MIT 仅指本仓库复刻代码；原作版权归原作者，未使用原作素材",
+  "date": "2026-12-15",
+  "published": false,
+  "remake": false,
+  "review": "ref",
+  "duration_sec": 12,
+  "shot_times": [
+    0.6,
+    6,
+    10.8
+  ],
+  "representative_time": 6
+}

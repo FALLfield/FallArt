@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="zh-Hans" data-reduced-motion-t="6">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>FA-105</title>
+  <style>
+    * { margin: 0 }
+    body {
+      display: grid;
+      place-items: center;
+      height: 100vh;
+      height: 100dvh;
+      overflow: hidden;
+      overscroll-behavior: none;
+      background: #020819;
+    }
+    canvas {
+      display: block;
+      width: min(100vw, 56.25vh);
+      width: min(100vw, 56.25dvh);
+      height: auto;
+      aspect-ratio: 9 / 16;
+      touch-action: none;
+      user-select: none;
+      -webkit-user-select: none;
+      -webkit-tap-highlight-color: transparent;
+    }
+    canvas.ready { cursor: pointer }
+  </style>
+</head>
+<body>
+  <canvas width="1080" height="1920" aria-label="请、轻、放。放字落稳后可点击、向下滚动或向上滑动来压弯签收线。"></canvas>
+  <script src="seek.js"></script>
+  <script src="motion.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

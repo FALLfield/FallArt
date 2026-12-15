@@ -115,6 +115,7 @@ SLUGS={
  'FA-102':'fa-102-refracted-light-faceted-still-life',
  'FA-103':'fa-103-pinned-corners-wind-poster-swap',
  'FA-104':'fa-104-popup-placard-courier-parade',
+ 'FA-105':'fa-105-scroll-end-elastic-letter-bounce',
 }
 REQUIRED=['id','slug','title_zh','source.url','preview','entry','published']
 SHOT=os.path.join(os.path.dirname(os.path.abspath(__file__)),'shot.sh')
