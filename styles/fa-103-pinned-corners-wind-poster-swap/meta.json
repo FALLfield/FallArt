@@ -1,0 +1,48 @@
+{
+  "id": "FA-103",
+  "slug": "fa-103-pinned-corners-wind-poster-swap",
+  "title_zh": "风一起，海报就换了年份",
+  "title_en": "A Gust of Wind Changes the Year on the Poster",
+  "tags": {
+    "technique": [
+      "程序化纹理",
+      "抽象几何与形状隐喻"
+    ],
+    "use": [
+      "背景与转场",
+      "开场与片头"
+    ],
+    "tech": [
+      "canvas2d"
+    ]
+  },
+  "tech": [
+    "HTML",
+    "CSS",
+    "JavaScript",
+    "Canvas 2D"
+  ],
+  "source": {
+    "label": "Codrops · Juan Mora Romero ’26: An Endless Lab, a Channel Split and Posters That Move Like Cloth",
+    "url": "https://tympanus.net/codrops/2026/10/22/juan-mora-romero-portfolio/",
+    "note": "只复刻风格，未用原素材"
+  },
+  "preview": "example.png",
+  "thumb": "thumb.webp",
+  "entry": "demo/index.html",
+  "interactive": false,
+  "needs_mic": false,
+  "license": "MIT",
+  "license_note": "MIT 仅指本仓库复刻代码；原作版权归原作者，未使用原作素材",
+  "date": "2026-12-15",
+  "published": false,
+  "remake": false,
+  "review": "ref",
+  "duration_sec": 9,
+  "shot_times": [
+    0.45,
+    4.5,
+    8.1
+  ],
+  "representative_time": 4.5
+}
