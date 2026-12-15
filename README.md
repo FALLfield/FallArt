@@ -2,7 +2,7 @@
 <p align="center"><strong>纯代码动态审美 Skill 库</strong><br>
 <em>Visual Style Skill Library</em></p>
 
-<p align="center"><sub>95 套看图复刻 Skill · 离线可运行 Demo · 零外部素材 · 零生图模型 · MIT 复刻代码</sub></p>
+<p align="center"><sub>107 套看图复刻 Skill · 离线可运行 Demo · 零外部素材 · 零生图模型 · MIT 复刻代码</sub></p>
 
 **如何使用本 Skill 库**　选中一件作品，打开「技法」，将对应的 `SKILL.md` 交给 Claude Code、Codex、Cursor 或 Antigravity。告诉它你的主题与输出尺寸，便可复用这套风格的构图、材质和运动节奏。
 
@@ -71,14 +71,14 @@
 - **可以停下来细看。** 所有演示都支持用 `?t=<秒>` 定帧，并响应系统的 `prefers-reduced-motion` 减弱动效偏好。
 - **技法可以复用。** 每份 `SKILL.md` 记录构图、配色、运动节奏、关键参数与常见失误。取用其中的「最短提示词模板」，换入自己的主题即可。
 
-## 风格目录 · 95 套
+## 风格目录 · 107 套
 
-95 套作品均已看图复刻，其中 87 套首次制作，8 套为早期作品的重制版。
+107 套作品均已看图复刻，其中 99 套首次制作，8 套为早期作品的重制版。
 
 展开任一分区即可浏览。「技法」打开手册，「Demo」链接到可在本地运行的 HTML 源文件。逐项复刻状态与静态检查结果见[总索引](INDEX.md)。
 
 <details>
-<summary><strong>动态视觉与商业片头</strong> · 62 套</summary>
+<summary><strong>动态视觉与商业片头</strong> · 74 套</summary>
 
 <table>
 <tr>
@@ -431,6 +431,74 @@
 <a href="styles/fa-095-oil-brushstroke-morph-veil/SKILL.md"><img src="styles/fa-095-oil-brushstroke-morph-veil/thumb.webp" alt="手指捏着黄角车票，车窗反光化成弯向远处的蓝白油彩笔触" width="320"></a><br>
 <sub>FA-095</sub><br><strong>卷进油彩里的头纱</strong><br><sub>Canvas 2D</sub><br>
 <a href="styles/fa-095-oil-brushstroke-morph-veil/SKILL.md">技法</a> · <a href="styles/fa-095-oil-brushstroke-morph-veil/demo/index.html">Demo</a>
+</td>
+<td width="33%" align="center" valign="top">
+<a href="styles/fa-096-material-macro-before-product/SKILL.md"><img src="styles/fa-096-material-macro-before-product/thumb.webp" alt="浅棕皮革上缝着弧形明线，金色圆扣中央嵌着一颗多面宝石" width="320"></a><br>
+<sub>FA-096</sub><br><strong>材质特写先于产品出场</strong><br><sub>WebGL 2</sub><br>
+<a href="styles/fa-096-material-macro-before-product/SKILL.md">技法</a> · <a href="styles/fa-096-material-macro-before-product/demo/index.html">Demo</a>
+</td>
+</tr>
+<tr>
+<td width="33%" align="center" valign="top">
+<a href="styles/fa-097-handpainted-ceramic-tile-stopmotion/SKILL.md"><img src="styles/fa-097-handpainted-ceramic-tile-stopmotion/thumb.webp" alt="十二块手绘瓷砖拼出一只白色海鸟，橙色太阳下翻起青绿海浪" width="320"></a><br>
+<sub>FA-097</sub><br><strong>三百块手绘瓷砖定格</strong><br><sub>Canvas 2D</sub><br>
+<a href="styles/fa-097-handpainted-ceramic-tile-stopmotion/SKILL.md">技法</a> · <a href="styles/fa-097-handpainted-ceramic-tile-stopmotion/demo/index.html">Demo</a>
+</td>
+<td width="33%" align="center" valign="top">
+<a href="styles/fa-098-risograph-printed-frame-loop/SKILL.md"><img src="styles/fa-098-risograph-printed-frame-loop/thumb.webp" alt="钴蓝与朱橙套印的风向轮旋过蓝色斜体字，叶片上露出细密网点" width="320"></a><br>
+<sub>FA-098</sub><br><strong>潮汐风标 · Risograph 逐帧套印</strong><br><sub>Canvas 2D</sub><br>
+<a href="styles/fa-098-risograph-printed-frame-loop/SKILL.md">技法</a> · <a href="styles/fa-098-risograph-printed-frame-loop/demo/index.html">Demo</a>
+</td>
+<td width="33%" align="center" valign="top">
+<a href="styles/fa-099-drum-hit-shape-notation/SKILL.md"><img src="styles/fa-099-drum-hit-shape-notation/thumb.webp" alt="暖光下的架子鼓上方，金色星芒和短线排成弧形节拍谱" width="320"></a><br>
+<sub>FA-099</sub><br><strong>鼓声一一对应图形</strong><br><sub>Canvas 2D · Web Audio</sub><br>
+<a href="styles/fa-099-drum-hit-shape-notation/SKILL.md">技法</a> · <a href="styles/fa-099-drum-hit-shape-notation/demo/index.html">Demo</a>
+</td>
+</tr>
+<tr>
+<td width="33%" align="center" valign="top">
+<a href="styles/fa-100-rhythm-game-beat-snap-vignettes/SKILL.md"><img src="styles/fa-100-rhythm-game-beat-snap-vignettes/thumb.webp" alt="红色双铃、蓝色表框的闹钟立在倾斜的刻度线上" width="320"></a><br>
+<sub>FA-100</sub><br><strong>节奏游戏式实拍卡点</strong><br><sub>Canvas 2D</sub><br>
+<a href="styles/fa-100-rhythm-game-beat-snap-vignettes/SKILL.md">技法</a> · <a href="styles/fa-100-rhythm-game-beat-snap-vignettes/demo/index.html">Demo</a>
+</td>
+<td width="33%" align="center" valign="top">
+<a href="styles/fa-101-vintage-film-to-3d-time-arc/SKILL.md"><img src="styles/fa-101-vintage-film-to-3d-time-arc/thumb.webp" alt="深色砖拱门下悬着一口铜钟，层层起伏的细线掠过钟身" width="320"></a><br>
+<sub>FA-101</sub><br><strong>从老胶片到 3D 模拟的时间弧</strong><br><sub>Canvas 2D · WebGL 2</sub><br>
+<a href="styles/fa-101-vintage-film-to-3d-time-arc/SKILL.md">技法</a> · <a href="styles/fa-101-vintage-film-to-3d-time-arc/demo/index.html">Demo</a>
+</td>
+<td width="33%" align="center" valign="top">
+<a href="styles/fa-102-refracted-light-faceted-still-life/SKILL.md"><img src="styles/fa-102-refracted-light-faceted-still-life/thumb.webp" alt="斜向光带把柠檬、纸船与贝壳切成金黄和蓝绿色的碎片" width="320"></a><br>
+<sub>FA-102</sub><br><strong>光线把静物切成碎片</strong><br><sub>Canvas 2D</sub><br>
+<a href="styles/fa-102-refracted-light-faceted-still-life/SKILL.md">技法</a> · <a href="styles/fa-102-refracted-light-faceted-still-life/demo/index.html">Demo</a>
+</td>
+</tr>
+<tr>
+<td width="33%" align="center" valign="top">
+<a href="styles/fa-103-pinned-corners-wind-poster-swap/SKILL.md"><img src="styles/fa-103-pinned-corners-wind-poster-swap/thumb.webp" alt="两只木夹把海报固定在晾衣绳上，纸面起伏，蓝色汤碗随之变形" width="320"></a><br>
+<sub>FA-103</sub><br><strong>风一起，海报就换了年份</strong><br><sub>Canvas 2D</sub><br>
+<a href="styles/fa-103-pinned-corners-wind-poster-swap/SKILL.md">技法</a> · <a href="styles/fa-103-pinned-corners-wind-poster-swap/demo/index.html">Demo</a>
+</td>
+<td width="33%" align="center" valign="top">
+<a href="styles/fa-104-popup-placard-courier-parade/SKILL.md"><img src="styles/fa-104-popup-placard-courier-parade/thumb.webp" alt="橙色双铃闹钟举着「周日勿扰」的蓝色标牌走过斑马线" width="320"></a><br>
+<sub>FA-104</sub><br><strong>举着弹窗跑过街的快递员</strong><br><sub>Canvas 2D</sub><br>
+<a href="styles/fa-104-popup-placard-courier-parade/SKILL.md">技法</a> · <a href="styles/fa-104-popup-placard-courier-parade/demo/index.html">Demo</a>
+</td>
+<td width="33%" align="center" valign="top">
+<a href="styles/fa-105-scroll-end-elastic-letter-bounce/SKILL.md"><img src="styles/fa-105-scroll-end-elastic-letter-bounce/thumb.webp" alt="深蓝方格纸上，带彩色错版边缘的白色「轻」字悬在签收线上方" width="320"></a><br>
+<sub>FA-105</sub><br><strong>滚到底，字母被弹了起来</strong><br><sub>Canvas 2D</sub><br>
+<a href="styles/fa-105-scroll-end-elastic-letter-bounce/SKILL.md">技法</a> · <a href="styles/fa-105-scroll-end-elastic-letter-bounce/demo/index.html">Demo</a>
+</td>
+</tr>
+<tr>
+<td width="33%" align="center" valign="top">
+<a href="styles/fa-106-bound-napkin-fan-specimen-book/SKILL.md"><img src="styles/fa-106-bound-napkin-fan-specimen-book/thumb.webp" alt="白色餐巾纸沿装订线呈扇形展开，封面印着绿色咖啡杯" width="320"></a><br>
+<sub>FA-106</sub><br><strong>把餐巾纸装订成同样大的书</strong><br><sub>Canvas 2D</sub><br>
+<a href="styles/fa-106-bound-napkin-fan-specimen-book/SKILL.md">技法</a> · <a href="styles/fa-106-bound-napkin-fan-specimen-book/demo/index.html">Demo</a>
+</td>
+<td width="33%" align="center" valign="top">
+<a href="styles/fa-107-backlit-zoetrope-stair-climb/SKILL.md"><img src="styles/fa-107-backlit-zoetrope-stair-climb/thumb.webp" alt="逆光下的机械手悬在面团上方，右侧的托盘逐级升高" width="320"></a><br>
+<sub>FA-107</sub><br><strong>透过逆光看人偶爬楼梯</strong><br><sub>Canvas 2D</sub><br>
+<a href="styles/fa-107-backlit-zoetrope-stair-climb/SKILL.md">技法</a> · <a href="styles/fa-107-backlit-zoetrope-stair-climb/demo/index.html">Demo</a>
 </td>
 </tr>
 </table>
