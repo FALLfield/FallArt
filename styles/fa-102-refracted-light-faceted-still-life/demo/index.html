@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="zh-Hans" data-reduced-motion-t="6">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>光线把静物切成碎片</title>
+  <style>
+    * { margin:0; padding:0 }
+    html,body { height:100%; background:#090f17; overflow:hidden }
+    body { display:grid; place-items:center }
+    canvas { display:block; width:min(100vw,56.25vh); height:min(100vh,177.777778vw); }
+    @supports (height:100dvh) {
+      canvas { width:min(100vw,56.25dvh); height:min(100dvh,177.777778vw); }
+    }
+  </style>
+</head>
+<body>
+  <canvas width="1170" height="2080" role="img" aria-label="潮池壁画里，斜光把玻璃瓶、纸船、贝壳和湿石切成金蓝色碎片，随后逐一合拢。"></canvas>
+  <script src="seek.js"></script>
+  <script src="motion.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

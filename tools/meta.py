@@ -112,6 +112,7 @@ SLUGS={
  'FA-099':'fa-099-drum-hit-shape-notation',
  'FA-100':'fa-100-rhythm-game-beat-snap-vignettes',
  'FA-101':'fa-101-vintage-film-to-3d-time-arc',
+ 'FA-102':'fa-102-refracted-light-faceted-still-life',
 }
 REQUIRED=['id','slug','title_zh','source.url','preview','entry','published']
 SHOT=os.path.join(os.path.dirname(os.path.abspath(__file__)),'shot.sh')
