@@ -1,0 +1,48 @@
+{
+  "id": "FA-107",
+  "slug": "fa-107-backlit-zoetrope-stair-climb",
+  "title_zh": "透过逆光看人偶爬楼梯",
+  "title_en": "A Backlit Zoetrope Puppet Climbing Stairs",
+  "tags": {
+    "technique": [
+      "程序化纹理",
+      "粒子与颗粒"
+    ],
+    "use": [
+      "开场与片头"
+    ],
+    "tech": [
+      "canvas2d",
+      "css"
+    ]
+  },
+  "tech": [
+    "HTML",
+    "CSS",
+    "Canvas 2D",
+    "JavaScript"
+  ],
+  "source": {
+    "label": "Motionographer · KING+COUNTRY 的机械转筒片头设计",
+    "url": "https://motionographer.com/news/kingcountry-engineers-signature-title-sequences-for-netflixs-death-by-lightning/",
+    "note": "只复刻风格，未用原素材"
+  },
+  "preview": "example.png",
+  "thumb": "thumb.webp",
+  "entry": "demo/index.html",
+  "interactive": false,
+  "needs_mic": false,
+  "license": "MIT",
+  "license_note": "MIT 仅指本仓库复刻代码；原作版权归原作者，未使用原作素材",
+  "date": "2026-12-15",
+  "published": false,
+  "remake": false,
+  "review": "ref",
+  "duration_sec": 10,
+  "shot_times": [
+    0.5,
+    5,
+    9
+  ],
+  "representative_time": 5
+}
