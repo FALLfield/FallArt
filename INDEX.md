@@ -1,6 +1,6 @@
 # 总索引
 
-更新：见 git log。共 103 张风格卡；已复刻 103；静态检查通过 103。
+更新：见 git log。共 104 张风格卡；已复刻 104；静态检查通过 104。
 
 | 编号 | 名字 | 复刻状态 | 入口文件 | Codex 耗时(秒) | 静态检查 |
 |---|---|---|---|---|---|
@@ -107,3 +107,4 @@
 | FA-101 | 从老胶片到 3D 模拟的时间弧 | 已复刻 | [Demo](styles/fa-101-vintage-film-to-3d-time-arc/demo/index.html) · [SKILL.md](styles/fa-101-vintage-film-to-3d-time-arc/SKILL.md) | 875 | 通过 |
 | FA-102 | 光线把静物切成碎片 | 已复刻 | [Demo](styles/fa-102-refracted-light-faceted-still-life/demo/index.html) · [SKILL.md](styles/fa-102-refracted-light-faceted-still-life/SKILL.md) | 837 | 通过 |
 | FA-103 | 风一起，海报就换了年份 | 已复刻 | [Demo](styles/fa-103-pinned-corners-wind-poster-swap/demo/index.html) · [SKILL.md](styles/fa-103-pinned-corners-wind-poster-swap/SKILL.md) | 971 | 通过 |
+| FA-104 | 举着弹窗跑过街的快递员 | 已复刻 | [Demo](styles/fa-104-popup-placard-courier-parade/demo/index.html) · [SKILL.md](styles/fa-104-popup-placard-courier-parade/SKILL.md) | 707 | 通过 |
