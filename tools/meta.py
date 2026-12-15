@@ -108,6 +108,7 @@ SLUGS={
  'FA-095':'fa-095-oil-brushstroke-morph-veil',
  'FA-096':'fa-096-material-macro-before-product',
  'FA-097':'fa-097-handpainted-ceramic-tile-stopmotion',
+ 'FA-098':'fa-098-risograph-printed-frame-loop',
 }
 REQUIRED=['id','slug','title_zh','source.url','preview','entry','published']
 SHOT=os.path.join(os.path.dirname(os.path.abspath(__file__)),'shot.sh')
