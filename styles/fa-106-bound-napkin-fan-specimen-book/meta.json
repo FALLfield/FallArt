@@ -1,0 +1,48 @@
+{
+  "id": "FA-106",
+  "slug": "fa-106-bound-napkin-fan-specimen-book",
+  "title_zh": "把餐巾纸装订成同样大的书",
+  "title_en": "Binding Napkins into a Napkin-Sized Book",
+  "tags": {
+    "technique": [
+      "程序化纹理",
+      "拼贴与手绘"
+    ],
+    "use": [
+      "开场与片头",
+      "背景与转场"
+    ],
+    "tech": [
+      "canvas2d"
+    ]
+  },
+  "tech": [
+    "HTML",
+    "CSS",
+    "Canvas 2D",
+    "JavaScript"
+  ],
+  "source": {
+    "label": "It’s Nice That · Spanish Napkins",
+    "url": "https://www.itsnicethat.com/articles/felipe-hernandez-duran-servilletas-spanish-napkins-publication-graphic-design-project-290426",
+    "note": "只复刻风格，未用原素材"
+  },
+  "preview": "example.png",
+  "thumb": "thumb.webp",
+  "entry": "demo/index.html",
+  "interactive": false,
+  "needs_mic": false,
+  "license": "MIT",
+  "license_note": "MIT 仅指本仓库复刻代码；原作版权归原作者，未使用原作素材",
+  "date": "2026-12-15",
+  "published": false,
+  "remake": false,
+  "review": "ref",
+  "duration_sec": 8,
+  "shot_times": [
+    0.4,
+    4,
+    7.2
+  ],
+  "representative_time": 7.2
+}

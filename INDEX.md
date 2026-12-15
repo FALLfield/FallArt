@@ -1,6 +1,6 @@
 # 总索引
 
-更新：见 git log。共 105 张风格卡；已复刻 105；静态检查通过 105。
+更新：见 git log。共 106 张风格卡；已复刻 106；静态检查通过 106。
 
 | 编号 | 名字 | 复刻状态 | 入口文件 | Codex 耗时(秒) | 静态检查 |
 |---|---|---|---|---|---|
@@ -109,3 +109,4 @@
 | FA-103 | 风一起，海报就换了年份 | 已复刻 | [Demo](styles/fa-103-pinned-corners-wind-poster-swap/demo/index.html) · [SKILL.md](styles/fa-103-pinned-corners-wind-poster-swap/SKILL.md) | 971 | 通过 |
 | FA-104 | 举着弹窗跑过街的快递员 | 已复刻 | [Demo](styles/fa-104-popup-placard-courier-parade/demo/index.html) · [SKILL.md](styles/fa-104-popup-placard-courier-parade/SKILL.md) | 707 | 通过 |
 | FA-105 | 滚到底，字母被弹了起来 | 已复刻 | [Demo](styles/fa-105-scroll-end-elastic-letter-bounce/demo/index.html) · [SKILL.md](styles/fa-105-scroll-end-elastic-letter-bounce/SKILL.md) | 971 | 通过 |
+| FA-106 | 把餐巾纸装订成同样大的书 | 已复刻 | [Demo](styles/fa-106-bound-napkin-fan-specimen-book/demo/index.html) · [SKILL.md](styles/fa-106-bound-napkin-fan-specimen-book/SKILL.md) | 1244 | 通过 |
