@@ -1,0 +1,49 @@
+{
+  "id": "FA-097",
+  "slug": "fa-097-handpainted-ceramic-tile-stopmotion",
+  "title_zh": "三百块手绘瓷砖定格",
+  "title_en": "300 Hand-Painted Ceramic Tiles in Stop Motion",
+  "tags": {
+    "technique": [
+      "拼贴与手绘",
+      "程序化纹理"
+    ],
+    "use": [
+      "开场与片头",
+      "背景与转场"
+    ],
+    "tech": [
+      "canvas2d",
+      "css"
+    ]
+  },
+  "tech": [
+    "HTML",
+    "CSS",
+    "Canvas 2D",
+    "JavaScript"
+  ],
+  "source": {
+    "label": "It’s Nice That · 300 hand-painted ceramic tiles in stop motion",
+    "url": "https://www.itsnicethat.com/articles/julia-fernandez-dirt-animation-project-260126",
+    "note": "只复刻风格，未用原素材"
+  },
+  "preview": "example.png",
+  "thumb": "thumb.webp",
+  "entry": "demo/index.html",
+  "interactive": false,
+  "needs_mic": false,
+  "license": "MIT",
+  "license_note": "MIT 仅指本仓库复刻代码；原作版权归原作者，未使用原作素材",
+  "date": "2026-12-15",
+  "published": false,
+  "remake": false,
+  "review": "ref",
+  "duration_sec": 12,
+  "shot_times": [
+    0.6,
+    6,
+    10.8
+  ],
+  "representative_time": 6
+}
