@@ -1,6 +1,6 @@
 # 总索引
 
-更新：见 git log。共 100 张风格卡；已复刻 100；静态检查通过 100。
+更新：见 git log。共 101 张风格卡；已复刻 101；静态检查通过 101。
 
 | 编号 | 名字 | 复刻状态 | 入口文件 | Codex 耗时(秒) | 静态检查 |
 |---|---|---|---|---|---|
@@ -104,3 +104,4 @@
 | FA-098 | 潮汐风标 · Risograph 逐帧套印 | 已复刻 | [Demo](styles/fa-098-risograph-printed-frame-loop/demo/index.html) · [SKILL.md](styles/fa-098-risograph-printed-frame-loop/SKILL.md) | 1084 | 通过 |
 | FA-099 | 鼓声一一对应图形 | 已复刻 | [Demo](styles/fa-099-drum-hit-shape-notation/demo/index.html) · [SKILL.md](styles/fa-099-drum-hit-shape-notation/SKILL.md) | 597 | 通过 |
 | FA-100 | 节奏游戏式实拍卡点 | 已复刻 | [Demo](styles/fa-100-rhythm-game-beat-snap-vignettes/demo/index.html) · [SKILL.md](styles/fa-100-rhythm-game-beat-snap-vignettes/SKILL.md) | 690 | 通过 |
+| FA-101 | 从老胶片到 3D 模拟的时间弧 | 已复刻 | [Demo](styles/fa-101-vintage-film-to-3d-time-arc/demo/index.html) · [SKILL.md](styles/fa-101-vintage-film-to-3d-time-arc/SKILL.md) | 875 | 通过 |

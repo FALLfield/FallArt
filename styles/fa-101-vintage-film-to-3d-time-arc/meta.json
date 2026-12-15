@@ -1,0 +1,51 @@
+{
+  "id": "FA-101",
+  "slug": "fa-101-vintage-film-to-3d-time-arc",
+  "title_zh": "从老胶片到 3D 模拟的时间弧",
+  "title_en": "An Arc of Time from Vintage Film to 3D Simulation",
+  "tags": {
+    "technique": [
+      "拼贴与手绘",
+      "粒子与颗粒"
+    ],
+    "use": [
+      "开场与片头",
+      "背景与转场"
+    ],
+    "tech": [
+      "canvas2d",
+      "webgl"
+    ]
+  },
+  "tech": [
+    "HTML",
+    "CSS",
+    "Canvas 2D",
+    "WebGL 2",
+    "JavaScript",
+    "GLSL ES 3.00"
+  ],
+  "source": {
+    "label": "It’s Nice That · Saad Moosajee 巡演视觉设计访谈",
+    "url": "https://www.itsnicethat.com/articles/saad-moosajee-wu-tang-clan-graphic-design-animation-project-090226",
+    "note": "只复刻风格，未用原素材"
+  },
+  "preview": "example.png",
+  "thumb": "thumb.webp",
+  "entry": "demo/index.html",
+  "interactive": false,
+  "needs_mic": false,
+  "license": "MIT",
+  "license_note": "MIT 仅指本仓库复刻代码；原作版权归原作者，未使用原作素材",
+  "date": "2026-12-15",
+  "published": false,
+  "remake": false,
+  "review": "ref",
+  "duration_sec": 12,
+  "shot_times": [
+    0.6,
+    6,
+    10.8
+  ],
+  "representative_time": 6
+}
