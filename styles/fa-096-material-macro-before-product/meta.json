@@ -1,0 +1,48 @@
+{
+  "id": "FA-096",
+  "slug": "fa-096-material-macro-before-product",
+  "title_zh": "材质特写先于产品出场",
+  "title_en": "Material Close-Ups Before the Product Reveal",
+  "tags": {
+    "technique": [
+      "程序化纹理"
+    ],
+    "use": [
+      "开场与片头",
+      "背景与转场"
+    ],
+    "tech": [
+      "webgl"
+    ]
+  },
+  "tech": [
+    "HTML",
+    "CSS",
+    "JavaScript",
+    "WebGL 2",
+    "GLSL ES 3.00"
+  ],
+  "source": {
+    "label": "Motionographer · Tendril Builds Alo’s Handbag Films Around Leather, Light and Movement",
+    "url": "https://motionographer.com/news/tendril-alo-handbag-films-leather-light-movement/",
+    "note": "只复刻风格，未用原素材"
+  },
+  "preview": "example.png",
+  "thumb": "thumb.webp",
+  "entry": "demo/index.html",
+  "interactive": false,
+  "needs_mic": false,
+  "license": "MIT",
+  "license_note": "MIT 仅指本仓库复刻代码；原作版权归原作者，未使用原作素材",
+  "date": "2026-12-15",
+  "published": false,
+  "remake": false,
+  "review": "ref",
+  "duration_sec": 12,
+  "shot_times": [
+    0.6,
+    6,
+    10.8
+  ],
+  "representative_time": 6
+}

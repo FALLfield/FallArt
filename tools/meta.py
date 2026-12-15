@@ -106,6 +106,7 @@ SLUGS={
  'FA-093':'fa-093-folded-corner-projection-beat',
  'FA-094':'fa-094-fluoro-poster-member-pass',
  'FA-095':'fa-095-oil-brushstroke-morph-veil',
+ 'FA-096':'fa-096-material-macro-before-product',
 }
 REQUIRED=['id','slug','title_zh','source.url','preview','entry','published']
 SHOT=os.path.join(os.path.dirname(os.path.abspath(__file__)),'shot.sh')

@@ -1,6 +1,6 @@
 # 总索引
 
-更新：见 git log。共 95 张风格卡；已复刻 95；静态检查通过 95。
+更新：见 git log。共 96 张风格卡；已复刻 96；静态检查通过 96。
 
 | 编号 | 名字 | 复刻状态 | 入口文件 | Codex 耗时(秒) | 静态检查 |
 |---|---|---|---|---|---|
@@ -99,3 +99,4 @@
 | FA-093 | 越过盒角的绿光节拍 | 已复刻 | [Demo](styles/fa-093-folded-corner-projection-beat/demo/index.html) · [SKILL.md](styles/fa-093-folded-corner-projection-beat/SKILL.md) | 694 | 通过 |
 | FA-094 | 荧光招贴上的会员证 | 已复刻 | [Demo](styles/fa-094-fluoro-poster-member-pass/demo/index.html) · [SKILL.md](styles/fa-094-fluoro-poster-member-pass/SKILL.md) | 944 | 通过 |
 | FA-095 | 卷进油彩里的头纱 | 已复刻 | [Demo](styles/fa-095-oil-brushstroke-morph-veil/demo/index.html) · [SKILL.md](styles/fa-095-oil-brushstroke-morph-veil/SKILL.md) | 1085 | 通过 |
+| FA-096 | 材质特写先于产品出场 | 已复刻 | [Demo](styles/fa-096-material-macro-before-product/demo/index.html) · [SKILL.md](styles/fa-096-material-macro-before-product/SKILL.md) | 585 | 通过 |
