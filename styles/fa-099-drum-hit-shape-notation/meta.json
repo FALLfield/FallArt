@@ -1,0 +1,49 @@
+{
+  "id": "FA-099",
+  "slug": "fa-099-drum-hit-shape-notation",
+  "title_zh": "鼓声一一对应图形",
+  "title_en": "A Shape for Every Drum Hit",
+  "tags": {
+    "technique": [
+      "声音可视化",
+      "抽象几何与形状隐喻"
+    ],
+    "use": [
+      "开场与片头",
+      "背景与转场"
+    ],
+    "tech": [
+      "canvas2d"
+    ]
+  },
+  "tech": [
+    "HTML",
+    "CSS",
+    "Canvas 2D",
+    "JavaScript",
+    "Web Audio API"
+  ],
+  "source": {
+    "label": "It’s Nice That · DV Studio × Twin",
+    "url": "https://www.itsnicethat.com/articles/dv-studio-twin-a-visual-exploration-of-jazz-film-animation-project-120326",
+    "note": "只复刻风格，未用原素材"
+  },
+  "preview": "example.png",
+  "thumb": "thumb.webp",
+  "entry": "demo/index.html",
+  "interactive": true,
+  "needs_mic": false,
+  "license": "MIT",
+  "license_note": "MIT 仅指本仓库复刻代码；原作版权归原作者，未使用原作素材",
+  "date": "2026-12-15",
+  "published": false,
+  "remake": false,
+  "review": "ref",
+  "duration_sec": 12,
+  "shot_times": [
+    0.6,
+    6,
+    10.8
+  ],
+  "representative_time": 6
+}

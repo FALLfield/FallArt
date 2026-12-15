@@ -109,6 +109,7 @@ SLUGS={
  'FA-096':'fa-096-material-macro-before-product',
  'FA-097':'fa-097-handpainted-ceramic-tile-stopmotion',
  'FA-098':'fa-098-risograph-printed-frame-loop',
+ 'FA-099':'fa-099-drum-hit-shape-notation',
 }
 REQUIRED=['id','slug','title_zh','source.url','preview','entry','published']
 SHOT=os.path.join(os.path.dirname(os.path.abspath(__file__)),'shot.sh')
