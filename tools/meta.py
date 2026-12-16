@@ -119,6 +119,7 @@ SLUGS={
  'FA-106':'fa-106-bound-napkin-fan-specimen-book',
  'FA-107':'fa-107-backlit-zoetrope-stair-climb',
  'FA-108':'fa-108-agar-cyanotype-grown-letterforms',
+ 'FA-109':'fa-109-duckweed-reverse-forming-frames',
 }
 REQUIRED=['id','slug','title_zh','source.url','preview','entry','published']
 SHOT=os.path.join(os.path.dirname(os.path.abspath(__file__)),'shot.sh')

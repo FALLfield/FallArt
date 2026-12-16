@@ -1,6 +1,6 @@
 # 总索引
 
-更新：见 git log。共 108 张风格卡；已复刻 108；静态检查通过 108。
+更新：见 git log。共 109 张风格卡；已复刻 109；静态检查通过 109。
 
 | 编号 | 名字 | 复刻状态 | 入口文件 | Codex 耗时(秒) | 静态检查 |
 |---|---|---|---|---|---|
@@ -112,3 +112,4 @@
 | FA-106 | 把餐巾纸装订成同样大的书 | 已复刻 | [Demo](styles/fa-106-bound-napkin-fan-specimen-book/demo/index.html) · [SKILL.md](styles/fa-106-bound-napkin-fan-specimen-book/SKILL.md) | 1244 | 通过 |
 | FA-107 | 透过逆光看人偶爬楼梯 | 已复刻 | [Demo](styles/fa-107-backlit-zoetrope-stair-climb/demo/index.html) · [SKILL.md](styles/fa-107-backlit-zoetrope-stair-climb/SKILL.md) | 701 | 通过 |
 | FA-108 | 琼脂蓝晒长出来的字形 | 已复刻 | [Demo](styles/fa-108-agar-cyanotype-grown-letterforms/demo/index.html) · [SKILL.md](styles/fa-108-agar-cyanotype-grown-letterforms/SKILL.md) | 973 | 通过 |
+| FA-109 | 浮萍倒放成形 | 已复刻 | [Demo](styles/fa-109-duckweed-reverse-forming-frames/demo/index.html) · [SKILL.md](styles/fa-109-duckweed-reverse-forming-frames/SKILL.md) | 1243 | 通过 |
