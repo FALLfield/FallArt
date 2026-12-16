@@ -1,0 +1,49 @@
+{
+  "id": "FA-111",
+  "slug": "fa-111-inflatable-monoliths-night-glow",
+  "title_zh": "充气巨石夜里发光",
+  "title_en": "Inflatable Monoliths Glowing at Night",
+  "tags": {
+    "technique": [
+      "程序化纹理",
+      "抽象几何与形状隐喻"
+    ],
+    "use": [
+      "讲 AI 原理",
+      "开场与片头"
+    ],
+    "tech": [
+      "canvas2d",
+      "css"
+    ]
+  },
+  "tech": [
+    "HTML",
+    "CSS",
+    "Canvas 2D",
+    "JavaScript"
+  ],
+  "source": {
+    "label": "Colossal · ENESS 夜间发光充气互动装置",
+    "url": "https://www.thisiscolossal.com/2026/12/eness-immersive-inflatable-public-installations-technology/",
+    "note": "只复刻风格，未用原素材"
+  },
+  "preview": "example.png",
+  "thumb": "thumb.webp",
+  "entry": "demo/index.html",
+  "interactive": true,
+  "needs_mic": false,
+  "license": "MIT",
+  "license_note": "MIT 仅指本仓库复刻代码；原作版权归原作者，未使用原作素材",
+  "date": "2026-12-16",
+  "published": false,
+  "remake": false,
+  "review": "ref",
+  "duration_sec": 12,
+  "shot_times": [
+    0.6,
+    6,
+    10.8
+  ],
+  "representative_time": 10.8
+}

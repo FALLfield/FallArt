@@ -1,0 +1,106 @@
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html, body {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background: #03060e;
+  color: #e6ecff;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+.viewport {
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: radial-gradient(circle at 50% 42%, #0a1226 0%, #03060e 72%);
+}
+
+.stage {
+  position: relative;
+  width: min(100vw, calc(100vh * 9 / 16));
+  height: min(100vh, calc(100vw * 16 / 9));
+  aspect-ratio: 9 / 16;
+  overflow: hidden;
+  background: #050a18;
+  box-shadow: 0 24px 80px rgba(0, 0, 0, 0.72);
+  touch-action: none;
+}
+
+#canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.controls {
+  position: absolute;
+  right: 16px;
+  bottom: 16px;
+  z-index: 4;
+  pointer-events: auto;
+}
+
+.play-toggle {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  border: 1px solid rgba(210, 226, 255, 0.2);
+  background: rgba(8, 14, 30, 0.42);
+  color: rgba(235, 242, 255, 0.85);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  opacity: 0.45;
+  transition: opacity 0.2s ease, background 0.2s ease;
+}
+
+.play-toggle:hover,
+.play-toggle:focus-visible {
+  opacity: 0.92;
+  background: rgba(16, 26, 52, 0.72);
+  outline: none;
+}
+
+.play-toggle .icon-pause {
+  display: inline-flex;
+  gap: 3px;
+}
+
+.play-toggle .icon-pause::before,
+.play-toggle .icon-pause::after {
+  content: "";
+  display: block;
+  width: 2.5px;
+  height: 11px;
+  border-radius: 1px;
+  background: currentColor;
+}
+
+.play-toggle .icon-play {
+  display: none;
+  width: 0;
+  height: 0;
+  margin-left: 2px;
+  border-style: solid;
+  border-width: 5.5px 0 5.5px 9.5px;
+  border-color: transparent transparent transparent currentColor;
+}
+
+.play-toggle.paused .icon-pause,
+body.paused .play-toggle .icon-pause {
+  display: none;
+}
+
+.play-toggle.paused .icon-play,
+body.paused .play-toggle .icon-play {
+  display: block;
+}

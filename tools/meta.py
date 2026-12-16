@@ -121,6 +121,7 @@ SLUGS={
  'FA-108':'fa-108-agar-cyanotype-grown-letterforms',
  'FA-109':'fa-109-duckweed-reverse-forming-frames',
  'FA-110':'fa-110-glowing-papercraft-winter-village',
+ 'FA-111':'fa-111-inflatable-monoliths-night-glow',
 }
 REQUIRED=['id','slug','title_zh','source.url','preview','entry','published']
 SHOT=os.path.join(os.path.dirname(os.path.abspath(__file__)),'shot.sh')
