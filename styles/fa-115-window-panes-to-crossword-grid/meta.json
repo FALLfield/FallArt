@@ -1,0 +1,49 @@
+{
+  "id": "FA-115",
+  "slug": "fa-115-window-panes-to-crossword-grid",
+  "title_zh": "把窗格一路推成填字格",
+  "title_en": "Zooming Window Panes Into a Crossword Grid",
+  "tags": {
+    "technique": [
+      "拼贴与手绘",
+      "程序化纹理"
+    ],
+    "use": [
+      "开场与片头",
+      "背景与转场"
+    ],
+    "tech": [
+      "canvas2d",
+      "css"
+    ]
+  },
+  "tech": [
+    "HTML",
+    "CSS",
+    "Canvas 2D",
+    "JavaScript"
+  ],
+  "source": {
+    "label": "Motionographer · Nexus Studios 为 Playgrounds In Motion 设计的开场片头",
+    "url": "https://motionographer.com/news/nexus-studios-unveils-opening-titles-for-playgrounds-in-motion/",
+    "note": "只复刻风格，未用原素材"
+  },
+  "preview": "example.png",
+  "thumb": "thumb.webp",
+  "entry": "demo/index.html",
+  "interactive": false,
+  "needs_mic": false,
+  "license": "MIT",
+  "license_note": "MIT 仅指本仓库复刻代码；原作版权归原作者，未使用原作素材",
+  "date": "2026-12-16",
+  "published": false,
+  "remake": false,
+  "review": "ref",
+  "duration_sec": 8,
+  "shot_times": [
+    0.4,
+    4,
+    7.2
+  ],
+  "representative_time": 7.2
+}

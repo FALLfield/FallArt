@@ -1,6 +1,6 @@
 # 总索引
 
-更新：见 git log。共 114 张风格卡；已复刻 114；静态检查通过 114。
+更新：见 git log。共 115 张风格卡；已复刻 115；静态检查通过 115。
 
 | 编号 | 名字 | 复刻状态 | 入口文件 | Codex 耗时(秒) | 静态检查 |
 |---|---|---|---|---|---|
@@ -118,3 +118,4 @@
 | FA-112 | 浮雕逐帧演变的香水片 | 已复刻 | [Demo](styles/fa-112-bas-relief-frame-morph-fragrance/demo/index.html) · [SKILL.md](styles/fa-112-bas-relief-frame-morph-fragrance/SKILL.md) | 1027 | 通过 |
 | FA-113 | 蓝布上的城市一针一针往后跑 | 已复刻 | [Demo](styles/fa-113-stitched-indigo-embroidery-city-run/demo/index.html) · [SKILL.md](styles/fa-113-stitched-indigo-embroidery-city-run/SKILL.md) | 622 | 通过 |
 | FA-114 | 水彩画里还在出炉的面包 | 已复刻 | [Demo](styles/fa-114-watercolor-bakery-ripple-world/demo/index.html) · [SKILL.md](styles/fa-114-watercolor-bakery-ripple-world/SKILL.md) | 993 | 通过 |
+| FA-115 | 把窗格一路推成填字格 | 已复刻 | [Demo](styles/fa-115-window-panes-to-crossword-grid/demo/index.html) · [SKILL.md](styles/fa-115-window-panes-to-crossword-grid/SKILL.md) | 709 | 通过 |
