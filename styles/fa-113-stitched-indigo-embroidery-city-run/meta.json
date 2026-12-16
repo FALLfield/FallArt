@@ -1,0 +1,49 @@
+{
+  "id": "FA-113",
+  "slug": "fa-113-stitched-indigo-embroidery-city-run",
+  "title_zh": "蓝布上的城市一针一针往后跑",
+  "title_en": "Stitched Cross-Stitch Night Ferry Running Stitch by Stitch",
+  "tags": {
+    "technique": [
+      "程序化纹理",
+      "拼贴与手绘"
+    ],
+    "use": [
+      "开场与片头",
+      "讲 AI 原理"
+    ],
+    "tech": [
+      "canvas2d",
+      "css"
+    ]
+  },
+  "tech": [
+    "HTML",
+    "CSS",
+    "Canvas 2D",
+    "JavaScript"
+  ],
+  "source": {
+    "label": "Stash Media · Blinkink × London Embroidery Studio 逐帧刺绣动画",
+    "url": "https://www.stashmedia.tv/blinkink-stitches-up-london-fashion-week-for-burberry/",
+    "note": "只复刻风格，未用原素材"
+  },
+  "preview": "example.png",
+  "thumb": "thumb.webp",
+  "entry": "demo/index.html",
+  "interactive": false,
+  "needs_mic": false,
+  "license": "MIT",
+  "license_note": "MIT 仅指本仓库复刻代码；原作版权归原作者，未使用原作素材",
+  "date": "2026-12-16",
+  "published": false,
+  "remake": false,
+  "review": "ref",
+  "duration_sec": 8,
+  "shot_times": [
+    0.4,
+    4,
+    7.2
+  ],
+  "representative_time": 4
+}
