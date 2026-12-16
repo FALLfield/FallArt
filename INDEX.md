@@ -1,6 +1,6 @@
 # 总索引
 
-更新：见 git log。共 113 张风格卡；已复刻 113；静态检查通过 113。
+更新：见 git log。共 114 张风格卡；已复刻 114；静态检查通过 114。
 
 | 编号 | 名字 | 复刻状态 | 入口文件 | Codex 耗时(秒) | 静态检查 |
 |---|---|---|---|---|---|
@@ -117,3 +117,4 @@
 | FA-111 | 充气巨石夜里发光 | 已复刻 | [Demo](styles/fa-111-inflatable-monoliths-night-glow/demo/index.html) · [SKILL.md](styles/fa-111-inflatable-monoliths-night-glow/SKILL.md) | 769 | 通过 |
 | FA-112 | 浮雕逐帧演变的香水片 | 已复刻 | [Demo](styles/fa-112-bas-relief-frame-morph-fragrance/demo/index.html) · [SKILL.md](styles/fa-112-bas-relief-frame-morph-fragrance/SKILL.md) | 1027 | 通过 |
 | FA-113 | 蓝布上的城市一针一针往后跑 | 已复刻 | [Demo](styles/fa-113-stitched-indigo-embroidery-city-run/demo/index.html) · [SKILL.md](styles/fa-113-stitched-indigo-embroidery-city-run/SKILL.md) | 622 | 通过 |
+| FA-114 | 水彩画里还在出炉的面包 | 已复刻 | [Demo](styles/fa-114-watercolor-bakery-ripple-world/demo/index.html) · [SKILL.md](styles/fa-114-watercolor-bakery-ripple-world/SKILL.md) | 993 | 通过 |

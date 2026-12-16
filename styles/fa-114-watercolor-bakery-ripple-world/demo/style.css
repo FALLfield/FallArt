@@ -1,0 +1,135 @@
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html, body {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background: #ede6d6;
+  font-family: "Songti SC", "STSong", "Noto Serif CJK SC", "Source Han Serif SC", "SimSun", Georgia, serif;
+  color: #553d30;
+  -webkit-font-smoothing: antialiased;
+  user-select: none;
+}
+
+.viewport {
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: radial-gradient(circle at 50% 42%, #f7f2e5 0%, #e6decc 100%);
+}
+
+.stage {
+  position: relative;
+  aspect-ratio: 9 / 16;
+  height: min(100vh, calc(100vw * 16 / 9));
+  width: min(100vw, calc(100vh * 9 / 16));
+  overflow: hidden;
+  background: #f5eedb;
+  box-shadow: 0 24px 64px rgba(72, 52, 38, 0.18);
+}
+
+#scene {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+#scene.interactive-hover {
+  cursor: pointer;
+}
+
+.hud {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  padding: 2.5% 4.2%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  pointer-events: none;
+  z-index: 4;
+}
+
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.42em;
+  color: rgba(84, 58, 44, 0.78);
+  letter-spacing: 0.14em;
+  font-size: clamp(11px, 2.5vh, 17px);
+  font-weight: 500;
+  text-shadow: 0 1px 0 rgba(255, 250, 238, 0.7);
+}
+
+.brand-icon {
+  width: 1.05em;
+  height: 1.05em;
+  opacity: 0.85;
+  flex-shrink: 0;
+}
+
+.brand-title {
+  line-height: 1;
+}
+
+.controls {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45em;
+  pointer-events: auto;
+}
+
+.icon-btn {
+  width: clamp(24px, 3.3vh, 32px);
+  height: clamp(24px, 3.3vh, 32px);
+  border-radius: 50%;
+  border: 1px solid rgba(88, 62, 46, 0.32);
+  background: rgba(255, 250, 238, 0.34);
+  color: rgba(84, 58, 44, 0.78);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  padding: 0;
+  outline: none;
+}
+
+.icon-btn:hover {
+  background: rgba(255, 250, 238, 0.62);
+  border-color: rgba(88, 62, 46, 0.56);
+}
+
+.icon-btn:focus-visible {
+  box-shadow: 0 0 0 2px rgba(40, 74, 152, 0.45);
+}
+
+.icon-btn svg {
+  width: 54%;
+  height: 54%;
+  display: block;
+}
+
+#sound[aria-pressed="true"] .mute-slash {
+  display: none;
+}
+
+#play .icon-play {
+  display: none;
+}
+
+#play.paused .icon-pause,
+body.paused #play .icon-pause {
+  display: none;
+}
+
+#play.paused .icon-play,
+body.paused #play .icon-play {
+  display: block;
+}

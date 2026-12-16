@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-reduced-motion-t="10.8">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>雨后洗衣店 · 水彩倒影习作</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="viewport">
+    <div class="stage" id="stage" aria-label="雨后洗衣店水彩动画舞台">
+      <canvas id="scene" width="1080" height="1920"></canvas>
+
+      <header class="hud" aria-label="画面抬头与控制">
+        <div class="brand" aria-label="习作标题">
+          <svg class="brand-icon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true">
+            <path d="M12 2.4C12 2.4 5.8 10.1 5.8 14.8C5.8 18.4 8.6 21.2 12 21.2C15.4 21.2 18.2 18.4 18.2 14.8C18.2 10.1 12 2.4 12 2.4ZM9.7 15.6C9.5 14.1 10.3 12.1 11.4 10.3C10.9 12.4 10.7 14.3 11.2 15.8C11.4 16.5 10.9 17.1 10.3 16.8C9.9 16.6 9.8 16.1 9.7 15.6Z" fill="currentColor"/>
+          </svg>
+          <span class="brand-title">雨后洗衣店</span>
+        </div>
+
+        <div class="controls">
+          <button id="sound" class="icon-btn" type="button" aria-label="开启声音" title="声音开关" aria-pressed="false">
+            <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true">
+              <path d="M14.5 4.2v10.1a3.1 3.1 0 1 1-1.6-2.7V6.6l-5.8 1.4v8.2a3.1 3.1 0 1 1-1.6-2.7V6.4l9-2.2z" fill="currentColor"/>
+              <line class="mute-slash" x1="4" y1="4" x2="20" y2="20" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+            </svg>
+          </button>
+          <button id="play" class="icon-btn play-toggle" type="button" aria-label="暂停动画" title="暂停" data-paused="false">
+            <svg class="icon-pause" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true">
+              <rect x="6.5" y="5.5" width="3.6" height="13" rx="1.4" fill="currentColor"/>
+              <rect x="13.9" y="5.5" width="3.6" height="13" rx="1.4" fill="currentColor"/>
+            </svg>
+            <svg class="icon-play" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true">
+              <path d="M8 5.6L18.5 12L8 18.4Z" fill="currentColor"/>
+            </svg>
+          </button>
+        </div>
+      </header>
+    </div>
+  </main>
+
+  <script src="seek.js"></script>
+  <script src="motion.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
