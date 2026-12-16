@@ -2,7 +2,7 @@
 <p align="center"><strong>纯代码动态审美 Skill 库</strong><br>
 <em>Visual Style Skill Library</em></p>
 
-<p align="center"><sub>107 套看图复刻 Skill · 离线可运行 Demo · 零外部素材 · 零生图模型 · MIT 复刻代码</sub></p>
+<p align="center"><sub>117 套看图复刻 Skill · 离线可运行 Demo · 零外部素材 · 零生图模型 · MIT 复刻代码</sub></p>
 
 **如何使用本 Skill 库**　选中一件作品，打开「技法」，将对应的 `SKILL.md` 交给 Claude Code、Codex、Cursor 或 Antigravity。告诉它你的主题与输出尺寸，便可复用这套风格的构图、材质和运动节奏。
 
@@ -71,14 +71,14 @@
 - **可以停下来细看。** 所有演示都支持用 `?t=<秒>` 定帧，并响应系统的 `prefers-reduced-motion` 减弱动效偏好。
 - **技法可以复用。** 每份 `SKILL.md` 记录构图、配色、运动节奏、关键参数与常见失误。取用其中的「最短提示词模板」，换入自己的主题即可。
 
-## 风格目录 · 107 套
+## 风格目录 · 117 套
 
-107 套作品均已看图复刻，其中 99 套首次制作，8 套为早期作品的重制版。
+117 套作品均已看图复刻，其中 109 套首次制作，8 套为早期作品的重制版。
 
 展开任一分区即可浏览。「技法」打开手册，「Demo」链接到可在本地运行的 HTML 源文件。逐项复刻状态与静态检查结果见[总索引](INDEX.md)。
 
 <details>
-<summary><strong>动态视觉与商业片头</strong> · 74 套</summary>
+<summary><strong>动态视觉与商业片头</strong> · 84 套</summary>
 
 <table>
 <tr>
@@ -499,6 +499,62 @@
 <a href="styles/fa-107-backlit-zoetrope-stair-climb/SKILL.md"><img src="styles/fa-107-backlit-zoetrope-stair-climb/thumb.webp" alt="逆光下的机械手悬在面团上方，右侧的托盘逐级升高" width="320"></a><br>
 <sub>FA-107</sub><br><strong>透过逆光看人偶爬楼梯</strong><br><sub>Canvas 2D</sub><br>
 <a href="styles/fa-107-backlit-zoetrope-stair-climb/SKILL.md">技法</a> · <a href="styles/fa-107-backlit-zoetrope-stair-climb/demo/index.html">Demo</a>
+</td>
+<td width="33%" align="center" valign="top">
+<a href="styles/fa-108-agar-cyanotype-grown-letterforms/SKILL.md"><img src="styles/fa-108-agar-cyanotype-grown-letterforms/thumb.webp" alt="午夜靛蓝的琼脂上，脉络织满主字，下方四档标本依次显影" width="320"></a><br>
+<sub>FA-108</sub><br><strong>琼脂蓝晒长出来的字形</strong><br><sub>Canvas 2D</sub><br>
+<a href="styles/fa-108-agar-cyanotype-grown-letterforms/SKILL.md">技法</a> · <a href="styles/fa-108-agar-cyanotype-grown-letterforms/demo/index.html">Demo</a>
+</td>
+</tr>
+<tr>
+<td width="33%" align="center" valign="top">
+<a href="styles/fa-109-duckweed-reverse-forming-frames/SKILL.md"><img src="styles/fa-109-duckweed-reverse-forming-frames/thumb.webp" alt="浮萍让出清晰字缝，树影和枯叶压在湿润高光上" width="320"></a><br>
+<sub>FA-109</sub><br><strong>浮萍倒放成形</strong><br><sub>Canvas 2D</sub><br>
+<a href="styles/fa-109-duckweed-reverse-forming-frames/SKILL.md">技法</a> · <a href="styles/fa-109-duckweed-reverse-forming-frames/demo/index.html">Demo</a>
+</td>
+<td width="33%" align="center" valign="top">
+<a href="styles/fa-110-glowing-papercraft-winter-village/SKILL.md"><img src="styles/fa-110-glowing-papercraft-winter-village/thumb.webp" alt="纸窗透出暖光，纸货车停在近景，夜空悬着金箔月牙" width="320"></a><br>
+<sub>FA-110</sub><br><strong>会发光的纸雕圣诞村</strong><br><sub>Canvas 2D</sub><br>
+<a href="styles/fa-110-glowing-papercraft-winter-village/SKILL.md">技法</a> · <a href="styles/fa-110-glowing-papercraft-winter-village/demo/index.html">Demo</a>
+</td>
+<td width="33%" align="center" valign="top">
+<a href="styles/fa-111-inflatable-monoliths-night-glow/SKILL.md"><img src="styles/fa-111-inflatable-monoliths-night-glow/thumb.webp" alt="六座充气巨石从内部发光，彩色倒影拉在石板地上" width="320"></a><br>
+<sub>FA-111</sub><br><strong>充气巨石夜里发光</strong><br><sub>Canvas 2D</sub><br>
+<a href="styles/fa-111-inflatable-monoliths-night-glow/SKILL.md">技法</a> · <a href="styles/fa-111-inflatable-monoliths-night-glow/demo/index.html">Demo</a>
+</td>
+</tr>
+<tr>
+<td width="33%" align="center" valign="top">
+<a href="styles/fa-112-bas-relief-frame-morph-fragrance/SKILL.md"><img src="styles/fa-112-bas-relief-frame-morph-fragrance/thumb.webp" alt="香水瓶从石拱中心破出，裂纹旁是切面瓶盖" width="320"></a><br>
+<sub>FA-112</sub><br><strong>浮雕逐帧演变的香水片</strong><br><sub>Canvas 2D</sub><br>
+<a href="styles/fa-112-bas-relief-frame-morph-fragrance/SKILL.md">技法</a> · <a href="styles/fa-112-bas-relief-frame-morph-fragrance/demo/index.html">Demo</a>
+</td>
+<td width="33%" align="center" valign="top">
+<a href="styles/fa-113-stitched-indigo-embroidery-city-run/SKILL.md"><img src="styles/fa-113-stitched-indigo-embroidery-city-run/thumb.webp" alt="渡船靠近灯塔，铁锈红斜纹布上的窗灯还亮着" width="320"></a><br>
+<sub>FA-113</sub><br><strong>蓝布上的城市一针一针往后跑</strong><br><sub>Canvas 2D</sub><br>
+<a href="styles/fa-113-stitched-indigo-embroidery-city-run/SKILL.md">技法</a> · <a href="styles/fa-113-stitched-indigo-embroidery-city-run/demo/index.html">Demo</a>
+</td>
+<td width="33%" align="center" valign="top">
+<a href="styles/fa-114-watercolor-bakery-ripple-world/SKILL.md"><img src="styles/fa-114-watercolor-bakery-ripple-world/thumb.webp" alt="岸上衬衣保持纯白，水下倒影整件晕成靛蓝" width="320"></a><br>
+<sub>FA-114</sub><br><strong>水彩画里还在出炉的面包</strong><br><sub>Canvas 2D · Web Audio</sub><br>
+<a href="styles/fa-114-watercolor-bakery-ripple-world/SKILL.md">技法</a> · <a href="styles/fa-114-watercolor-bakery-ripple-world/demo/index.html">Demo</a>
+</td>
+</tr>
+<tr>
+<td width="33%" align="center" valign="top">
+<a href="styles/fa-115-window-panes-to-crossword-grid/SKILL.md"><img src="styles/fa-115-window-panes-to-crossword-grid/thumb.webp" alt="珊瑚红的「收工」压在填字格上，字缝透出日期" width="320"></a><br>
+<sub>FA-115</sub><br><strong>把窗格一路推成填字格</strong><br><sub>Canvas 2D</sub><br>
+<a href="styles/fa-115-window-panes-to-crossword-grid/SKILL.md">技法</a> · <a href="styles/fa-115-window-panes-to-crossword-grid/demo/index.html">Demo</a>
+</td>
+<td width="33%" align="center" valign="top">
+<a href="styles/fa-116-three-row-pixel-block-wayfinding/SKILL.md"><img src="styles/fa-116-three-row-pixel-block-wayfinding/thumb.webp" alt="走廊仰视，黑轨上三排墨绿方块拼出「静」" width="320"></a><br>
+<sub>FA-116</sub><br><strong>三排方块拼出一块路牌</strong><br><sub>Canvas 2D</sub><br>
+<a href="styles/fa-116-three-row-pixel-block-wayfinding/SKILL.md">技法</a> · <a href="styles/fa-116-three-row-pixel-block-wayfinding/demo/index.html">Demo</a>
+</td>
+<td width="33%" align="center" valign="top">
+<a href="styles/fa-117-specimen-clamp-candy-inspection/SKILL.md"><img src="styles/fa-117-specimen-clamp-candy-inspection/thumb.webp" alt="侧光扫过居中的焦糖纽扣，镊子滚花停在边缘" width="320"></a><br>
+<sub>FA-117</sub><br><strong>被夹上检验台的糖</strong><br><sub>Canvas 2D</sub><br>
+<a href="styles/fa-117-specimen-clamp-candy-inspection/SKILL.md">技法</a> · <a href="styles/fa-117-specimen-clamp-candy-inspection/demo/index.html">Demo</a>
 </td>
 </tr>
 </table>
