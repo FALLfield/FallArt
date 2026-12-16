@@ -1,6 +1,6 @@
 # 总索引
 
-更新：见 git log。共 111 张风格卡；已复刻 111；静态检查通过 111。
+更新：见 git log。共 112 张风格卡；已复刻 112；静态检查通过 112。
 
 | 编号 | 名字 | 复刻状态 | 入口文件 | Codex 耗时(秒) | 静态检查 |
 |---|---|---|---|---|---|
@@ -115,3 +115,4 @@
 | FA-109 | 浮萍倒放成形 | 已复刻 | [Demo](styles/fa-109-duckweed-reverse-forming-frames/demo/index.html) · [SKILL.md](styles/fa-109-duckweed-reverse-forming-frames/SKILL.md) | 1243 | 通过 |
 | FA-110 | 会发光的纸雕圣诞村 | 已复刻 | [Demo](styles/fa-110-glowing-papercraft-winter-village/demo/index.html) · [SKILL.md](styles/fa-110-glowing-papercraft-winter-village/SKILL.md) | 922 | 通过 |
 | FA-111 | 充气巨石夜里发光 | 已复刻 | [Demo](styles/fa-111-inflatable-monoliths-night-glow/demo/index.html) · [SKILL.md](styles/fa-111-inflatable-monoliths-night-glow/SKILL.md) | 769 | 通过 |
+| FA-112 | 浮雕逐帧演变的香水片 | 已复刻 | [Demo](styles/fa-112-bas-relief-frame-morph-fragrance/demo/index.html) · [SKILL.md](styles/fa-112-bas-relief-frame-morph-fragrance/SKILL.md) | 1027 | 通过 |
