@@ -1,6 +1,6 @@
 # 总索引
 
-更新：见 git log。共 109 张风格卡；已复刻 109；静态检查通过 109。
+更新：见 git log。共 110 张风格卡；已复刻 110；静态检查通过 110。
 
 | 编号 | 名字 | 复刻状态 | 入口文件 | Codex 耗时(秒) | 静态检查 |
 |---|---|---|---|---|---|
@@ -113,3 +113,4 @@
 | FA-107 | 透过逆光看人偶爬楼梯 | 已复刻 | [Demo](styles/fa-107-backlit-zoetrope-stair-climb/demo/index.html) · [SKILL.md](styles/fa-107-backlit-zoetrope-stair-climb/SKILL.md) | 701 | 通过 |
 | FA-108 | 琼脂蓝晒长出来的字形 | 已复刻 | [Demo](styles/fa-108-agar-cyanotype-grown-letterforms/demo/index.html) · [SKILL.md](styles/fa-108-agar-cyanotype-grown-letterforms/SKILL.md) | 973 | 通过 |
 | FA-109 | 浮萍倒放成形 | 已复刻 | [Demo](styles/fa-109-duckweed-reverse-forming-frames/demo/index.html) · [SKILL.md](styles/fa-109-duckweed-reverse-forming-frames/SKILL.md) | 1243 | 通过 |
+| FA-110 | 会发光的纸雕圣诞村 | 已复刻 | [Demo](styles/fa-110-glowing-papercraft-winter-village/demo/index.html) · [SKILL.md](styles/fa-110-glowing-papercraft-winter-village/SKILL.md) | 922 | 通过 |
