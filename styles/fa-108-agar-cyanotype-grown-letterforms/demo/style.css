@@ -1,0 +1,22 @@
+* {
+  box-sizing: border-box;
+}
+
+html, body {
+  margin: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background: #dceeff;
+}
+
+body {
+  display: grid;
+  place-items: center;
+}
+
+canvas#stage {
+  display: block;
+  width: min(100vw, 56.25vh);
+  height: min(177.77777778vw, 100vh);
+}

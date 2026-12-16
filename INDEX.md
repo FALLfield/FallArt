@@ -1,6 +1,6 @@
 # 总索引
 
-更新：见 git log。共 107 张风格卡；已复刻 107；静态检查通过 107。
+更新：见 git log。共 108 张风格卡；已复刻 108；静态检查通过 108。
 
 | 编号 | 名字 | 复刻状态 | 入口文件 | Codex 耗时(秒) | 静态检查 |
 |---|---|---|---|---|---|
@@ -111,3 +111,4 @@
 | FA-105 | 滚到底，字母被弹了起来 | 已复刻 | [Demo](styles/fa-105-scroll-end-elastic-letter-bounce/demo/index.html) · [SKILL.md](styles/fa-105-scroll-end-elastic-letter-bounce/SKILL.md) | 971 | 通过 |
 | FA-106 | 把餐巾纸装订成同样大的书 | 已复刻 | [Demo](styles/fa-106-bound-napkin-fan-specimen-book/demo/index.html) · [SKILL.md](styles/fa-106-bound-napkin-fan-specimen-book/SKILL.md) | 1244 | 通过 |
 | FA-107 | 透过逆光看人偶爬楼梯 | 已复刻 | [Demo](styles/fa-107-backlit-zoetrope-stair-climb/demo/index.html) · [SKILL.md](styles/fa-107-backlit-zoetrope-stair-climb/SKILL.md) | 701 | 通过 |
+| FA-108 | 琼脂蓝晒长出来的字形 | 已复刻 | [Demo](styles/fa-108-agar-cyanotype-grown-letterforms/demo/index.html) · [SKILL.md](styles/fa-108-agar-cyanotype-grown-letterforms/SKILL.md) | 973 | 通过 |
