@@ -127,6 +127,7 @@ SLUGS={
  'FA-114':'fa-114-watercolor-bakery-ripple-world',
  'FA-115':'fa-115-window-panes-to-crossword-grid',
  'FA-116':'fa-116-three-row-pixel-block-wayfinding',
+ 'FA-117':'fa-117-specimen-clamp-candy-inspection',
 }
 REQUIRED=['id','slug','title_zh','source.url','preview','entry','published']
 SHOT=os.path.join(os.path.dirname(os.path.abspath(__file__)),'shot.sh')

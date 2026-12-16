@@ -1,0 +1,48 @@
+{
+  "id": "FA-117",
+  "slug": "fa-117-specimen-clamp-candy-inspection",
+  "title_zh": "被夹上检验台的糖",
+  "title_en": "Specimen-Clamp Macro Studio Still Life",
+  "tags": {
+    "technique": [
+      "程序化纹理"
+    ],
+    "use": [
+      "开场与片头",
+      "讲 AI 原理"
+    ],
+    "tech": [
+      "canvas2d",
+      "css"
+    ]
+  },
+  "tech": [
+    "HTML",
+    "CSS",
+    "Canvas 2D",
+    "JavaScript"
+  ],
+  "source": {
+    "label": "ByElectra（Adriana Mora & Cèlia Pladevall）· It’s Nice That 商业棚拍微距静物",
+    "url": "https://www.itsnicethat.com/articles/adriana-mora-celia-pladevall-commercial-candy-photography-project-010625",
+    "note": "只复刻风格，未用原素材"
+  },
+  "preview": "example.png",
+  "thumb": "thumb.webp",
+  "entry": "demo/index.html",
+  "interactive": true,
+  "needs_mic": false,
+  "license": "MIT",
+  "license_note": "MIT 仅指本仓库复刻代码；原作版权归原作者，未使用原作素材",
+  "date": "2026-12-16",
+  "published": false,
+  "remake": false,
+  "review": "ref",
+  "duration_sec": 12,
+  "shot_times": [
+    0.6,
+    6,
+    10.8
+  ],
+  "representative_time": 6
+}

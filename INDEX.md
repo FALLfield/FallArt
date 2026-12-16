@@ -1,6 +1,6 @@
 # 总索引
 
-更新：见 git log。共 116 张风格卡；已复刻 116；静态检查通过 116。
+更新：见 git log。共 117 张风格卡；已复刻 117；静态检查通过 117。
 
 | 编号 | 名字 | 复刻状态 | 入口文件 | Codex 耗时(秒) | 静态检查 |
 |---|---|---|---|---|---|
@@ -120,3 +120,4 @@
 | FA-114 | 水彩画里还在出炉的面包 | 已复刻 | [Demo](styles/fa-114-watercolor-bakery-ripple-world/demo/index.html) · [SKILL.md](styles/fa-114-watercolor-bakery-ripple-world/SKILL.md) | 993 | 通过 |
 | FA-115 | 把窗格一路推成填字格 | 已复刻 | [Demo](styles/fa-115-window-panes-to-crossword-grid/demo/index.html) · [SKILL.md](styles/fa-115-window-panes-to-crossword-grid/SKILL.md) | 709 | 通过 |
 | FA-116 | 三排方块拼出一块路牌 | 已复刻 | [Demo](styles/fa-116-three-row-pixel-block-wayfinding/demo/index.html) · [SKILL.md](styles/fa-116-three-row-pixel-block-wayfinding/SKILL.md) | 816 | 通过 |
+| FA-117 | 被夹上检验台的糖 | 已复刻 | [Demo](styles/fa-117-specimen-clamp-candy-inspection/demo/index.html) · [SKILL.md](styles/fa-117-specimen-clamp-candy-inspection/SKILL.md) | 693 | 通过 |

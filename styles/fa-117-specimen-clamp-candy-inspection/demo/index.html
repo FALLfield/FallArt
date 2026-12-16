@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-reduced-motion-t="6">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>FA-117 · 一颗纽扣的质检</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="viewport" aria-label="一颗纽扣的质检 · 商业棚拍微距静物动画">
+    <div class="stage" id="stage">
+      <canvas id="scene" width="1080" height="1920"></canvas>
+      <button
+        id="play"
+        class="play-toggle"
+        type="button"
+        aria-label="暂停"
+        title="暂停 / 播放 (Space)"
+        data-paused="false"
+      >
+        <svg class="icon-pause" viewBox="0 0 16 16" width="12" height="12" aria-hidden="true">
+          <rect x="3" y="2.5" width="3.2" height="11" rx="0.8" fill="currentColor" />
+          <rect x="9.8" y="2.5" width="3.2" height="11" rx="0.8" fill="currentColor" />
+        </svg>
+        <svg class="icon-play" viewBox="0 0 16 16" width="12" height="12" aria-hidden="true">
+          <path d="M4 2.5 L13.2 8 L4 13.5 Z" fill="currentColor" />
+        </svg>
+      </button>
+    </div>
+  </main>
+  <script src="seek.js"></script>
+  <script src="motion.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
