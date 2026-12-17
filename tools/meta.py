@@ -128,6 +128,11 @@ SLUGS={
  'FA-115':'fa-115-window-panes-to-crossword-grid',
  'FA-116':'fa-116-three-row-pixel-block-wayfinding',
  'FA-117':'fa-117-specimen-clamp-candy-inspection',
+ 'FA-118':'fa-118-screen-side-memory-ribbon',
+ 'FA-119':'fa-119-fraying-red-ribbon-archive',
+ 'FA-120':'fa-120-visible-wind-motion-language',
+ 'FA-122':'fa-122-river-bend-city-monogram',
+ 'FA-123':'fa-123-watercolor-bird-banknote-river',
 }
 REQUIRED=['id','slug','title_zh','source.url','preview','entry','published']
 SHOT=os.path.join(os.path.dirname(os.path.abspath(__file__)),'shot.sh')

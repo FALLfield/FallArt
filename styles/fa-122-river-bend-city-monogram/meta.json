@@ -1,0 +1,31 @@
+{
+  "id": "FA-122",
+  "slug": "fa-122-river-bend-city-monogram",
+  "title_zh": "藏在 B 里的河湾",
+  "title_en": "Bogen · River Bend City Monogram",
+  "tags": {
+    "technique": ["抽象几何与形状隐喻", "程序化纹理"],
+    "use": ["开场与片头", "背景与转场"],
+    "tech": ["canvas2d"]
+  },
+  "tech": ["HTML", "CSS", "Canvas 2D", "JavaScript"],
+  "source": {
+    "label": "Creative Boom · 城市字标中的河弯",
+    "url": "https://www.creativeboom.com/news/made-identity-brings-the-bend-of-the-rhine-into-basels-new-city-brand/",
+    "note": "仅参考设计手法，字形和河岸风景均为代码原创。"
+  },
+  "preview": "example.png",
+  "thumb": "thumb.webp",
+  "entry": "demo/index.html",
+  "interactive": false,
+  "needs_mic": false,
+  "license": "MIT",
+  "license_note": "MIT 仅适用于本仓库代码，参考作品版权归原作者。",
+  "date": "2026-12-17",
+  "published": false,
+  "remake": false,
+  "review": "ref",
+  "duration_sec": 12,
+  "shot_times": [1.8, 6, 10],
+  "representative_time": 6
+}

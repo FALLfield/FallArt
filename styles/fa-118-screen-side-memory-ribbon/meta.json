@@ -1,0 +1,31 @@
+{
+  "id": "FA-118",
+  "slug": "fa-118-screen-side-memory-ribbon",
+  "title_zh": "转过棱角的光",
+  "title_en": "Screen-Side Memory Ribbon",
+  "tags": {
+    "technique": ["粒子与颗粒", "程序化纹理"],
+    "use": ["讲 AI 原理", "开场与片头"],
+    "tech": ["canvas2d", "css"]
+  },
+  "tech": ["HTML", "CSS", "Canvas 2D", "JavaScript"],
+  "source": {
+    "label": "Volvox Labs · Astral Twin（OFFF Barcelona 2026） · Motionographer / Tim Thompson",
+    "url": "https://motionographer.com/2026/12/16/what-the-screen-remembers-volvox-labs-at-offf-barcelona-2026/",
+    "note": "只复刻风格，未用原素材"
+  },
+  "preview": "example.png",
+  "thumb": "thumb.webp",
+  "entry": "demo/index.html",
+  "interactive": true,
+  "needs_mic": false,
+  "license": "MIT",
+  "license_note": "MIT 仅指本仓库复刻代码，原作版权归原作者，未使用原作素材",
+  "date": "2026-12-17",
+  "published": false,
+  "remake": false,
+  "review": "ref",
+  "duration_sec": 12,
+  "shot_times": [1.1, 8.35, 10.65],
+  "representative_time": 1.1
+}

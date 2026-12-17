@@ -1,0 +1,31 @@
+{
+  "id": "FA-123",
+  "slug": "fa-123-watercolor-bird-banknote-river",
+  "title_zh": "翠羽掠过纸上河谷",
+  "title_en": "Kingfisher over a Paper Valley",
+  "tags": {
+    "technique": ["拼贴与手绘", "程序化纹理"],
+    "use": ["开场与片头", "背景与转场"],
+    "tech": ["canvas2d", "css"]
+  },
+  "tech": ["HTML", "CSS", "Canvas 2D", "JavaScript"],
+  "source": {
+    "label": "Atelier Goppel-Toperngpong · Rivers and Birds · Colossal",
+    "url": "https://www.thisiscolossal.com/2026/12/euro-redesign-birds-rivers-nature-atelier-goppel-toperngpong/",
+    "note": "参考水彩羽色、栖息地分层与纸面构成。画面由原创代码生成。"
+  },
+  "preview": "example.png",
+  "thumb": "thumb.webp",
+  "entry": "demo/index.html",
+  "interactive": false,
+  "needs_mic": false,
+  "license": "MIT",
+  "license_note": "MIT 仅指本仓库代码，原作版权归原作者，未使用原作素材",
+  "date": "2026-12-17",
+  "published": false,
+  "remake": false,
+  "review": "ref",
+  "duration_sec": 18,
+  "shot_times": [1, 7, 13],
+  "representative_time": 7
+}

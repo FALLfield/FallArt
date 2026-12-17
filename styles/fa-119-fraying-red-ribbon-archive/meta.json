@@ -1,0 +1,48 @@
+{
+  "id": "FA-119",
+  "slug": "fa-119-fraying-red-ribbon-archive",
+  "title_zh": "穿过旧城的红丝带",
+  "title_en": "Fraying Red Ribbon Archive",
+  "tags": {
+    "technique": [
+      "程序化纹理",
+      "粒子与颗粒"
+    ],
+    "use": [
+      "开场与片头",
+      "讲 AI 风险"
+    ],
+    "tech": [
+      "canvas2d"
+    ]
+  },
+  "tech": [
+    "HTML",
+    "CSS",
+    "Canvas 2D",
+    "JavaScript"
+  ],
+  "source": {
+    "label": "Motionographer · 1984 London · Humanity in War",
+    "url": "https://motionographer.com/quickie/1984-london-humanity-in-war/",
+    "note": "仅观察公开静帧的材质和构图，街景、丝带与印字均为原创。"
+  },
+  "preview": "example.png",
+  "thumb": "thumb.webp",
+  "entry": "demo/index.html",
+  "interactive": false,
+  "needs_mic": false,
+  "license": "MIT",
+  "license_note": "MIT 仅适用于原创代码，原作版权归原作者。",
+  "date": "2026-12-17",
+  "published": false,
+  "remake": false,
+  "review": "ref",
+  "duration_sec": 12,
+  "shot_times": [
+    1.6,
+    5.9,
+    10.2
+  ],
+  "representative_time": 5.9
+}

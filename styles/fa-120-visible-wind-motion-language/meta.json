@@ -1,0 +1,48 @@
+{
+  "id": "FA-120",
+  "slug": "fa-120-visible-wind-motion-language",
+  "title_zh": "风看不见，只看它让物体弯折、散开、再重组",
+  "title_en": "Visible Wind Motion Language",
+  "tags": {
+    "technique": [
+      "程序化纹理",
+      "抽象几何与形状隐喻"
+    ],
+    "use": [
+      "开场与片头",
+      "背景与转场"
+    ],
+    "tech": [
+      "canvas2d"
+    ]
+  },
+  "tech": [
+    "HTML",
+    "CSS",
+    "Canvas 2D",
+    "JavaScript"
+  ],
+  "source": {
+    "label": "Media.Work《Windborne》· Stash",
+    "url": "https://www.stashmedia.tv/watch-media-works-latest-motion-research-windborne/",
+    "note": "对照公开静帧提取受风形变与展陈光影规律，另作纸页装置《页间》，未使用原作素材。"
+  },
+  "preview": "example.png",
+  "thumb": "thumb.webp",
+  "entry": "demo/index.html",
+  "interactive": false,
+  "needs_mic": false,
+  "license": "MIT",
+  "license_note": "MIT 仅指本仓库复刻代码，原作版权归原作者。",
+  "date": "2026-12-17",
+  "published": false,
+  "remake": false,
+  "review": "ref",
+  "duration_sec": 12,
+  "shot_times": [
+    0.8,
+    6.1,
+    9.8
+  ],
+  "representative_time": 6.1
+}

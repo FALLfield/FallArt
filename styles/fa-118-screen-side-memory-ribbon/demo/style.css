@@ -1,0 +1,15 @@
+html, body {
+  margin: 0;
+  height: 100%;
+  background: #030608;
+}
+body {
+  display: grid;
+  place-items: center;
+}
+canvas {
+  width: min(100vw, 56.25vh);
+  aspect-ratio: 9 / 16;
+  display: block;
+  touch-action: manipulation;
+}
