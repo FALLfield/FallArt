@@ -2,7 +2,7 @@
 <p align="center"><strong>纯代码动态审美 Skill 库</strong><br>
 <em>Visual Style Skill Library</em></p>
 
-<p align="center"><sub>117 套看图复刻 Skill · 离线可运行 Demo · 零外部素材 · 零生图模型 · MIT 复刻代码</sub></p>
+<p align="center"><sub>122 套看图复刻 Skill · 离线可运行 Demo · 零外部素材 · 零生图模型 · MIT 复刻代码</sub></p>
 
 **如何使用本 Skill 库**　选中一件作品，打开「技法」，将对应的 `SKILL.md` 交给 Claude Code、Codex、Cursor 或 Antigravity。告诉它你的主题与输出尺寸，便可复用这套风格的构图、材质和运动节奏。
 
@@ -71,14 +71,14 @@
 - **可以停下来细看。** 所有演示都支持用 `?t=<秒>` 定帧，并响应系统的 `prefers-reduced-motion` 减弱动效偏好。
 - **技法可以复用。** 每份 `SKILL.md` 记录构图、配色、运动节奏、关键参数与常见失误。取用其中的「最短提示词模板」，换入自己的主题即可。
 
-## 风格目录 · 117 套
+## 风格目录 · 122 套
 
-117 套作品均已看图复刻，其中 109 套首次制作，8 套为早期作品的重制版。
+122 套作品均已看图复刻，其中 114 套首次制作，8 套为早期作品的重制版。
 
 展开任一分区即可浏览。「技法」打开手册，「Demo」链接到可在本地运行的 HTML 源文件。逐项复刻状态与静态检查结果见[总索引](INDEX.md)。
 
 <details>
-<summary><strong>动态视觉与商业片头</strong> · 84 套</summary>
+<summary><strong>动态视觉与商业片头</strong> · 89 套</summary>
 
 <table>
 <tr>
@@ -555,6 +555,35 @@
 <a href="styles/fa-117-specimen-clamp-candy-inspection/SKILL.md"><img src="styles/fa-117-specimen-clamp-candy-inspection/thumb.webp" alt="侧光扫过居中的焦糖纽扣，镊子滚花停在边缘" width="320"></a><br>
 <sub>FA-117</sub><br><strong>被夹上检验台的糖</strong><br><sub>Canvas 2D</sub><br>
 <a href="styles/fa-117-specimen-clamp-candy-inspection/SKILL.md">技法</a> · <a href="styles/fa-117-specimen-clamp-candy-inspection/demo/index.html">Demo</a>
+</td>
+</tr>
+<tr>
+<td width="33%" align="center" valign="top">
+<a href="styles/fa-118-screen-side-memory-ribbon/SKILL.md"><img src="styles/fa-118-screen-side-memory-ribbon/thumb.webp" alt="蓝光和金色粒子在黑色立柱的转角交错" width="320"></a><br>
+<sub>FA-118</sub><br><strong>转过棱角的光</strong><br><sub>Canvas 2D</sub><br>
+<a href="styles/fa-118-screen-side-memory-ribbon/SKILL.md">技法</a> · <a href="styles/fa-118-screen-side-memory-ribbon/demo/index.html">Demo</a>
+</td>
+<td width="33%" align="center" valign="top">
+<a href="styles/fa-119-fraying-red-ribbon-archive/SKILL.md"><img src="styles/fa-119-fraying-red-ribbon-archive/thumb.webp" alt="印着黑字的红丝带横穿雨窗，细线从边缘散开" width="320"></a><br>
+<sub>FA-119</sub><br><strong>穿过旧城的红丝带</strong><br><sub>Canvas 2D</sub><br>
+<a href="styles/fa-119-fraying-red-ribbon-archive/SKILL.md">技法</a> · <a href="styles/fa-119-fraying-red-ribbon-archive/demo/index.html">Demo</a>
+</td>
+<td width="33%" align="center" valign="top">
+<a href="styles/fa-120-visible-wind-motion-language/SKILL.md"><img src="styles/fa-120-visible-wind-motion-language/thumb.webp" alt="朱红与象牙白的纸页乘风卷向海面上空" width="320"></a><br>
+<sub>FA-120</sub><br><strong>风看不见，只看它让物体弯折、散开、再重组</strong><br><sub>Canvas 2D</sub><br>
+<a href="styles/fa-120-visible-wind-motion-language/SKILL.md">技法</a> · <a href="styles/fa-120-visible-wind-motion-language/demo/index.html">Demo</a>
+</td>
+</tr>
+<tr>
+<td width="33%" align="center" valign="top">
+<a href="styles/fa-122-river-bend-city-monogram/SKILL.md"><img src="styles/fa-122-river-bend-city-monogram/thumb.webp" alt="黄色字标沿着河湾绕过夕阳下的石桥" width="320"></a><br>
+<sub>FA-122</sub><br><strong>藏在 B 里的河湾</strong><br><sub>Canvas 2D</sub><br>
+<a href="styles/fa-122-river-bend-city-monogram/SKILL.md">技法</a> · <a href="styles/fa-122-river-bend-city-monogram/demo/index.html">Demo</a>
+</td>
+<td width="33%" align="center" valign="top">
+<a href="styles/fa-123-watercolor-bird-banknote-river/SKILL.md"><img src="styles/fa-123-watercolor-bird-banknote-river/thumb.webp" alt="蓝绿色翠鸟展翅掠过纸币上的山谷与河流" width="320"></a><br>
+<sub>FA-123</sub><br><strong>翠羽掠过纸上河谷</strong><br><sub>Canvas 2D</sub><br>
+<a href="styles/fa-123-watercolor-bird-banknote-river/SKILL.md">技法</a> · <a href="styles/fa-123-watercolor-bird-banknote-river/demo/index.html">Demo</a>
 </td>
 </tr>
 </table>

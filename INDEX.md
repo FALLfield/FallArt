@@ -1,6 +1,6 @@
 # 总索引
 
-更新：见 git log。共 117 张风格卡；已复刻 117；静态检查通过 117。
+更新：见 git log。共 122 张风格卡；已复刻 122；静态检查通过 122。
 
 | 编号 | 名字 | 复刻状态 | 入口文件 | Codex 耗时(秒) | 静态检查 |
 |---|---|---|---|---|---|
@@ -121,3 +121,8 @@
 | FA-115 | 把窗格一路推成填字格 | 已复刻 | [Demo](styles/fa-115-window-panes-to-crossword-grid/demo/index.html) · [SKILL.md](styles/fa-115-window-panes-to-crossword-grid/SKILL.md) | 709 | 通过 |
 | FA-116 | 三排方块拼出一块路牌 | 已复刻 | [Demo](styles/fa-116-three-row-pixel-block-wayfinding/demo/index.html) · [SKILL.md](styles/fa-116-three-row-pixel-block-wayfinding/SKILL.md) | 816 | 通过 |
 | FA-117 | 被夹上检验台的糖 | 已复刻 | [Demo](styles/fa-117-specimen-clamp-candy-inspection/demo/index.html) · [SKILL.md](styles/fa-117-specimen-clamp-candy-inspection/SKILL.md) | 693 | 通过 |
+| FA-118 | 转过棱角的光 | 已复刻 | [Demo](styles/fa-118-screen-side-memory-ribbon/demo/index.html) · [SKILL.md](styles/fa-118-screen-side-memory-ribbon/SKILL.md) | - | 通过 |
+| FA-119 | 穿过旧城的红丝带 | 已复刻 | [Demo](styles/fa-119-fraying-red-ribbon-archive/demo/index.html) · [SKILL.md](styles/fa-119-fraying-red-ribbon-archive/SKILL.md) | - | 通过 |
+| FA-120 | 风看不见，只看它让物体弯折、散开、再重组 | 已复刻 | [Demo](styles/fa-120-visible-wind-motion-language/demo/index.html) · [SKILL.md](styles/fa-120-visible-wind-motion-language/SKILL.md) | - | 通过 |
+| FA-122 | 藏在 B 里的河湾 | 已复刻 | [Demo](styles/fa-122-river-bend-city-monogram/demo/index.html) · [SKILL.md](styles/fa-122-river-bend-city-monogram/SKILL.md) | - | 通过 |
+| FA-123 | 翠羽掠过纸上河谷 | 已复刻 | [Demo](styles/fa-123-watercolor-bird-banknote-river/demo/index.html) · [SKILL.md](styles/fa-123-watercolor-bird-banknote-river/SKILL.md) | - | 通过 |
