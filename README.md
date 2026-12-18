@@ -2,7 +2,7 @@
 <p align="center"><strong>纯代码动态审美 Skill 库</strong><br>
 <em>Visual Style Skill Library</em></p>
 
-<p align="center"><sub>122 套看图复刻 Skill · 离线可运行 Demo · 零外部素材 · 零生图模型 · MIT 复刻代码</sub></p>
+<p align="center"><sub>126 套看图复刻 Skill · 离线可运行 Demo · 零外部素材 · 零生图模型 · MIT 复刻代码</sub></p>
 
 **如何使用本 Skill 库**　选中一件作品，打开「技法」，将对应的 `SKILL.md` 交给 Claude Code、Codex、Cursor 或 Antigravity。告诉它你的主题与输出尺寸，便可复用这套风格的构图、材质和运动节奏。
 
@@ -71,14 +71,14 @@
 - **可以停下来细看。** 所有演示都支持用 `?t=<秒>` 定帧，并响应系统的 `prefers-reduced-motion` 减弱动效偏好。
 - **技法可以复用。** 每份 `SKILL.md` 记录构图、配色、运动节奏、关键参数与常见失误。取用其中的「最短提示词模板」，换入自己的主题即可。
 
-## 风格目录 · 122 套
+## 风格目录 · 126 套
 
-122 套作品均已看图复刻，其中 114 套首次制作，8 套为早期作品的重制版。
+126 套作品均已看图复刻，其中 118 套首次制作，8 套为早期作品的重制版（FA-034 至 FA-040、FA-043）。因来源网站的反爬限制，FA-121 和 FA-126 留空，后续编号保持不变。
 
 展开任一分区即可浏览。「技法」打开手册，「Demo」链接到可在本地运行的 HTML 源文件。逐项复刻状态与静态检查结果见[总索引](INDEX.md)。
 
 <details>
-<summary><strong>动态视觉与商业片头</strong> · 89 套</summary>
+<summary><strong>动态视觉与商业片头</strong> · 93 套</summary>
 
 <table>
 <tr>
@@ -584,6 +584,28 @@
 <a href="styles/fa-123-watercolor-bird-banknote-river/SKILL.md"><img src="styles/fa-123-watercolor-bird-banknote-river/thumb.webp" alt="蓝绿色翠鸟展翅掠过纸币上的山谷与河流" width="320"></a><br>
 <sub>FA-123</sub><br><strong>翠羽掠过纸上河谷</strong><br><sub>Canvas 2D</sub><br>
 <a href="styles/fa-123-watercolor-bird-banknote-river/SKILL.md">技法</a> · <a href="styles/fa-123-watercolor-bird-banknote-river/demo/index.html">Demo</a>
+</td>
+<td width="33%" align="center" valign="top">
+<a href="styles/fa-124-nocturne-diorama-collage/SKILL.md"><img src="styles/fa-124-nocturne-diorama-collage/thumb.webp" alt="夜蛾在月光照亮的拱廊中展翅，烛光映着黄铜钥匙和怀表" width="320"></a><br>
+<sub>FA-124</sub><br><strong>夜蛾与钟表匠的长廊</strong><br><sub>Canvas 2D</sub><br>
+<a href="styles/fa-124-nocturne-diorama-collage/SKILL.md">技法</a> · <a href="styles/fa-124-nocturne-diorama-collage/demo/index.html">Demo</a>
+</td>
+</tr>
+<tr>
+<td width="33%" align="center" valign="top">
+<a href="styles/fa-125-embroidered-photo-tactile/SKILL.md"><img src="styles/fa-125-embroidered-photo-tactile/thumb.webp" alt="橙白锦鲤游过深绿池水，鱼鳞与涟漪化作彩色针脚" width="320"></a><br>
+<sub>FA-125</sub><br><strong>锦鲤游过相纸</strong><br><sub>Canvas 2D</sub><br>
+<a href="styles/fa-125-embroidered-photo-tactile/SKILL.md">技法</a> · <a href="styles/fa-125-embroidered-photo-tactile/demo/index.html">Demo</a>
+</td>
+<td width="33%" align="center" valign="top">
+<a href="styles/fa-127-vr-clay-mixed-medium/SKILL.md"><img src="styles/fa-127-vr-clay-mixed-medium/thumb.webp" alt="别着回形针的红色黏土小人从蓝色档案柜上跃起" width="320"></a><br>
+<sub>FA-127</sub><br><strong>档案柜里的弹跳黏土</strong><br><sub>Canvas 2D</sub><br>
+<a href="styles/fa-127-vr-clay-mixed-medium/SKILL.md">技法</a> · <a href="styles/fa-127-vr-clay-mixed-medium/demo/index.html">Demo</a>
+</td>
+<td width="33%" align="center" valign="top">
+<a href="styles/fa-128-cutout-pencil-comic-scan/SKILL.md"><img src="styles/fa-128-cutout-pencil-comic-scan/thumb.webp" alt="红衣球员腾空倒钩，足球冲破画格，门将瞪大双眼" width="320"></a><br>
+<sub>FA-128</sub><br><strong>别眨眼 · 倒钩射门剪纸漫画</strong><br><sub>Canvas 2D</sub><br>
+<a href="styles/fa-128-cutout-pencil-comic-scan/SKILL.md">技法</a> · <a href="styles/fa-128-cutout-pencil-comic-scan/demo/index.html">Demo</a>
 </td>
 </tr>
 </table>
