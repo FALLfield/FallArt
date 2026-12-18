@@ -1,0 +1,31 @@
+{
+  "id": "FA-127",
+  "slug": "fa-127-vr-clay-mixed-medium",
+  "title_zh": "档案柜里的弹跳黏土",
+  "title_en": "Out of File",
+  "tags": {
+    "technique": ["程序化纹理", "拼贴与手绘"],
+    "use": ["开场与片头", "背景与转场"],
+    "tech": ["canvas2d"]
+  },
+  "tech": ["HTML", "CSS", "Canvas 2D", "JavaScript"],
+  "source": {
+    "label": "Kapi Kurtaran · Nexus Studios · Stash Media",
+    "url": "https://www.stashmedia.tv/nexus-studios-signs-mixed-medium-director-kapi-kurtaran/",
+    "note": "参考封面及 Nexus Studios 公开的 SpringWell、Fraudulent 项目静帧，原创捏塑造型、道具与分镜。"
+  },
+  "preview": "example.png",
+  "thumb": "thumb.webp",
+  "entry": "demo/index.html",
+  "interactive": false,
+  "needs_mic": false,
+  "license": "MIT",
+  "license_note": "MIT 仅适用于本仓库代码，原作版权归原作者，未使用原作素材。",
+  "date": "2026-12-18",
+  "published": false,
+  "remake": false,
+  "review": "ref",
+  "duration_sec": 6,
+  "shot_times": [0.83, 2.75, 4.83],
+  "representative_time": 0.83
+}

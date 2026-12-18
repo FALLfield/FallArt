@@ -135,6 +135,7 @@ SLUGS={
  'FA-123':'fa-123-watercolor-bird-banknote-river',
  'FA-124':'fa-124-nocturne-diorama-collage',
  'FA-125':'fa-125-embroidered-photo-tactile',
+ 'FA-127':'fa-127-vr-clay-mixed-medium',
 }
 REQUIRED=['id','slug','title_zh','source.url','preview','entry','published']
 SHOT=os.path.join(os.path.dirname(os.path.abspath(__file__)),'shot.sh')
