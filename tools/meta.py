@@ -180,7 +180,12 @@ def gallery(src,dst,size):
     else: canvas.save(dst)
 
 def _font(size):
-    for c in ['/System/Library/Fonts/Supplemental/Arial Bold.ttf','/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf','/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf']:
+    for c in [
+        '/System/Library/Fonts/Supplemental/Arial Bold.ttf',
+        '/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf',
+        '/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf',
+        '/usr/share/fonts/liberation/LiberationSans-Bold.ttf',
+    ]:
         if os.path.exists(c): return ImageFont.truetype(c,size)
     return ImageFont.load_default()
 

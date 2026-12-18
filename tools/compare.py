@@ -29,7 +29,12 @@ pr=sum(ratio(f) for _,f in reps)/len(reps)
 RH=620; RW=round(RH*rr)          # 参考图格
 PH=1000; PW=round(PH*pr)         # 复刻帧格
 def font(sz):
-    for c in ['/System/Library/Fonts/Supplemental/Arial.ttf','/Library/Fonts/Arial.ttf','/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf']:
+    for c in [
+        '/System/Library/Fonts/Supplemental/Arial.ttf',
+        '/Library/Fonts/Arial.ttf',
+        '/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf',
+        '/usr/share/fonts/liberation/LiberationSans-Bold.ttf',
+    ]:
         if os.path.exists(c): return ImageFont.truetype(c,sz)
     return ImageFont.load_default()
 F=font(40)
