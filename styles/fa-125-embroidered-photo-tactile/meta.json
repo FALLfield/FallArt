@@ -1,0 +1,31 @@
+{
+  "id": "FA-125",
+  "slug": "fa-125-embroidered-photo-tactile",
+  "title_zh": "锦鲤游过相纸",
+  "title_en": "Koi on a Stitched Print",
+  "tags": {
+    "technique": ["程序化纹理", "拼贴与手绘"],
+    "use": ["开场与片头", "背景与转场"],
+    "tech": ["canvas2d"]
+  },
+  "tech": ["HTML", "CSS", "Canvas 2D", "JavaScript"],
+  "source": {
+    "label": "Valeria Duque · 纸面照片刺绣 · Creative Boom",
+    "url": "https://www.creativeboom.com/inspiration/how-valeria-duque-turns-photographs-into-embroidered-works-of-art/",
+    "note": "参考十字针与原照片同色衔接的做法。锦鲤、池面与逐针动画均由原创代码绘制。"
+  },
+  "preview": "example.png",
+  "thumb": "thumb.webp",
+  "entry": "demo/index.html",
+  "interactive": false,
+  "needs_mic": false,
+  "license": "MIT",
+  "license_note": "MIT 仅适用于本仓库代码，原作版权归原作者，未使用原作素材。",
+  "date": "2026-12-18",
+  "published": false,
+  "remake": false,
+  "review": "ref",
+  "duration_sec": 12,
+  "shot_times": [0.4, 4, 10],
+  "representative_time": 10
+}
