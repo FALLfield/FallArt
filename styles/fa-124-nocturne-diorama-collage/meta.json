@@ -1,0 +1,31 @@
+{
+  "id": "FA-124",
+  "slug": "fa-124-nocturne-diorama-collage",
+  "title_zh": "夜蛾与钟表匠的长廊",
+  "title_en": "The Moth and the Clockmaker’s Arcade",
+  "tags": {
+    "technique": ["拼贴与手绘", "程序化纹理"],
+    "use": ["开场与片头", "背景与转场"],
+    "tech": ["canvas2d"]
+  },
+  "tech": ["HTML", "CSS", "Canvas 2D", "JavaScript"],
+  "source": {
+    "label": "From Form · Museum Night 2026 · It’s Nice That",
+    "url": "https://www.itsnicethat.com/articles/from-form-amsterdam-museum-night-graphic-design-project-051126",
+    "note": "借鉴静帧拼贴中的尺度错位和暗处光束，以程序绘制夜蛾穿行的微缩拱廊。"
+  },
+  "preview": "example.png",
+  "thumb": "thumb.webp",
+  "entry": "demo/index.html",
+  "interactive": false,
+  "needs_mic": false,
+  "license": "MIT",
+  "license_note": "MIT 仅指本仓库代码，原作版权归原作者，未使用原作素材",
+  "date": "2026-12-18",
+  "published": false,
+  "remake": false,
+  "review": "ref",
+  "duration_sec": 18,
+  "shot_times": [1, 7, 13],
+  "representative_time": 7
+}
