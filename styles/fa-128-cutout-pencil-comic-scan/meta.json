@@ -1,0 +1,48 @@
+{
+  "id": "FA-128",
+  "slug": "fa-128-cutout-pencil-comic-scan",
+  "title_zh": "别眨眼 · 倒钩射门剪纸漫画",
+  "title_en": "Don't Blink · Bicycle Kick",
+  "tags": {
+    "technique": [
+      "拼贴与手绘",
+      "程序化纹理"
+    ],
+    "use": [
+      "开场与片头",
+      "背景与转场"
+    ],
+    "tech": [
+      "canvas2d"
+    ]
+  },
+  "tech": [
+    "HTML",
+    "CSS",
+    "Canvas 2D",
+    "JavaScript"
+  ],
+  "source": {
+    "label": "Sqwashed · Creative Boom / Ayla Angelos",
+    "url": "https://www.creativeboom.com/inspiration/not-taking-everything-quite-so-seriously-inside-sqwasheds-bold-comic-book-collages/",
+    "note": "仅观察公开作品的剪贴和着色手法。倒钩射门与门将特写均为原创代码绘制。"
+  },
+  "preview": "example.png",
+  "thumb": "thumb.webp",
+  "entry": "demo/index.html",
+  "interactive": false,
+  "needs_mic": false,
+  "license": "MIT",
+  "license_note": "MIT 仅适用于原创代码，参考作品版权归原作者。",
+  "date": "2026-12-18",
+  "published": false,
+  "remake": false,
+  "review": "ref",
+  "duration_sec": 8,
+  "shot_times": [
+    2.5,
+    5,
+    7.2
+  ],
+  "representative_time": 5
+}

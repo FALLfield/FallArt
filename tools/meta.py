@@ -136,6 +136,7 @@ SLUGS={
  'FA-124':'fa-124-nocturne-diorama-collage',
  'FA-125':'fa-125-embroidered-photo-tactile',
  'FA-127':'fa-127-vr-clay-mixed-medium',
+ 'FA-128':'fa-128-cutout-pencil-comic-scan',
 }
 REQUIRED=['id','slug','title_zh','source.url','preview','entry','published']
 SHOT=os.path.join(os.path.dirname(os.path.abspath(__file__)),'shot.sh')
