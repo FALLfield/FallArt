@@ -1,6 +1,6 @@
 # 总索引
 
-更新：见 git log。共 122 张风格卡；已复刻 122；静态检查通过 122。
+更新：见 git log。共 126 张风格卡；已复刻 126；静态检查通过 126。
 
 | 编号 | 名字 | 复刻状态 | 入口文件 | Codex 耗时(秒) | 静态检查 |
 |---|---|---|---|---|---|
@@ -126,3 +126,7 @@
 | FA-120 | 风看不见，只看它让物体弯折、散开、再重组 | 已复刻 | [Demo](styles/fa-120-visible-wind-motion-language/demo/index.html) · [SKILL.md](styles/fa-120-visible-wind-motion-language/SKILL.md) | - | 通过 |
 | FA-122 | 藏在 B 里的河湾 | 已复刻 | [Demo](styles/fa-122-river-bend-city-monogram/demo/index.html) · [SKILL.md](styles/fa-122-river-bend-city-monogram/SKILL.md) | - | 通过 |
 | FA-123 | 翠羽掠过纸上河谷 | 已复刻 | [Demo](styles/fa-123-watercolor-bird-banknote-river/demo/index.html) · [SKILL.md](styles/fa-123-watercolor-bird-banknote-river/SKILL.md) | - | 通过 |
+| FA-124 | 夜蛾与钟表匠的长廊 | 已复刻 | [Demo](styles/fa-124-nocturne-diorama-collage/demo/index.html) · [SKILL.md](styles/fa-124-nocturne-diorama-collage/SKILL.md) | - | 通过 |
+| FA-125 | 锦鲤游过相纸 | 已复刻 | [Demo](styles/fa-125-embroidered-photo-tactile/demo/index.html) · [SKILL.md](styles/fa-125-embroidered-photo-tactile/SKILL.md) | - | 通过 |
+| FA-127 | 档案柜里的弹跳黏土 | 已复刻 | [Demo](styles/fa-127-vr-clay-mixed-medium/demo/index.html) · [SKILL.md](styles/fa-127-vr-clay-mixed-medium/SKILL.md) | - | 通过 |
+| FA-128 | 别眨眼 · 倒钩射门剪纸漫画 | 已复刻 | [Demo](styles/fa-128-cutout-pencil-comic-scan/demo/index.html) · [SKILL.md](styles/fa-128-cutout-pencil-comic-scan/SKILL.md) | - | 通过 |
