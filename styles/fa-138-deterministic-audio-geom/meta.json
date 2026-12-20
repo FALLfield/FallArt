@@ -1,0 +1,31 @@
+{
+  "id": "FA-138",
+  "slug": "fa-138-deterministic-audio-geom",
+  "title_zh": "折声殿 · 确定性音频几何",
+  "title_en": "Hall of Folded Sound",
+  "tags": {
+    "technique": ["声音可视化", "抽象几何与形状隐喻"],
+    "use": ["开场与片头", "讲 AI 原理"],
+    "tech": ["canvas2d"]
+  },
+  "tech": ["HTML", "CSS", "Canvas 2D", "JavaScript"],
+  "source": {
+    "label": "Kynd × Yaporigami · Geom – Architecture of Determinism · CreativeApplications.Net",
+    "url": "https://www.creativeapplications.net/member/geom-architecture-of-determinism/",
+    "note": "取公开图中的晶面、细折线和黑色空腔，以合成谐波控制原创尖拱、折面穹顶和晶格。无原作音视频或代码。"
+  },
+  "preview": "example.png",
+  "thumb": "thumb.webp",
+  "entry": "demo/index.html",
+  "interactive": false,
+  "needs_mic": false,
+  "license": "MIT",
+  "license_note": "MIT 仅适用于原创代码，参考作品版权归原作者。",
+  "date": "2026-12-20",
+  "published": false,
+  "remake": false,
+  "review": "ref",
+  "duration_sec": 15,
+  "shot_times": [1, 5, 10],
+  "representative_time": 5
+}
