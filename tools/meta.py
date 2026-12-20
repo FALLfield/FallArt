@@ -146,6 +146,7 @@ SLUGS={
  'FA-138':'fa-138-deterministic-audio-geom',
  'FA-139':'fa-139-mirrored-helix-volumetric',
  'FA-140':'fa-140-white-paper-fold-optical',
+ 'FA-141':'fa-141-space-zen-summit-title',
 }
 REQUIRED=['id','slug','title_zh','source.url','preview','entry','published']
 SHOT=os.path.join(os.path.dirname(os.path.abspath(__file__)),'shot.sh')

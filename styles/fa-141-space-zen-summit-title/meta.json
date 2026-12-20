@@ -1,0 +1,31 @@
+{
+  "id": "FA-141",
+  "slug": "fa-141-space-zen-summit-title",
+  "title_zh": "静轨 · 穿越日蚀",
+  "title_en": "Silent Orbit",
+  "tags": {
+    "technique": ["程序化纹理", "轴测与几何体"],
+    "use": ["开场与片头", "背景与转场"],
+    "tech": ["canvas2d"]
+  },
+  "tech": ["HTML", "CSS", "Canvas 2D", "JavaScript"],
+  "source": {
+    "label": "ManvsMachine · Hood Summit ’26 · Stash Media",
+    "url": "https://www.stashmedia.tv/manvsmachine-opens-hood-summit-26-for-robinhood/",
+    "note": "观察三张公开静帧中的舱壳分缝、环壁反光与深空留白。原创双翼探测器沿蚀弧飞向轨道狭缝，全片无字。"
+  },
+  "preview": "example.png",
+  "thumb": "thumb.webp",
+  "entry": "demo/index.html",
+  "interactive": false,
+  "needs_mic": false,
+  "license": "MIT",
+  "license_note": "MIT 仅适用于本仓库原创代码，参考作品版权归原作者。",
+  "date": "2026-12-20",
+  "published": false,
+  "remake": false,
+  "review": "ref",
+  "duration_sec": 24,
+  "shot_times": [3, 10, 17],
+  "representative_time": 10
+}
