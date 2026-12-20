@@ -140,6 +140,7 @@ SLUGS={
  'FA-129':'fa-129-dithered-voxel-title',
  'FA-132':'fa-132-ten-finger-bubble-type',
  'FA-133':'fa-133-elastic-film-kaleidoscope',
+ 'FA-134':'fa-134-whiteout-ink-acid-loop',
 }
 REQUIRED=['id','slug','title_zh','source.url','preview','entry','published']
 SHOT=os.path.join(os.path.dirname(os.path.abspath(__file__)),'shot.sh')

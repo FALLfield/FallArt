@@ -1,0 +1,31 @@
+{
+  "id": "FA-134",
+  "slug": "fa-134-whiteout-ink-acid-loop",
+  "title_zh": "酸夜蜕壳",
+  "title_en": "Acid Ecdysis",
+  "tags": {
+    "technique": ["拼贴与手绘", "程序化纹理"],
+    "use": ["开场与片头", "背景与转场"],
+    "tech": ["canvas2d"]
+  },
+  "tech": ["HTML", "CSS", "Canvas 2D", "JavaScript"],
+  "source": {
+    "label": "Jake Fried · Strange Light · Colossal",
+    "url": "https://www.thisiscolossal.com/2026/02/jake-fried-strange-light-animation-video/",
+    "note": "观察墨水排线、涂改液覆盖与荧光着色。裂谷、门廊、长尾蛾和晶花由原创程序绘制。"
+  },
+  "preview": "example.png",
+  "thumb": "thumb.webp",
+  "entry": "demo/index.html",
+  "interactive": false,
+  "needs_mic": false,
+  "license": "MIT",
+  "license_note": "MIT 仅适用于原创代码，参考作品版权归原作者。",
+  "date": "2026-12-20",
+  "published": false,
+  "remake": false,
+  "review": "ref",
+  "duration_sec": 12,
+  "shot_times": [1, 5, 9],
+  "representative_time": 5
+}
