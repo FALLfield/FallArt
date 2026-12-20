@@ -138,6 +138,7 @@ SLUGS={
  'FA-127':'fa-127-vr-clay-mixed-medium',
  'FA-128':'fa-128-cutout-pencil-comic-scan',
  'FA-129':'fa-129-dithered-voxel-title',
+ 'FA-132':'fa-132-ten-finger-bubble-type',
 }
 REQUIRED=['id','slug','title_zh','source.url','preview','entry','published']
 SHOT=os.path.join(os.path.dirname(os.path.abspath(__file__)),'shot.sh')

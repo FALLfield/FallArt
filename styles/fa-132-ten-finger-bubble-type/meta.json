@@ -1,0 +1,31 @@
+{
+  "id": "FA-132",
+  "slug": "fa-132-ten-finger-bubble-type",
+  "title_zh": "指尖脉冲 · 十指气泡字标",
+  "title_en": "Pulse Hands",
+  "tags": {
+    "technique": ["抽象几何与形状隐喻", "程序化纹理"],
+    "use": ["开场与片头", "讲 AI 原理"],
+    "tech": ["canvas2d"]
+  },
+  "tech": ["HTML", "CSS", "Canvas 2D", "JavaScript"],
+  "source": {
+    "label": "It’s Nice That · 手势驱动的视觉识别",
+    "url": "https://www.itsnicethat.com/articles/templo-deafcity-hub-identity-graphic-design-project-220926/",
+    "note": "参考指尖分组与字母圆片的相接方式。字形、双色轮廓、光影手势及运动轨迹均为原创代码绘制。"
+  },
+  "preview": "example.png",
+  "thumb": "thumb.webp",
+  "entry": "demo/index.html",
+  "interactive": true,
+  "needs_mic": false,
+  "license": "MIT",
+  "license_note": "MIT 仅适用于本仓库代码。原作版权归原作者，未使用原作素材。",
+  "date": "2026-12-20",
+  "published": false,
+  "remake": false,
+  "review": "ref",
+  "duration_sec": 10,
+  "shot_times": [0.8, 3.4, 6.5],
+  "representative_time": 0.8
+}
