@@ -1,0 +1,31 @@
+{
+  "id": "FA-133",
+  "slug": "fa-133-elastic-film-kaleidoscope",
+  "title_zh": "眼神跳切 · 弹性胶片万花筒",
+  "title_en": "Cut on the Blink",
+  "tags": {
+    "technique": ["抽象几何与形状隐喻", "程序化纹理"],
+    "use": ["开场与片头", "背景与转场"],
+    "tech": ["canvas2d"]
+  },
+  "tech": ["HTML", "CSS", "Canvas 2D", "JavaScript"],
+  "source": {
+    "label": "It’s Nice That · 电影节动态视觉报道",
+    "url": "https://www.itsnicethat.com/articles/ntsal-panorama-of-the-european-film-graphic-design-project-150926",
+    "note": "从公开海报与动态画面观察色带收放和镜像规律，重新设计眼睛版画、手绘字形与剪辑节奏。"
+  },
+  "preview": "example.png",
+  "thumb": "thumb.webp",
+  "entry": "demo/index.html",
+  "interactive": false,
+  "needs_mic": false,
+  "license": "MIT",
+  "license_note": "MIT 仅适用于原创代码，参考作品版权归原作者。",
+  "date": "2026-12-20",
+  "published": false,
+  "remake": false,
+  "review": "ref",
+  "duration_sec": 9,
+  "shot_times": [0.6, 3.6, 6.6],
+  "representative_time": 0.6
+}
