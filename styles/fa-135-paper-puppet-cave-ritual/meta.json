@@ -1,0 +1,31 @@
+{
+  "id": "FA-135",
+  "slug": "fa-135-paper-puppet-cave-ritual",
+  "title_zh": "唤潮 · 纸鸮水祭",
+  "title_en": "Tidecall · The Paper Owls",
+  "tags": {
+    "technique": ["拼贴与手绘", "程序化纹理"],
+    "use": ["开场与片头", "背景与转场"],
+    "tech": ["canvas2d"]
+  },
+  "tech": ["HTML", "CSS", "Canvas 2D", "JavaScript"],
+  "source": {
+    "label": "Takahashi Riku (DOKUZEN) · Janjan · Colossal",
+    "url": "https://www.thisiscolossal.com/2026/11/esoteric-rituals-meet-k-pop-in-a-stop-motion-music-video-for-balming-tigers-janjan/",
+    "note": "参考纸偶从黑水中浮出和定格舞步中插入手绘段落的结构。纸鸮、鱼群与洞穴均由原创代码绘制。"
+  },
+  "preview": "example.png",
+  "thumb": "thumb.webp",
+  "entry": "demo/index.html",
+  "interactive": false,
+  "needs_mic": false,
+  "license": "MIT",
+  "license_note": "MIT 仅适用于原创代码。参考作品版权归原作者，未收录原作素材。",
+  "date": "2026-12-20",
+  "published": false,
+  "remake": false,
+  "review": "ref",
+  "duration_sec": 12,
+  "shot_times": [3.2, 6, 8.7],
+  "representative_time": 3.2
+}
