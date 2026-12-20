@@ -142,6 +142,7 @@ SLUGS={
  'FA-133':'fa-133-elastic-film-kaleidoscope',
  'FA-134':'fa-134-whiteout-ink-acid-loop',
  'FA-135':'fa-135-paper-puppet-cave-ritual',
+ 'FA-137':'fa-137-iridescent-protein-airlock',
 }
 REQUIRED=['id','slug','title_zh','source.url','preview','entry','published']
 SHOT=os.path.join(os.path.dirname(os.path.abspath(__file__)),'shot.sh')
