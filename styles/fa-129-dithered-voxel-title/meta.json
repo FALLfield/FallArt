@@ -1,0 +1,31 @@
+{
+  "id": "FA-129",
+  "slug": "fa-129-dithered-voxel-title",
+  "title_zh": "日蚀之后 · 体素塔的瓦解与新生",
+  "title_en": "After the Eclipse",
+  "tags": {
+    "technique": ["轴测与几何体", "程序化纹理"],
+    "use": ["开场与片头", "背景与转场"],
+    "tech": ["canvas2d"]
+  },
+  "tech": ["HTML", "CSS", "Canvas 2D", "JavaScript"],
+  "source": {
+    "label": "Escafandra Studio · Web Unleashed 2026 · Stash Media",
+    "url": "https://www.stashmedia.tv/escafandra-studio-opens-web-unleashed-2026/",
+    "note": "参考枝叶明暗交界的有序网点与体素剥落方式。悬空石门、日蚀及藤蔓生长均由原创代码绘制。"
+  },
+  "preview": "example.png",
+  "thumb": "thumb.webp",
+  "entry": "demo/index.html",
+  "interactive": false,
+  "needs_mic": false,
+  "license": "MIT",
+  "license_note": "MIT 仅适用于原创代码，参考作品版权归原作者。",
+  "date": "2026-12-20",
+  "published": false,
+  "remake": false,
+  "review": "ref",
+  "duration_sec": 10,
+  "shot_times": [1.5, 3.33, 8.5],
+  "representative_time": 8.5
+}
