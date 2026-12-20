@@ -1,6 +1,6 @@
 # 总索引
 
-更新：见 git log。共 126 张风格卡；已复刻 126；静态检查通过 126。
+更新：见 git log。共 136 张风格卡；已复刻 136；静态检查通过 136。
 
 | 编号 | 名字 | 复刻状态 | 入口文件 | Codex 耗时(秒) | 静态检查 |
 |---|---|---|---|---|---|
@@ -130,3 +130,13 @@
 | FA-125 | 锦鲤游过相纸 | 已复刻 | [Demo](styles/fa-125-embroidered-photo-tactile/demo/index.html) · [SKILL.md](styles/fa-125-embroidered-photo-tactile/SKILL.md) | - | 通过 |
 | FA-127 | 档案柜里的弹跳黏土 | 已复刻 | [Demo](styles/fa-127-vr-clay-mixed-medium/demo/index.html) · [SKILL.md](styles/fa-127-vr-clay-mixed-medium/SKILL.md) | - | 通过 |
 | FA-128 | 别眨眼 · 倒钩射门剪纸漫画 | 已复刻 | [Demo](styles/fa-128-cutout-pencil-comic-scan/demo/index.html) · [SKILL.md](styles/fa-128-cutout-pencil-comic-scan/SKILL.md) | - | 通过 |
+| FA-129 | 日蚀之后 · 体素塔的瓦解与新生 | 已复刻 | [Demo](styles/fa-129-dithered-voxel-title/demo/index.html) · [SKILL.md](styles/fa-129-dithered-voxel-title/SKILL.md) | - | 通过 |
+| FA-132 | 指尖脉冲 · 十指气泡字标 | 已复刻 | [Demo](styles/fa-132-ten-finger-bubble-type/demo/index.html) · [SKILL.md](styles/fa-132-ten-finger-bubble-type/SKILL.md) | - | 通过 |
+| FA-133 | 眼神跳切 · 弹性胶片万花筒 | 已复刻 | [Demo](styles/fa-133-elastic-film-kaleidoscope/demo/index.html) · [SKILL.md](styles/fa-133-elastic-film-kaleidoscope/SKILL.md) | - | 通过 |
+| FA-134 | 酸夜蜕壳 | 已复刻 | [Demo](styles/fa-134-whiteout-ink-acid-loop/demo/index.html) · [SKILL.md](styles/fa-134-whiteout-ink-acid-loop/SKILL.md) | - | 通过 |
+| FA-135 | 唤潮 · 纸鸮水祭 | 已复刻 | [Demo](styles/fa-135-paper-puppet-cave-ritual/demo/index.html) · [SKILL.md](styles/fa-135-paper-puppet-cave-ritual/SKILL.md) | - | 通过 |
+| FA-137 | 虹彩气闸 · 蛋白放电 | 已复刻 | [Demo](styles/fa-137-iridescent-protein-airlock/demo/index.html) · [SKILL.md](styles/fa-137-iridescent-protein-airlock/SKILL.md) | - | 通过 |
+| FA-138 | 折声殿 · 确定性音频几何 | 已复刻 | [Demo](styles/fa-138-deterministic-audio-geom/demo/index.html) · [SKILL.md](styles/fa-138-deterministic-audio-geom/SKILL.md) | - | 通过 |
+| FA-139 | 棱夜 · 旋转镜面双螺旋与体积光 | 已复刻 | [Demo](styles/fa-139-mirrored-helix-volumetric/demo/index.html) · [SKILL.md](styles/fa-139-mirrored-helix-volumetric/SKILL.md) | - | 通过 |
+| FA-140 | 山脊之间 · 白纸折切定格 | 已复刻 | [Demo](styles/fa-140-white-paper-fold-optical/demo/index.html) · [SKILL.md](styles/fa-140-white-paper-fold-optical/SKILL.md) | - | 通过 |
+| FA-141 | 静轨 · 穿越日蚀 | 已复刻 | [Demo](styles/fa-141-space-zen-summit-title/demo/index.html) · [SKILL.md](styles/fa-141-space-zen-summit-title/SKILL.md) | - | 通过 |
