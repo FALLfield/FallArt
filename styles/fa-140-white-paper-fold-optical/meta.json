@@ -1,0 +1,31 @@
+{
+  "id": "FA-140",
+  "slug": "fa-140-white-paper-fold-optical",
+  "title_zh": "山脊之间 · 白纸折切定格",
+  "title_en": "Between Ridges",
+  "tags": {
+    "technique": ["轴测与几何体", "程序化纹理"],
+    "use": ["开场与片头", "背景与转场"],
+    "tech": ["canvas2d"]
+  },
+  "tech": ["HTML", "CSS", "Canvas 2D", "JavaScript"],
+  "source": {
+    "label": "Tomohiro Okazaki · Paper Study · Colossal",
+    "url": "https://www.thisiscolossal.com/2025/12/tomohiro-okazaki-stop-motion-paper-animations/",
+    "note": "观察白纸折面的灰阶与落脚处的细影。改用一列错位的山墙折带、低角度硬光和沿脊线传递的波。"
+  },
+  "preview": "example.png",
+  "thumb": "thumb.webp",
+  "entry": "demo/index.html",
+  "interactive": false,
+  "needs_mic": false,
+  "license": "MIT",
+  "license_note": "MIT 仅适用于原创代码，参考作品版权归原作者，未使用原作素材。",
+  "date": "2026-12-20",
+  "published": false,
+  "remake": false,
+  "review": "ref",
+  "duration_sec": 6,
+  "shot_times": [0, 2, 4.25],
+  "representative_time": 2
+}

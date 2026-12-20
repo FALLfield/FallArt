@@ -145,6 +145,7 @@ SLUGS={
  'FA-137':'fa-137-iridescent-protein-airlock',
  'FA-138':'fa-138-deterministic-audio-geom',
  'FA-139':'fa-139-mirrored-helix-volumetric',
+ 'FA-140':'fa-140-white-paper-fold-optical',
 }
 REQUIRED=['id','slug','title_zh','source.url','preview','entry','published']
 SHOT=os.path.join(os.path.dirname(os.path.abspath(__file__)),'shot.sh')
