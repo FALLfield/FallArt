@@ -1,0 +1,31 @@
+{
+  "id": "FA-139",
+  "slug": "fa-139-mirrored-helix-volumetric",
+  "title_zh": "棱夜 · 旋转镜面双螺旋与体积光",
+  "title_en": "Night Prism · Mirrored Helix",
+  "tags": {
+    "technique": ["轴测与几何体", "程序化纹理"],
+    "use": ["开场与片头", "背景与转场"],
+    "tech": ["canvas2d"]
+  },
+  "tech": ["HTML", "CSS", "Canvas 2D", "JavaScript"],
+  "source": {
+    "label": "The Helix · Kit Webster / CreativeApplications.Net",
+    "url": "https://www.creativeapplications.net/member/the-helix-a-kinetic-system-of-mirrored-sculpture-light-and-sound/",
+    "note": "观察公开装置照片中的光束、镜面和暗场关系。双列切角翼片、柱廊、双色光序及材质均由原创代码生成。"
+  },
+  "preview": "example.png",
+  "thumb": "thumb.webp",
+  "entry": "demo/index.html",
+  "interactive": false,
+  "needs_mic": false,
+  "license": "MIT",
+  "license_note": "MIT 仅适用于原创代码，参考作品版权归原作者。",
+  "date": "2026-12-20",
+  "published": false,
+  "remake": false,
+  "review": "ref",
+  "duration_sec": 12,
+  "shot_times": [1, 5, 9],
+  "representative_time": 5
+}
