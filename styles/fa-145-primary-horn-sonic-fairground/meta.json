@@ -1,0 +1,31 @@
+{
+  "id": "FA-145",
+  "slug": "fa-145-primary-horn-sonic-fairground",
+  "title_zh": "原色声塔 · 机械游乐场喇叭群",
+  "title_en": "Primary Horn Sonic Fairground",
+  "tags": {
+    "technique": ["轴测与几何体", "声音可视化"],
+    "use": ["讲 AI 原理", "开场与片头"],
+    "tech": ["canvas2d"]
+  },
+  "tech": ["HTML", "CSS", "Canvas 2D", "JavaScript"],
+  "source": {
+    "label": "Yuri Suzuki · Onomatopia · It's Nice That",
+    "url": "https://www.itsnicethat.com/articles/yuri-suzuki-onomatopia-art-project-081226",
+    "note": "观察公开展品照片中喇叭内壁的反光、细白辐条和烤漆管的转弯。原创竖向声塔以双层轮圈驱动节拍，两颗铬球绕塔掠过拨针，分层触发声环。"
+  },
+  "preview": "example.png",
+  "thumb": "thumb.webp",
+  "entry": "demo/index.html",
+  "interactive": true,
+  "needs_mic": false,
+  "license": "MIT",
+  "license_note": "MIT 仅适用于本仓库原创代码，参考作品版权归原作者。",
+  "date": "2026-12-21",
+  "published": false,
+  "remake": false,
+  "review": "ref",
+  "duration_sec": 14,
+  "shot_times": [2.0, 6.8, 11.4],
+  "representative_time": 6.8
+}

@@ -1,0 +1,31 @@
+{
+  "id": "FA-144",
+  "slug": "fa-144-industrial-stencil-shadow-type",
+  "title_zh": "镂空标牌 · 三态硬影工业字",
+  "title_en": "Industrial Stencil & Shadow Type",
+  "tags": {
+    "technique": ["轴测与几何体", "程序化纹理"],
+    "use": ["开场与片头", "背景与转场"],
+    "tech": ["canvas2d"]
+  },
+  "tech": ["HTML", "CSS", "Canvas 2D", "JavaScript"],
+  "source": {
+    "label": "Weekend Type · Central Avenue Next · It's Nice That",
+    "url": "https://www.itsnicethat.com/articles/weekend-type-central-avenue-next-typography-graphic-design-project-031226",
+    "note": "观察公开样张里的单字特写、同词三态与窄体字符阵列。用原创几何路径绘制 G、FOUNDRY 与数字，改用朱红和硫黄分区，依次开缝、套印、推出硬影。"
+  },
+  "preview": "example.png",
+  "thumb": "thumb.webp",
+  "entry": "demo/index.html",
+  "interactive": true,
+  "needs_mic": false,
+  "license": "MIT",
+  "license_note": "MIT 仅适用于本仓库原创代码，参考作品版权归原作者。",
+  "date": "2026-12-21",
+  "published": false,
+  "remake": false,
+  "review": "ref",
+  "duration_sec": 12,
+  "shot_times": [1.2, 5.2, 9.4],
+  "representative_time": 9.4
+}

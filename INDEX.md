@@ -1,6 +1,6 @@
 # 总索引
 
-更新：见 git log。共 136 张风格卡；已复刻 136；静态检查通过 136。
+更新：见 git log。共 140 张风格卡；已复刻 140；静态检查通过 140。
 
 | 编号 | 名字 | 复刻状态 | 入口文件 | Codex 耗时(秒) | 静态检查 |
 |---|---|---|---|---|---|
@@ -140,3 +140,7 @@
 | FA-139 | 棱夜 · 旋转镜面双螺旋与体积光 | 已复刻 | [Demo](styles/fa-139-mirrored-helix-volumetric/demo/index.html) · [SKILL.md](styles/fa-139-mirrored-helix-volumetric/SKILL.md) | - | 通过 |
 | FA-140 | 山脊之间 · 白纸折切定格 | 已复刻 | [Demo](styles/fa-140-white-paper-fold-optical/demo/index.html) · [SKILL.md](styles/fa-140-white-paper-fold-optical/SKILL.md) | - | 通过 |
 | FA-141 | 静轨 · 穿越日蚀 | 已复刻 | [Demo](styles/fa-141-space-zen-summit-title/demo/index.html) · [SKILL.md](styles/fa-141-space-zen-summit-title/SKILL.md) | - | 通过 |
+| FA-142 | 冰火六棱 · 双半球粗野圣物 | 已复刻 | [Demo](styles/fa-142-dual-hemisphere-brutalist-hive/demo/index.html) · [SKILL.md](styles/fa-142-dual-hemisphere-brutalist-hive/SKILL.md) | 484 | 通过 |
+| FA-143 | 日常图鉴 · 硬边几何模块盘 | 已复刻 | [Demo](styles/fa-143-geometric-object-modular-grid/demo/index.html) · [SKILL.md](styles/fa-143-geometric-object-modular-grid/SKILL.md) | 327 | 通过 |
+| FA-144 | 镂空标牌 · 三态硬影工业字 | 已复刻 | [Demo](styles/fa-144-industrial-stencil-shadow-type/demo/index.html) · [SKILL.md](styles/fa-144-industrial-stencil-shadow-type/SKILL.md) | 313 | 通过 |
+| FA-145 | 原色声塔 · 机械游乐场喇叭群 | 已复刻 | [Demo](styles/fa-145-primary-horn-sonic-fairground/demo/index.html) · [SKILL.md](styles/fa-145-primary-horn-sonic-fairground/SKILL.md) | 1632 | 通过 |

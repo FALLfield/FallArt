@@ -147,6 +147,10 @@ SLUGS={
  'FA-139':'fa-139-mirrored-helix-volumetric',
  'FA-140':'fa-140-white-paper-fold-optical',
  'FA-141':'fa-141-space-zen-summit-title',
+ 'FA-142':'fa-142-dual-hemisphere-brutalist-hive',
+ 'FA-143':'fa-143-geometric-object-modular-grid',
+ 'FA-144':'fa-144-industrial-stencil-shadow-type',
+ 'FA-145':'fa-145-primary-horn-sonic-fairground',
 }
 REQUIRED=['id','slug','title_zh','source.url','preview','entry','published']
 SHOT=os.path.join(os.path.dirname(os.path.abspath(__file__)),'shot.sh')

@@ -1,0 +1,31 @@
+{
+  "id": "FA-142",
+  "slug": "fa-142-dual-hemisphere-brutalist-hive",
+  "title_zh": "冰火六棱 · 双半球粗野圣物",
+  "title_en": "Dual-Hemisphere Brutalist Hive",
+  "tags": {
+    "technique": ["程序化纹理", "轴测与几何体"],
+    "use": ["开场与片头", "背景与转场"],
+    "tech": ["canvas2d"]
+  },
+  "tech": ["HTML", "CSS", "Canvas 2D", "JavaScript"],
+  "source": {
+    "label": "Steelworks · Oakley 2026 Holiday Campaign · Stash Media",
+    "url": "https://www.stashmedia.tv/steelworks-hops-to-it-for-oakleys-2026-holiday-campaign/",
+    "note": "借鉴静帧中六角冰洞的纵深、金属雕纹与玄武岩柱的逆光。原创竖屏镜头让一枚悬浮石印沿热裂隙开启，露出棱晶。"
+  },
+  "preview": "example.png",
+  "thumb": "thumb.webp",
+  "entry": "demo/index.html",
+  "interactive": true,
+  "needs_mic": false,
+  "license": "MIT",
+  "license_note": "MIT 仅适用于本仓库原创代码，参考作品版权归原作者。",
+  "date": "2026-12-21",
+  "published": false,
+  "remake": false,
+  "review": "ref",
+  "duration_sec": 16,
+  "shot_times": [2.5, 7.5, 13],
+  "representative_time": 7.5
+}
