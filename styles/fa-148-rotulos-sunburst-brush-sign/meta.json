@@ -1,0 +1,31 @@
+{
+  "id": "FA-148",
+  "slug": "fa-148-rotulos-sunburst-brush-sign",
+  "title_zh": "街牌射线 · 手绘双影招牌字",
+  "title_en": "Rótulos Sunburst Brush Sign",
+  "tags": {
+    "technique": ["拼贴与手绘", "程序化纹理"],
+    "use": ["开场与片头", "背景与转场"],
+    "tech": ["canvas2d"]
+  },
+  "tech": ["HTML", "CSS", "Canvas 2D", "JavaScript"],
+  "source": {
+    "label": "Wedge & Giovanni Bautista · Ojala · It's Nice That",
+    "url": "https://www.itsnicethat.com/articles/wedge-ojala-branding-project-101226",
+    "note": "借鉴墨西哥手绘招牌的斜体粗笔刷、锯齿放射线与硬边错位投影。自绘两组字形和太阳徽章，用三套撞色重构为无品牌竖幅街头海报。"
+  },
+  "preview": "example.png",
+  "thumb": "thumb.webp",
+  "entry": "demo/index.html",
+  "interactive": true,
+  "needs_mic": false,
+  "license": "MIT",
+  "license_note": "MIT 仅适用于本仓库原创代码，参考作品版权归原作者。",
+  "date": "2026-12-22",
+  "published": false,
+  "remake": false,
+  "review": "ref",
+  "duration_sec": 12,
+  "shot_times": [1.62, 6.11, 10.85],
+  "representative_time": 6.11
+}

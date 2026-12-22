@@ -1,0 +1,31 @@
+{
+  "id": "FA-146",
+  "slug": "fa-146-dichroic-steel-arch-pavilion",
+  "title_zh": "棱影拱廊 · 二向色钢骨穹亭",
+  "title_en": "Dichroic Steel Arch Pavilion",
+  "tags": {
+    "technique": ["程序化纹理", "轴测与几何体"],
+    "use": ["开场与片头", "背景与转场"],
+    "tech": ["canvas2d"]
+  },
+  "tech": ["HTML", "CSS", "Canvas 2D", "JavaScript"],
+  "source": {
+    "label": "Poh Sin Studio · First Light · Colossal",
+    "url": "https://www.thisiscolossal.com/2026/12/poh-sin-studio-first-light-public-art-installation/",
+    "note": "借鉴白钢细拱间的虹彩薄片、透光圆孔和交叠棱影。原创夜间观测穹廊以螺旋拱肋围合天窗，公转光源将新月形彩影投向深浅相间的石台。"
+  },
+  "preview": "example.png",
+  "thumb": "thumb.webp",
+  "entry": "demo/index.html",
+  "interactive": true,
+  "needs_mic": false,
+  "license": "MIT",
+  "license_note": "MIT 仅适用于本仓库原创代码，参考作品版权归原作者。",
+  "date": "2026-12-22",
+  "published": false,
+  "remake": false,
+  "review": "ref",
+  "duration_sec": 16,
+  "shot_times": [1.5, 8, 13],
+  "representative_time": 8
+}

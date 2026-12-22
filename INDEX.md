@@ -1,6 +1,6 @@
 # 总索引
 
-更新：见 git log。共 140 张风格卡；已复刻 140；静态检查通过 140。
+更新：见 git log。共 144 张风格卡；已复刻 144；静态检查通过 144。
 
 | 编号 | 名字 | 复刻状态 | 入口文件 | Codex 耗时(秒) | 静态检查 |
 |---|---|---|---|---|---|
@@ -144,3 +144,7 @@
 | FA-143 | 日常图鉴 · 硬边几何模块盘 | 已复刻 | [Demo](styles/fa-143-geometric-object-modular-grid/demo/index.html) · [SKILL.md](styles/fa-143-geometric-object-modular-grid/SKILL.md) | 327 | 通过 |
 | FA-144 | 镂空标牌 · 三态硬影工业字 | 已复刻 | [Demo](styles/fa-144-industrial-stencil-shadow-type/demo/index.html) · [SKILL.md](styles/fa-144-industrial-stencil-shadow-type/SKILL.md) | 313 | 通过 |
 | FA-145 | 原色声塔 · 机械游乐场喇叭群 | 已复刻 | [Demo](styles/fa-145-primary-horn-sonic-fairground/demo/index.html) · [SKILL.md](styles/fa-145-primary-horn-sonic-fairground/SKILL.md) | 1632 | 通过 |
+| FA-146 | 棱影拱廊 · 二向色钢骨穹亭 | 已复刻 | [Demo](styles/fa-146-dichroic-steel-arch-pavilion/demo/index.html) · [SKILL.md](styles/fa-146-dichroic-steel-arch-pavilion/SKILL.md) | 405 | 通过 |
+| FA-147 | 版画飞桥 · 粗颗粒黑影腾跃 | 已复刻 | [Demo](styles/fa-147-print-grain-overpass-leap/demo/index.html) · [SKILL.md](styles/fa-147-print-grain-overpass-leap/SKILL.md) | 431 | 通过 |
+| FA-148 | 街牌射线 · 手绘双影招牌字 | 已复刻 | [Demo](styles/fa-148-rotulos-sunburst-brush-sign/demo/index.html) · [SKILL.md](styles/fa-148-rotulos-sunburst-brush-sign/SKILL.md) | 408 | 通过 |
+| FA-149 | 冲孔石螺 · 厚涂油画透窗卡 | 已复刻 | [Demo](styles/fa-149-punched-pebble-aperture-card/demo/index.html) · [SKILL.md](styles/fa-149-punched-pebble-aperture-card/SKILL.md) | 382 | 通过 |

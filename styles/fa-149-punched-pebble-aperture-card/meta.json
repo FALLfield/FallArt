@@ -1,0 +1,31 @@
+{
+  "id": "FA-149",
+  "slug": "fa-149-punched-pebble-aperture-card",
+  "title_zh": "冲孔石螺 · 厚涂油画透窗卡",
+  "title_en": "Punched Pebble Aperture Card",
+  "tags": {
+    "technique": ["程序化纹理", "轴测与几何体"],
+    "use": ["开场与片头", "背景与转场"],
+    "tech": ["canvas2d"]
+  },
+  "tech": ["HTML", "CSS", "Canvas 2D", "JavaScript"],
+  "source": {
+    "label": "DNCO · Kettle's Yard at 70 · Creative Boom",
+    "url": "https://www.creativeboom.com/news/come-in-and-sit-down-dnco-delivers-a-welcoming-identity-for-kettles-yard-at-70/",
+    "note": "借鉴圆孔透窗中连贯的油画笔触、厚纸斜投的实影与鹅卵石螺旋的缓慢旋转显影。原创无字色卡以大小渐变的孔径取景，三色轮换展现不同的矿物色层。"
+  },
+  "preview": "example.png",
+  "thumb": "thumb.webp",
+  "entry": "demo/index.html",
+  "interactive": true,
+  "needs_mic": false,
+  "license": "MIT",
+  "license_note": "MIT 仅适用于本仓库原创代码，参考作品版权归原作者。",
+  "date": "2026-12-22",
+  "published": false,
+  "remake": false,
+  "review": "ref",
+  "duration_sec": 15,
+  "shot_times": [2.3, 8.6, 12.8],
+  "representative_time": 8.6
+}

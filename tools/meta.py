@@ -151,6 +151,10 @@ SLUGS={
  'FA-143':'fa-143-geometric-object-modular-grid',
  'FA-144':'fa-144-industrial-stencil-shadow-type',
  'FA-145':'fa-145-primary-horn-sonic-fairground',
+ 'FA-146':'fa-146-dichroic-steel-arch-pavilion',
+ 'FA-147':'fa-147-print-grain-overpass-leap',
+ 'FA-148':'fa-148-rotulos-sunburst-brush-sign',
+ 'FA-149':'fa-149-punched-pebble-aperture-card',
 }
 REQUIRED=['id','slug','title_zh','source.url','preview','entry','published']
 SHOT=os.path.join(os.path.dirname(os.path.abspath(__file__)),'shot.sh')

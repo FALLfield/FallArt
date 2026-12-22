@@ -1,0 +1,31 @@
+{
+  "id": "FA-147",
+  "slug": "fa-147-print-grain-overpass-leap",
+  "title_zh": "版画飞桥 · 粗颗粒黑影腾跃",
+  "title_en": "Print-Grain Overpass Leap",
+  "tags": {
+    "technique": ["程序化纹理", "拼贴与手绘"],
+    "use": ["开场与片头", "背景与转场"],
+    "tech": ["canvas2d"]
+  },
+  "tech": ["HTML", "CSS", "Canvas 2D", "JavaScript"],
+  "source": {
+    "label": "Kento IIDA · Bold Digital Illustrations · Colossal",
+    "url": "https://www.thisiscolossal.com/2026/12/kento-iida-digital-illustrations/",
+    "note": "借鉴粗颗粒版画的平涂撞色、漆黑硬影和枯墨浪纹。原创海湾场景以两段悬臂栈桥切开天海，朱红翼滑车拖着白烟跃过桥隙。"
+  },
+  "preview": "example.png",
+  "thumb": "thumb.webp",
+  "entry": "demo/index.html",
+  "interactive": true,
+  "needs_mic": false,
+  "license": "MIT",
+  "license_note": "MIT 仅适用于本仓库原创代码，参考作品版权归原作者。",
+  "date": "2026-12-22",
+  "published": false,
+  "remake": false,
+  "review": "ref",
+  "duration_sec": 12,
+  "shot_times": [2.75, 6, 9.5],
+  "representative_time": 6
+}
