@@ -1,0 +1,31 @@
+{
+  "id": "FA-153",
+  "slug": "fa-153-direct-ink-hatch-shadow-slats",
+  "title_zh": "岬角日晷 · 蘸水笔排线与栅影",
+  "title_en": "Cape Sundial · Dip Pen Hatching and Slat Shadows",
+  "tags": {
+    "technique": ["拼贴与手绘", "程序化纹理"],
+    "use": ["背景与转场", "开场与片头"],
+    "tech": ["canvas2d"]
+  },
+  "tech": ["HTML", "CSS", "Canvas 2D", "JavaScript"],
+  "source": {
+    "label": "Noah Gualtieri · Intricate Ink Drawings · Creative Boom",
+    "url": "https://www.creativeboom.com/inspiration/noah-gualtieri-turns-lunch-breaks-backyard-parties-and-everyday-oddities-into-intricate-drawings/",
+    "note": "借鉴纸本速写里轻重不一的蘸水笔排线、成束的黑色条影与局部不透明撞色。原创岬角灯塔下，木栅折返两次，影子随日照转过石阶。"
+  },
+  "preview": "example.png",
+  "thumb": "thumb.webp",
+  "entry": "demo/index.html",
+  "interactive": true,
+  "needs_mic": false,
+  "license": "MIT",
+  "license_note": "MIT 仅适用于本仓库原创代码，参考作品版权归原作者。",
+  "date": "2026-12-23",
+  "published": false,
+  "remake": false,
+  "review": "ref",
+  "duration_sec": 12,
+  "shot_times": [1.5, 4.25, 7.5],
+  "representative_time": 1.5
+}

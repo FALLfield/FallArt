@@ -1,6 +1,6 @@
 # 总索引
 
-更新：见 git log。共 144 张风格卡；已复刻 144；静态检查通过 144。
+更新：见 git log。共 148 张风格卡；已复刻 148；静态检查通过 148。
 
 | 编号 | 名字 | 复刻状态 | 入口文件 | Codex 耗时(秒) | 静态检查 |
 |---|---|---|---|---|---|
@@ -148,3 +148,7 @@
 | FA-147 | 版画飞桥 · 粗颗粒黑影腾跃 | 已复刻 | [Demo](styles/fa-147-print-grain-overpass-leap/demo/index.html) · [SKILL.md](styles/fa-147-print-grain-overpass-leap/SKILL.md) | 431 | 通过 |
 | FA-148 | 街牌射线 · 手绘双影招牌字 | 已复刻 | [Demo](styles/fa-148-rotulos-sunburst-brush-sign/demo/index.html) · [SKILL.md](styles/fa-148-rotulos-sunburst-brush-sign/SKILL.md) | 408 | 通过 |
 | FA-149 | 冲孔石螺 · 厚涂油画透窗卡 | 已复刻 | [Demo](styles/fa-149-punched-pebble-aperture-card/demo/index.html) · [SKILL.md](styles/fa-149-punched-pebble-aperture-card/SKILL.md) | 382 | 通过 |
+| FA-150 | 蚀潮 · 锡焊彩绘玻璃灯箱 | 已复刻 | [Demo](styles/fa-150-soldered-stained-glass-lightbox/demo/index.html) · [SKILL.md](styles/fa-150-soldered-stained-glass-lightbox/SKILL.md) | 459 | 通过 |
+| FA-151 | 霜隙 · 冰针与冻泡折射 | 已复刻 | [Demo](styles/fa-151-macro-ice-needle-refraction/demo/index.html) · [SKILL.md](styles/fa-151-macro-ice-needle-refraction/SKILL.md) | 462 | 通过 |
+| FA-152 | 卷云观星塔 · 粗墨密点撞色海报 | 已复刻 | [Demo](styles/fa-152-stippled-ink-surreal-poster/demo/index.html) · [SKILL.md](styles/fa-152-stippled-ink-surreal-poster/SKILL.md) | 395 | 通过 |
+| FA-153 | 岬角日晷 · 蘸水笔排线与栅影 | 已复刻 | [Demo](styles/fa-153-direct-ink-hatch-shadow-slats/demo/index.html) · [SKILL.md](styles/fa-153-direct-ink-hatch-shadow-slats/SKILL.md) | 415 | 通过 |

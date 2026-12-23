@@ -1,0 +1,32 @@
+{
+  "id": "FA-150",
+  "slug": "fa-150-soldered-stained-glass-lightbox",
+  "title_zh": "蚀潮 · 锡焊彩绘玻璃灯箱",
+  "title_en": "Eclipse Tide · Soldered Stained Glass Lightbox",
+  "tags": {
+    "technique": ["程序化纹理", "轴测与几何体"],
+    "use": ["开场与片头", "背景与转场"],
+    "tech": ["canvas2d"]
+  },
+  "tech": ["HTML", "CSS", "Canvas 2D", "JavaScript"],
+  "source": {
+    "label": "Carson Teal · Stained-Glass Sculptures · Colossal",
+    "url": "https://www.thisiscolossal.com/2026/12/carson-teal-stained-glass-sculpture/",
+    "note": "借鉴冲孔钢盒的墙面投光与手工焊条的镜面反射。原创斜顶塔用日蚀、棱星与层叠潮涌组成三段透光画面。"
+  },
+  "preview": "example.png",
+  "thumb": "thumb.webp",
+  "entry": "demo/index.html",
+  "interactive": true,
+  "needs_mic": false,
+  "license": "MIT",
+  "license_note": "MIT 仅适用于本仓库原创代码，参考作品版权归原作者。",
+  "date": "2026-12-23",
+  "published": false,
+  "remake": false,
+  "review": "ref",
+  "duration_sec": 13,
+  "shot_times": [0.8, 5.65, 10.3],
+  "thumb_time": 0.8,
+  "representative_time": 0.8
+}

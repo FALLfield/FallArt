@@ -1,0 +1,31 @@
+{
+  "id": "FA-152",
+  "slug": "fa-152-stippled-ink-surreal-poster",
+  "title_zh": "卷云观星塔 · 粗墨密点撞色海报",
+  "title_en": "The Cloudwatch Observatory · Stippled Ink Poster",
+  "tags": {
+    "technique": ["程序化纹理", "拼贴与手绘"],
+    "use": ["开场与片头", "背景与转场"],
+    "tech": ["canvas2d"]
+  },
+  "tech": ["HTML", "CSS", "Canvas 2D", "JavaScript"],
+  "source": {
+    "label": "Jake Foreman · Creative Boom",
+    "url": "https://www.creativeboom.com/inspiration/how-illustrator-jake-foreman-swapped-agency-life-for-4am-sketching-sessions-and-a-global-client-list/",
+    "note": "借鉴封闭粗墨线、针刺点画暗部和高饱和套印色块。原创观星塔以弯曲镜筒对准天际，日轮圆窗嵌入一只追光的眼睛，玫瑰从石阶两翼长出。"
+  },
+  "preview": "example.png",
+  "thumb": "thumb.webp",
+  "entry": "demo/index.html",
+  "interactive": true,
+  "needs_mic": false,
+  "license": "MIT",
+  "license_note": "MIT 仅适用于本仓库原创代码，参考作品版权归原作者。",
+  "date": "2026-12-23",
+  "published": false,
+  "remake": false,
+  "review": "ref",
+  "duration_sec": 12,
+  "shot_times": [2.08, 5.08, 9.92],
+  "representative_time": 2.08
+}

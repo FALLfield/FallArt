@@ -155,6 +155,10 @@ SLUGS={
  'FA-147':'fa-147-print-grain-overpass-leap',
  'FA-148':'fa-148-rotulos-sunburst-brush-sign',
  'FA-149':'fa-149-punched-pebble-aperture-card',
+ 'FA-150':'fa-150-soldered-stained-glass-lightbox',
+ 'FA-151':'fa-151-macro-ice-needle-refraction',
+ 'FA-152':'fa-152-stippled-ink-surreal-poster',
+ 'FA-153':'fa-153-direct-ink-hatch-shadow-slats',
 }
 REQUIRED=['id','slug','title_zh','source.url','preview','entry','published']
 SHOT=os.path.join(os.path.dirname(os.path.abspath(__file__)),'shot.sh')

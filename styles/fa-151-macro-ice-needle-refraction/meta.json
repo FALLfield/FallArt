@@ -1,0 +1,31 @@
+{
+  "id": "FA-151",
+  "slug": "fa-151-macro-ice-needle-refraction",
+  "title_zh": "霜隙 · 冰针与冻泡折射",
+  "title_en": "Frost Rift · Ice Needles and Refracted Bubbles",
+  "tags": {
+    "technique": ["程序化纹理", "粒子与颗粒"],
+    "use": ["开场与片头", "背景与转场"],
+    "tech": ["canvas2d"]
+  },
+  "tech": ["HTML", "CSS", "Canvas 2D", "JavaScript"],
+  "source": {
+    "label": "Christopher Dormoy · Round and Round · Colossal",
+    "url": "https://www.thisiscolossal.com/2026/12/christopher-dormoy-round-and-round-timelapse-ice-video/",
+    "note": "借鉴暗棚微距冰针的平行反光、晶饼碎面与冻泡双环。以钴蓝、冰紫和少量暖色散重构斜向裂谷，让晶枝从多处裂点相向生长。"
+  },
+  "preview": "example.png",
+  "thumb": "thumb.webp",
+  "entry": "demo/index.html",
+  "interactive": true,
+  "needs_mic": false,
+  "license": "MIT",
+  "license_note": "MIT 仅适用于本仓库原创代码，参考作品版权归原作者。",
+  "date": "2026-12-23",
+  "published": false,
+  "remake": false,
+  "review": "ref",
+  "duration_sec": 13,
+  "shot_times": [1.6, 3.7, 8.6],
+  "representative_time": 8.6
+}
