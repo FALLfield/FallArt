@@ -2,7 +2,7 @@
 <p align="center"><strong>纯代码动态审美 Skill 库</strong><br>
 <em>Visual Style Skill Library</em></p>
 
-<p align="center"><sub>144 套看图复刻 Skill · 离线可运行 Demo · 零外部素材 · 零生图模型 · MIT 复刻代码</sub></p>
+<p align="center"><sub>148 套看图复刻 Skill · 离线可运行 Demo · 零外部素材 · 零生图模型 · MIT 复刻代码</sub></p>
 
 **如何使用本 Skill 库**　选中一件作品，打开「技法」，将对应的 `SKILL.md` 交给 Claude Code、Codex、Cursor 或 Antigravity。告诉它你的主题与输出尺寸，便可复用这套风格的构图、材质和运动节奏。
 
@@ -71,14 +71,14 @@
 - **可以停下来细看。** 所有演示都支持用 `?t=<秒>` 定帧，并响应系统的 `prefers-reduced-motion` 减弱动效偏好。
 - **技法可以复用。** 每份 `SKILL.md` 记录构图、配色、运动节奏、关键参数与常见失误。取用其中的「最短提示词模板」，换入自己的主题即可。
 
-## 风格目录 · 144 套
+## 风格目录 · 148 套
 
-144 套作品均已看图复刻，其中 136 套首次制作，8 套为早期作品的重制版（FA-034 至 FA-040、FA-043）。因来源网站的反爬限制，FA-121、FA-126、FA-130、FA-131、FA-136 均留空，不建占位，不重排后续编号。
+148 套作品均已看图复刻，其中 140 套首次制作，8 套为早期作品的重制版（FA-034 至 FA-040、FA-043）。因来源网站的反爬限制，FA-121、FA-126、FA-130、FA-131、FA-136 均留空，不建占位，不重排后续编号。
 
 展开任一分区即可浏览。「技法」打开手册，「Demo」链接到可在本地运行的 HTML 源文件。逐项复刻状态与静态检查结果见[总索引](INDEX.md)。
 
 <details>
-<summary><strong>动态视觉与商业片头</strong> · 111 套</summary>
+<summary><strong>动态视觉与商业片头</strong> · 115 套</summary>
 
 <table>
 <tr>
@@ -708,6 +708,30 @@
 <a href="styles/fa-149-punched-pebble-aperture-card/SKILL.md"><img src="styles/fa-149-punched-pebble-aperture-card/thumb.webp" alt="圆孔沿螺线逐渐缩小，露出纸卡背后厚涂的油画笔触" width="320"></a><br>
 <sub>FA-149</sub><br><strong>冲孔石螺 · 厚涂油画透窗卡</strong><br><sub>Canvas 2D</sub><br>
 <a href="styles/fa-149-punched-pebble-aperture-card/SKILL.md">技法</a> · <a href="styles/fa-149-punched-pebble-aperture-card/demo/index.html">Demo</a>
+</td>
+</tr>
+<tr>
+<td width="33%" align="center" valign="top">
+<a href="styles/fa-150-soldered-stained-glass-lightbox/SKILL.md"><img src="styles/fa-150-soldered-stained-glass-lightbox/thumb.webp" alt="日蚀与潮汐嵌在彩绘玻璃灯箱里，光束从金属侧板的圆孔向外放射" width="320"></a><br>
+<sub>FA-150</sub><br><strong>蚀潮 · 锡焊彩绘玻璃灯箱</strong><br><sub>Canvas 2D</sub><br>
+<a href="styles/fa-150-soldered-stained-glass-lightbox/SKILL.md">技法</a> · <a href="styles/fa-150-soldered-stained-glass-lightbox/demo/index.html">Demo</a>
+</td>
+<td width="33%" align="center" valign="top">
+<a href="styles/fa-151-macro-ice-needle-refraction/SKILL.md"><img src="styles/fa-151-macro-ice-needle-refraction/thumb.webp" alt="银蓝色冰针在黑底上斜向交错，透明冻泡映出冰晶的亮边" width="320"></a><br>
+<sub>FA-151</sub><br><strong>霜隙 · 冰针与冻泡折射</strong><br><sub>Canvas 2D</sub><br>
+<a href="styles/fa-151-macro-ice-needle-refraction/SKILL.md">技法</a> · <a href="styles/fa-151-macro-ice-needle-refraction/demo/index.html">Demo</a>
+</td>
+<td width="33%" align="center" valign="top">
+<a href="styles/fa-152-stippled-ink-surreal-poster/SKILL.md"><img src="styles/fa-152-stippled-ink-surreal-poster/thumb.webp" alt="玫瑰环绕着开有眼形圆窗的观星塔，金色望远镜指向掠过太阳的流星" width="320"></a><br>
+<sub>FA-152</sub><br><strong>卷云观星塔 · 粗墨密点撞色海报</strong><br><sub>Canvas 2D</sub><br>
+<a href="styles/fa-152-stippled-ink-surreal-poster/SKILL.md">技法</a> · <a href="styles/fa-152-stippled-ink-surreal-poster/demo/index.html">Demo</a>
+</td>
+</tr>
+<tr>
+<td width="33%" align="center" valign="top">
+<a href="styles/fa-153-direct-ink-hatch-shadow-slats/SKILL.md"><img src="styles/fa-153-direct-ink-hatch-shadow-slats/thumb.webp" alt="红天下的灯塔前，折返的木栅在浅色沙地上投下长条黑影" width="320"></a><br>
+<sub>FA-153</sub><br><strong>岬角日晷 · 蘸水笔排线与栅影</strong><br><sub>Canvas 2D</sub><br>
+<a href="styles/fa-153-direct-ink-hatch-shadow-slats/SKILL.md">技法</a> · <a href="styles/fa-153-direct-ink-hatch-shadow-slats/demo/index.html">Demo</a>
 </td>
 </tr>
 </table>
