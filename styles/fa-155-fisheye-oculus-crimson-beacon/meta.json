@@ -1,0 +1,31 @@
+{
+  "id": "FA-155",
+  "slug": "fa-155-fisheye-oculus-crimson-beacon",
+  "title_zh": "天穹瞳仪 · 鱼眼星幕与猩红信标",
+  "title_en": "Oculus Rotunda · Fisheye Starfield and Crimson Beacon",
+  "tags": {
+    "technique": ["粒子与颗粒", "等高线与地形"],
+    "use": ["讲科研与研究生日常", "开场与片头"],
+    "tech": ["canvas2d"]
+  },
+  "tech": ["HTML", "CSS", "Canvas 2D", "JavaScript"],
+  "source": {
+    "label": "Weidi Zhang · Operorama – How Attention Shapes Belief · CreativeApplications",
+    "url": "https://www.creativeapplications.net/project/operorama-how-attention-shapes-belief/",
+    "note": "借鉴暗室里巨幅圆形投影与孤立红色光池的尺度关系。将穹顶移到观测台上方，星尘峡谷绕视轴倾转，日食光环在机械瞄具上方合拢。"
+  },
+  "preview": "example.png",
+  "thumb": "thumb.webp",
+  "entry": "demo/index.html",
+  "interactive": true,
+  "needs_mic": false,
+  "license": "MIT",
+  "license_note": "MIT 仅适用于本仓库原创代码，参考作品版权归原作者。",
+  "date": "2026-12-24",
+  "published": false,
+  "remake": false,
+  "review": "ref",
+  "duration_sec": 12,
+  "shot_times": [1.5, 6, 9],
+  "representative_time": 1.5
+}

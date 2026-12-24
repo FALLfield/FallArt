@@ -1,0 +1,31 @@
+{
+  "id": "FA-154",
+  "slug": "fa-154-truss-automata-silk-pennants",
+  "title_zh": "风塔信号 · 桁架旋绸剧场",
+  "title_en": "Wind Tower Semaphore · Truss Automata Pennants",
+  "tags": {
+    "technique": ["轴测与几何体", "程序化纹理"],
+    "use": ["背景与转场", "开场与片头"],
+    "tech": ["canvas2d"]
+  },
+  "tech": ["HTML", "CSS", "Canvas 2D", "JavaScript"],
+  "source": {
+    "label": "Pinaffo & Pluvinage · Fanion Locomotion · Colossal",
+    "url": "https://www.thisiscolossal.com/2026/12/pinaffo-pluvinage-fanion-locomotion-kinetic-installation/",
+    "note": "借鉴细长机械臂牵引拼色绸带、前后旗弧层层相套的节律。将五座桦木风塔错排在冷黑玄武岩穹廊里，用朱红与银白、金黄与群青、电光青与炭黑传递三组信号。"
+  },
+  "preview": "example.png",
+  "thumb": "thumb.webp",
+  "entry": "demo/index.html",
+  "interactive": true,
+  "needs_mic": false,
+  "license": "MIT",
+  "license_note": "MIT 仅适用于本仓库原创代码，参考作品版权归原作者。",
+  "date": "2026-12-24",
+  "published": false,
+  "remake": false,
+  "review": "ref",
+  "duration_sec": 12,
+  "shot_times": [6, 11, 1.5],
+  "representative_time": 1.5
+}

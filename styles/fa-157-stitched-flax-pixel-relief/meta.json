@@ -1,0 +1,31 @@
+{
+  "id": "FA-157",
+  "slug": "fa-157-stitched-flax-pixel-relief",
+  "title_zh": "经络标本 · 亚麻车线与离散方格浮雕",
+  "title_en": "Vascular Herbarium · Stitched Flax Pixel Relief",
+  "tags": {
+    "technique": ["程序化纹理", "点阵与节点网络"],
+    "use": ["开场与片头", "讲科研与研究生日常"],
+    "tech": ["canvas2d"]
+  },
+  "tech": ["HTML", "CSS", "Canvas 2D", "JavaScript"],
+  "source": {
+    "label": "Raija Jokinen · Flax Figures / Collecting Green · Colossal",
+    "url": "https://www.thisiscolossal.com/2026/12/raija-jokinen-flax-figure-sculptures/",
+    "note": "借鉴亚麻絮片的透光孔隙、深蓝分叉车线与成簇绿色缝片。原创扇状植物从弯曲的根茎展开，翠绿方格随侧光散向叶缘。"
+  },
+  "preview": "example.png",
+  "thumb": "thumb.webp",
+  "entry": "demo/index.html",
+  "interactive": true,
+  "needs_mic": false,
+  "license": "MIT",
+  "license_note": "MIT 仅适用于本仓库原创代码，参考作品版权归原作者。",
+  "date": "2026-12-24",
+  "published": false,
+  "remake": false,
+  "review": "ref",
+  "duration_sec": 14,
+  "shot_times": [1, 5, 9.5],
+  "representative_time": 5
+}

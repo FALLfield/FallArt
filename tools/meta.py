@@ -159,6 +159,10 @@ SLUGS={
  'FA-151':'fa-151-macro-ice-needle-refraction',
  'FA-152':'fa-152-stippled-ink-surreal-poster',
  'FA-153':'fa-153-direct-ink-hatch-shadow-slats',
+ 'FA-154':'fa-154-truss-automata-silk-pennants',
+ 'FA-155':'fa-155-fisheye-oculus-crimson-beacon',
+ 'FA-156':'fa-156-jacquard-loom-binary-weave',
+ 'FA-157':'fa-157-stitched-flax-pixel-relief',
 }
 REQUIRED=['id','slug','title_zh','source.url','preview','entry','published']
 SHOT=os.path.join(os.path.dirname(os.path.abspath(__file__)),'shot.sh')

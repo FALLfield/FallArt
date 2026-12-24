@@ -1,6 +1,6 @@
 # 总索引
 
-更新：见 git log。共 148 张风格卡；已复刻 148；静态检查通过 148。
+更新：见 git log。共 152 张风格卡；已复刻 152；静态检查通过 152。
 
 | 编号 | 名字 | 复刻状态 | 入口文件 | Codex 耗时(秒) | 静态检查 |
 |---|---|---|---|---|---|
@@ -152,3 +152,7 @@
 | FA-151 | 霜隙 · 冰针与冻泡折射 | 已复刻 | [Demo](styles/fa-151-macro-ice-needle-refraction/demo/index.html) · [SKILL.md](styles/fa-151-macro-ice-needle-refraction/SKILL.md) | 462 | 通过 |
 | FA-152 | 卷云观星塔 · 粗墨密点撞色海报 | 已复刻 | [Demo](styles/fa-152-stippled-ink-surreal-poster/demo/index.html) · [SKILL.md](styles/fa-152-stippled-ink-surreal-poster/SKILL.md) | 395 | 通过 |
 | FA-153 | 岬角日晷 · 蘸水笔排线与栅影 | 已复刻 | [Demo](styles/fa-153-direct-ink-hatch-shadow-slats/demo/index.html) · [SKILL.md](styles/fa-153-direct-ink-hatch-shadow-slats/SKILL.md) | 415 | 通过 |
+| FA-154 | 风塔信号 · 桁架旋绸剧场 | 已复刻 | [Demo](styles/fa-154-truss-automata-silk-pennants/demo/index.html) · [SKILL.md](styles/fa-154-truss-automata-silk-pennants/SKILL.md) | 486 | 通过 |
+| FA-155 | 天穹瞳仪 · 鱼眼星幕与猩红信标 | 已复刻 | [Demo](styles/fa-155-fisheye-oculus-crimson-beacon/demo/index.html) · [SKILL.md](styles/fa-155-fisheye-oculus-crimson-beacon/SKILL.md) | 408 | 通过 |
+| FA-156 | 脉冲织机 · 暗框经纬码谱 | 已复刻 | [Demo](styles/fa-156-jacquard-loom-binary-weave/demo/index.html) · [SKILL.md](styles/fa-156-jacquard-loom-binary-weave/SKILL.md) | 431 | 通过 |
+| FA-157 | 经络标本 · 亚麻车线与离散方格浮雕 | 已复刻 | [Demo](styles/fa-157-stitched-flax-pixel-relief/demo/index.html) · [SKILL.md](styles/fa-157-stitched-flax-pixel-relief/SKILL.md) | 411 | 通过 |

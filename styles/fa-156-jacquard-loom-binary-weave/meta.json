@@ -1,0 +1,31 @@
+{
+  "id": "FA-156",
+  "slug": "fa-156-jacquard-loom-binary-weave",
+  "title_zh": "脉冲织机 · 暗框经纬码谱",
+  "title_en": "Pulse Loom · Dark-Frame Binary Weave",
+  "tags": {
+    "technique": ["程序化纹理", "点阵与节点网络"],
+    "use": ["讲数据", "讲 AI 原理"],
+    "tech": ["canvas2d"]
+  },
+  "tech": ["HTML", "CSS", "Canvas 2D", "JavaScript"],
+  "source": {
+    "label": "Drithi Kandoor · Machine Tongue · CreativeApplications",
+    "url": "https://www.creativeapplications.net/project/machine-tongue-imagining-non-human-communication/",
+    "note": "从暗棚木框、展开的经线与书口细密的断续色带中提取织纹。倾斜的木钢机架内，两把梭子把脉冲沿两轴织入青蓝、洋红与琥珀金的纱线。"
+  },
+  "preview": "example.png",
+  "thumb": "thumb.webp",
+  "entry": "demo/index.html",
+  "interactive": true,
+  "needs_mic": false,
+  "license": "MIT",
+  "license_note": "MIT 仅适用于本仓库原创代码，参考作品版权归原作者。",
+  "date": "2026-12-24",
+  "published": false,
+  "remake": false,
+  "review": "ref",
+  "duration_sec": 16,
+  "shot_times": [1.2, 8.4, 12.45],
+  "representative_time": 8.4
+}
