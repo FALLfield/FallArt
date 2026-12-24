@@ -2,7 +2,7 @@
 <p align="center"><strong>纯代码动态审美 Skill 库</strong><br>
 <em>Visual Style Skill Library</em></p>
 
-<p align="center"><sub>148 套看图复刻 Skill · 离线可运行 Demo · 零外部素材 · 零生图模型 · MIT 复刻代码</sub></p>
+<p align="center"><sub>152 套看图复刻 Skill · 离线可运行 Demo · 零外部素材 · 零生图模型 · MIT 复刻代码</sub></p>
 
 **如何使用本 Skill 库**　选中一件作品，打开「技法」，将对应的 `SKILL.md` 交给 Claude Code、Codex、Cursor 或 Antigravity。告诉它你的主题与输出尺寸，便可复用这套风格的构图、材质和运动节奏。
 
@@ -71,14 +71,14 @@
 - **可以停下来细看。** 所有演示都支持用 `?t=<秒>` 定帧，并响应系统的 `prefers-reduced-motion` 减弱动效偏好。
 - **技法可以复用。** 每份 `SKILL.md` 记录构图、配色、运动节奏、关键参数与常见失误。取用其中的「最短提示词模板」，换入自己的主题即可。
 
-## 风格目录 · 148 套
+## 风格目录 · 152 套
 
-148 套作品均已看图复刻，其中 140 套首次制作，8 套为早期作品的重制版（FA-034 至 FA-040、FA-043）。因来源网站的反爬限制，FA-121、FA-126、FA-130、FA-131、FA-136 均留空，不建占位，不重排后续编号。
+152 套作品均已看图复刻，其中 144 套首次制作，8 套为早期作品的重制版（FA-034 至 FA-040、FA-043）。因来源网站的反爬限制，FA-121、FA-126、FA-130、FA-131、FA-136 均留空，不建占位，不重排后续编号。
 
 展开任一分区即可浏览。「技法」打开手册，「Demo」链接到可在本地运行的 HTML 源文件。逐项复刻状态与静态检查结果见[总索引](INDEX.md)。
 
 <details>
-<summary><strong>动态视觉与商业片头</strong> · 115 套</summary>
+<summary><strong>动态视觉与商业片头</strong> · 119 套</summary>
 
 <table>
 <tr>
@@ -733,6 +733,28 @@
 <sub>FA-153</sub><br><strong>岬角日晷 · 蘸水笔排线与栅影</strong><br><sub>Canvas 2D</sub><br>
 <a href="styles/fa-153-direct-ink-hatch-shadow-slats/SKILL.md">技法</a> · <a href="styles/fa-153-direct-ink-hatch-shadow-slats/demo/index.html">Demo</a>
 </td>
+<td width="33%" align="center" valign="top">
+<a href="styles/fa-154-truss-automata-silk-pennants/SKILL.md"><img src="styles/fa-154-truss-automata-silk-pennants/thumb.webp" alt="石拱下的木桁架依次转动，红白与蓝黄绸带在塔顶卷成环" width="320"></a><br>
+<sub>FA-154</sub><br><strong>风塔信号 · 桁架旋绸剧场</strong><br><sub>Canvas 2D</sub><br>
+<a href="styles/fa-154-truss-automata-silk-pennants/SKILL.md">技法</a> · <a href="styles/fa-154-truss-automata-silk-pennants/demo/index.html">Demo</a>
+</td>
+<td width="33%" align="center" valign="top">
+<a href="styles/fa-155-fisheye-oculus-crimson-beacon/SKILL.md"><img src="styles/fa-155-fisheye-oculus-crimson-beacon/thumb.webp" alt="银色鱼眼星幕映出山谷，猩红光束照亮下方的机械瞄具" width="320"></a><br>
+<sub>FA-155</sub><br><strong>天穹瞳仪 · 鱼眼星幕与猩红信标</strong><br><sub>Canvas 2D</sub><br>
+<a href="styles/fa-155-fisheye-oculus-crimson-beacon/SKILL.md">技法</a> · <a href="styles/fa-155-fisheye-oculus-crimson-beacon/demo/index.html">Demo</a>
+</td>
+</tr>
+<tr>
+<td width="33%" align="center" valign="top">
+<a href="styles/fa-156-jacquard-loom-binary-weave/SKILL.md"><img src="styles/fa-156-jacquard-loom-binary-weave/thumb.webp" alt="斜置木框里，两把梭子将青蓝和洋红纱线织入深色布面" width="320"></a><br>
+<sub>FA-156</sub><br><strong>脉冲织机 · 暗框经纬码谱</strong><br><sub>Canvas 2D</sub><br>
+<a href="styles/fa-156-jacquard-loom-binary-weave/SKILL.md">技法</a> · <a href="styles/fa-156-jacquard-loom-binary-weave/demo/index.html">Demo</a>
+</td>
+<td width="33%" align="center" valign="top">
+<a href="styles/fa-157-stitched-flax-pixel-relief/SKILL.md"><img src="styles/fa-157-stitched-flax-pixel-relief/thumb.webp" alt="扇形亚麻叶上伸出分叉的蓝色车线，绿色方片从叶心散向右上方" width="320"></a><br>
+<sub>FA-157</sub><br><strong>经络标本 · 亚麻车线与离散方格浮雕</strong><br><sub>Canvas 2D</sub><br>
+<a href="styles/fa-157-stitched-flax-pixel-relief/SKILL.md">技法</a> · <a href="styles/fa-157-stitched-flax-pixel-relief/demo/index.html">Demo</a>
+</td>
 </tr>
 </table>
 
@@ -988,7 +1010,7 @@ styles/
     ├── meta.json          标题、标签、来源、重制标记与代表帧时间
     ├── example.png        1600 × 1000 画廊图
     ├── thumb.webp         800 × 500 缩略图
-    └── shot_vertical.png  三个时刻的竖屏画面并排，标注各自时间
+    └── shot_vertical.png  通常并排展示三个时刻的竖屏画面，FA-156 为单幅横图
 tools/                     生成与校验脚本
 ```
 
