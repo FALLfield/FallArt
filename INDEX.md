@@ -1,6 +1,6 @@
 # 总索引
 
-更新：见 git log。共 152 张风格卡；已复刻 152；静态检查通过 152。
+更新：见 git log。共 156 张风格卡；已复刻 156；静态检查通过 156。
 
 | 编号 | 名字 | 复刻状态 | 入口文件 | Codex 耗时(秒) | 静态检查 |
 |---|---|---|---|---|---|
@@ -156,3 +156,7 @@
 | FA-155 | 天穹瞳仪 · 鱼眼星幕与猩红信标 | 已复刻 | [Demo](styles/fa-155-fisheye-oculus-crimson-beacon/demo/index.html) · [SKILL.md](styles/fa-155-fisheye-oculus-crimson-beacon/SKILL.md) | 408 | 通过 |
 | FA-156 | 脉冲织机 · 暗框经纬码谱 | 已复刻 | [Demo](styles/fa-156-jacquard-loom-binary-weave/demo/index.html) · [SKILL.md](styles/fa-156-jacquard-loom-binary-weave/SKILL.md) | 431 | 通过 |
 | FA-157 | 经络标本 · 亚麻车线与离散方格浮雕 | 已复刻 | [Demo](styles/fa-157-stitched-flax-pixel-relief/demo/index.html) · [SKILL.md](styles/fa-157-stitched-flax-pixel-relief/SKILL.md) | 411 | 通过 |
+| FA-158 | 砖界切色 · 粗砾立面几何壁画 | 已复刻 | [Demo](styles/fa-158-masonry-cutplane-color-mural/demo/index.html) · [SKILL.md](styles/fa-158-masonry-cutplane-color-mural/SKILL.md) | 421 | 通过 |
+| FA-159 | 刻瓷岩层 · 密齿彩釉浮雕图腾 | 已复刻 | [Demo](styles/fa-159-incised-strata-porcelain-totem/demo/index.html) · [SKILL.md](styles/fa-159-incised-strata-porcelain-totem/SKILL.md) | 428 | 通过 |
+| FA-160 | 烈日厚涂 · 棱杯焦散与硬影静物 | 已复刻 | [Demo](styles/fa-160-impasto-sunlit-crystal-caustics/demo/index.html) · [SKILL.md](styles/fa-160-impasto-sunlit-crystal-caustics/SKILL.md) | 377 | 通过 |
+| FA-161 | 紫电铜殿 · 花纹铝板与音锣穹廊 | 已复刻 | [Demo](styles/fa-161-diamondplate-ultraviolet-gong-nave/demo/index.html) · [SKILL.md](styles/fa-161-diamondplate-ultraviolet-gong-nave/SKILL.md) | 476 | 通过 |

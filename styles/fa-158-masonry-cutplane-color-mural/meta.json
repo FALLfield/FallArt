@@ -1,0 +1,31 @@
+{
+  "id": "FA-158",
+  "slug": "fa-158-masonry-cutplane-color-mural",
+  "title_zh": "砖界切色 · 粗砾立面几何壁画",
+  "title_en": "Masonry Cut-Plane · Coarse Facade Geometric Mural",
+  "tags": {
+    "technique": ["程序化纹理", "抽象几何与形状隐喻"],
+    "use": ["背景与转场", "开场与片头"],
+    "tech": ["canvas2d"]
+  },
+  "tech": ["HTML", "CSS", "Canvas 2D", "JavaScript"],
+  "source": {
+    "label": "James Reka · Abstract Murals · Colossal",
+    "url": "https://www.thisiscolossal.com/2026/02/james-reka-abstract-murals-street-art/",
+    "note": "借鉴户外砖墙上弧形色块越过直线时突然换色的构成。把层叠的拱券与回弯拆成胶囊、半圆和扇面，沿两道切轴错拍滑移。斜阳照亮砂浆颗粒，砖缝穿过钴蓝、朱红、铬黄与曜石黑的漆层。"
+  },
+  "preview": "example.png",
+  "thumb": "thumb.webp",
+  "entry": "demo/index.html",
+  "interactive": true,
+  "needs_mic": false,
+  "license": "MIT",
+  "license_note": "MIT 仅适用于本仓库原创代码，参考作品版权归原作者。",
+  "date": "2026-12-25",
+  "published": false,
+  "remake": false,
+  "review": "ref",
+  "duration_sec": 12,
+  "shot_times": [3, 7, 11],
+  "representative_time": 11
+}

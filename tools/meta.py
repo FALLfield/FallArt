@@ -163,6 +163,10 @@ SLUGS={
  'FA-155':'fa-155-fisheye-oculus-crimson-beacon',
  'FA-156':'fa-156-jacquard-loom-binary-weave',
  'FA-157':'fa-157-stitched-flax-pixel-relief',
+ 'FA-158':'fa-158-masonry-cutplane-color-mural',
+ 'FA-159':'fa-159-incised-strata-porcelain-totem',
+ 'FA-160':'fa-160-impasto-sunlit-crystal-caustics',
+ 'FA-161':'fa-161-diamondplate-ultraviolet-gong-nave',
 }
 REQUIRED=['id','slug','title_zh','source.url','preview','entry','published']
 SHOT=os.path.join(os.path.dirname(os.path.abspath(__file__)),'shot.sh')

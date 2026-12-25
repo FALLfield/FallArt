@@ -1,0 +1,31 @@
+{
+  "id": "FA-159",
+  "slug": "fa-159-incised-strata-porcelain-totem",
+  "title_zh": "刻瓷岩层 · 密齿彩釉浮雕图腾",
+  "title_en": "Incised Ceramic Strata · Combed Relief Totem",
+  "tags": {
+    "technique": ["等高线与地形", "程序化纹理"],
+    "use": ["开场与片头", "背景与转场"],
+    "tech": ["canvas2d"]
+  },
+  "tech": ["HTML", "CSS", "Canvas 2D", "JavaScript"],
+  "source": {
+    "label": "Donté K. Hayes · Ceramic & Porcelain Sculptures · Colossal",
+    "url": "https://www.thisiscolossal.com/2026/02/donte-k-hayes-ceramics-porcelain-sculptures/",
+    "note": "借鉴染色瓷雕的密齿压痕、沿起伏包裹的哑光色带与黑瓷棱面的细碎反光。改写为多瓣礁岩，侧光掠过旋转的断层，依次显出焦陶红与冰蓝、米杏与苔绿、通体曜石黑三种釉面。"
+  },
+  "preview": "example.png",
+  "thumb": "thumb.webp",
+  "entry": "demo/index.html",
+  "interactive": true,
+  "needs_mic": false,
+  "license": "MIT",
+  "license_note": "MIT 仅适用于本仓库原创代码，参考作品版权归原作者。",
+  "date": "2026-12-25",
+  "published": false,
+  "remake": false,
+  "review": "ref",
+  "duration_sec": 12,
+  "shot_times": [1.6, 5, 9.8],
+  "representative_time": 1.6
+}

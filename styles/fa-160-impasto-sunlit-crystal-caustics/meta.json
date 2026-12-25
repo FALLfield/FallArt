@@ -1,0 +1,31 @@
+{
+  "id": "FA-160",
+  "slug": "fa-160-impasto-sunlit-crystal-caustics",
+  "title_zh": "烈日厚涂 · 棱杯焦散与硬影静物",
+  "title_en": "Impasto Sunlit Still Life · Crystal Caustics & Hard Shadows",
+  "tags": {
+    "technique": ["程序化纹理", "拼贴与手绘"],
+    "use": ["背景与转场", "开场与片头"],
+    "tech": ["canvas2d"]
+  },
+  "tech": ["HTML", "CSS", "Canvas 2D", "JavaScript"],
+  "source": {
+    "label": "Leah Gardner · Sunlit Still-Life Paintings · Colossal",
+    "url": "https://www.thisiscolossal.com/2026/12/leah-gardner-sunlit-still-life-paintings-books/",
+    "note": "借鉴晴昼油画静物的厚涂刀痕、蓝灰硬影与晶杯投下的金色碎光。用无字陶砖搭出阶梯，改画八角锡铜棱壶和菱格晶杯。太阳转向时，壶面依次翻出冷暖反光，杯底的琥珀色光斑跟着长影移动。"
+  },
+  "preview": "example.png",
+  "thumb": "thumb.webp",
+  "entry": "demo/index.html",
+  "interactive": true,
+  "needs_mic": false,
+  "license": "MIT",
+  "license_note": "MIT 仅适用于本仓库原创代码，参考作品版权归原作者。",
+  "date": "2026-12-25",
+  "published": false,
+  "remake": false,
+  "review": "ref",
+  "duration_sec": 12,
+  "shot_times": [0.6, 3, 5.4],
+  "representative_time": 5.4
+}

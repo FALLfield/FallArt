@@ -1,0 +1,31 @@
+{
+  "id": "FA-161",
+  "slug": "fa-161-diamondplate-ultraviolet-gong-nave",
+  "title_zh": "紫电铜殿 · 花纹铝板与音锣穹廊",
+  "title_en": "Ultraviolet Brass Nave · Diamond-Plate Acoustic Sanctuary",
+  "tags": {
+    "technique": ["程序化纹理", "声音可视化"],
+    "use": ["开场与片头", "背景与转场"],
+    "tech": ["canvas2d"]
+  },
+  "tech": ["HTML", "CSS", "Canvas 2D", "JavaScript"],
+  "source": {
+    "label": "Guadalupe Maravilla · Consejos de las Estrellas · Colossal",
+    "url": "https://www.thisiscolossal.com/2026/12/guadalupe-maravilla-consejos-de-las-estrellas/",
+    "note": "借鉴暗木穹厅中花纹铝板、六边形锣架与冷紫地光、琥珀吊灯的强烈对照。把两列铝翼收向中轴，以锤纹黄铜巨锣为中心，让同心声波依次扫亮翼墙与镜面通道。"
+  },
+  "preview": "example.png",
+  "thumb": "thumb.webp",
+  "entry": "demo/index.html",
+  "interactive": true,
+  "needs_mic": false,
+  "license": "MIT",
+  "license_note": "MIT 仅适用于本仓库原创代码，参考作品版权归原作者。",
+  "date": "2026-12-25",
+  "published": false,
+  "remake": false,
+  "review": "ref",
+  "duration_sec": 12,
+  "shot_times": [0.2, 1.4, 2.5],
+  "representative_time": 1.4
+}
