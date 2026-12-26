@@ -1,0 +1,31 @@
+{
+  "id": "FA-163",
+  "slug": "fa-163-parhelia-gouache-omen-folio",
+  "title_zh": "幻日古卷 · 矿物水粉天象奇观",
+  "title_en": "Parhelia Gouache Folio · Celestial Omen",
+  "date": "2026-12-26",
+  "published": false,
+  "remake": false,
+  "review": "ref",
+  "tags": {
+    "technique": ["拼贴与手绘", "程序化纹理"],
+    "use": ["开场与片头", "背景与转场"],
+    "tech": ["canvas2d"]
+  },
+  "tech": ["HTML", "CSS", "Canvas 2D", "JavaScript"],
+  "source": {
+    "label": "Hans Burgkmair the Younger et al. · The Book of Miracles · Colossal",
+    "url": "https://www.thisiscolossal.com/2026/11/the-book-of-miracles-augsburger-wunderzeichenbuch/",
+    "note": "取古卷中云缘的白粉细线、火舌的分锋和金星的短笔，改作竖幅。玄武岩台地上架起圆顶观测塔，三日交晕、铜绿浑仪与彗月依次照亮塔群。"
+  },
+  "interactive": true,
+  "needs_mic": false,
+  "preview": "example.png",
+  "thumb": "thumb.webp",
+  "entry": "demo/index.html",
+  "license": "MIT",
+  "license_note": "MIT 仅适用于本仓库原创代码，参考作品版权归原作者。",
+  "duration_sec": 12,
+  "representative_time": 2,
+  "shot_times": [2, 6, 10]
+}

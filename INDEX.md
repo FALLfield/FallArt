@@ -1,6 +1,6 @@
 # 总索引
 
-更新：见 git log。共 156 张风格卡；已复刻 156；静态检查通过 156。
+更新：见 git log。共 160 张风格卡；已复刻 160；静态检查通过 160。
 
 | 编号 | 名字 | 复刻状态 | 入口文件 | Codex 耗时(秒) | 静态检查 |
 |---|---|---|---|---|---|
@@ -160,3 +160,7 @@
 | FA-159 | 刻瓷岩层 · 密齿彩釉浮雕图腾 | 已复刻 | [Demo](styles/fa-159-incised-strata-porcelain-totem/demo/index.html) · [SKILL.md](styles/fa-159-incised-strata-porcelain-totem/SKILL.md) | 428 | 通过 |
 | FA-160 | 烈日厚涂 · 棱杯焦散与硬影静物 | 已复刻 | [Demo](styles/fa-160-impasto-sunlit-crystal-caustics/demo/index.html) · [SKILL.md](styles/fa-160-impasto-sunlit-crystal-caustics/SKILL.md) | 377 | 通过 |
 | FA-161 | 紫电铜殿 · 花纹铝板与音锣穹廊 | 已复刻 | [Demo](styles/fa-161-diamondplate-ultraviolet-gong-nave/demo/index.html) · [SKILL.md](styles/fa-161-diamondplate-ultraviolet-gong-nave/SKILL.md) | 476 | 通过 |
+| FA-162 | 经纬棱棘 · 纸藤彩格编织塔 | 已复刻 | [Demo](styles/fa-162-woven-reed-chromatic-lattice/demo/index.html) · [SKILL.md](styles/fa-162-woven-reed-chromatic-lattice/SKILL.md) | 451 | 通过 |
+| FA-163 | 幻日古卷 · 矿物水粉天象奇观 | 已复刻 | [Demo](styles/fa-163-parhelia-gouache-omen-folio/demo/index.html) · [SKILL.md](styles/fa-163-parhelia-gouache-omen-folio/SKILL.md) | 564 | 通过 |
+| FA-164 | 扫描蚀版 · 洋红黑墨干涉波谱 | 已复刻 | [Demo](styles/fa-164-scanline-magenta-vortex-plate/demo/index.html) · [SKILL.md](styles/fa-164-scanline-magenta-vortex-plate/SKILL.md) | 363 | 通过 |
+| FA-165 | 石墨天光 · 点刻灯塔与悬灯海景 | 已复刻 | [Demo](styles/fa-165-graphite-stipple-beacon-abyss/demo/index.html) · [SKILL.md](styles/fa-165-graphite-stipple-beacon-abyss/SKILL.md) | 523 | 通过 |

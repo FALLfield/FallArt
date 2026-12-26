@@ -167,6 +167,10 @@ SLUGS={
  'FA-159':'fa-159-incised-strata-porcelain-totem',
  'FA-160':'fa-160-impasto-sunlit-crystal-caustics',
  'FA-161':'fa-161-diamondplate-ultraviolet-gong-nave',
+ 'FA-162':'fa-162-woven-reed-chromatic-lattice',
+ 'FA-163':'fa-163-parhelia-gouache-omen-folio',
+ 'FA-164':'fa-164-scanline-magenta-vortex-plate',
+ 'FA-165':'fa-165-graphite-stipple-beacon-abyss',
 }
 REQUIRED=['id','slug','title_zh','source.url','preview','entry','published']
 SHOT=os.path.join(os.path.dirname(os.path.abspath(__file__)),'shot.sh')

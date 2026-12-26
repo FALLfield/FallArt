@@ -1,0 +1,31 @@
+{
+  "id": "FA-165",
+  "slug": "fa-165-graphite-stipple-beacon-abyss",
+  "title_zh": "石墨天光 · 点刻灯塔与悬灯海景",
+  "title_en": "Graphite Stipple Beacon · Sunbeam & Lantern Etching",
+  "date": "2026-12-26",
+  "tags": {
+    "technique": ["拼贴与手绘", "粒子与颗粒"],
+    "use": ["开场与片头", "背景与转场"],
+    "tech": ["canvas2d"]
+  },
+  "tech": ["HTML", "CSS", "Canvas 2D", "JavaScript"],
+  "source": {
+    "label": "Juliet Schreckinger · Limitless Sea · Colossal",
+    "url": "https://www.thisiscolossal.com/2026/11/juliet-schreckinger-limitless-sea-ink-graphite-drawings/",
+    "note": "取石墨云缘的碎银光、钢笔点刻的砖石明暗与提灯玻璃的横向棱纹。以冷青灰画玄武岩礁柱上的孤塔，切入铁链悬灯，再从低处望向暴雨中交替扫过浪脊的双束塔光。"
+  },
+  "preview": "example.png",
+  "thumb": "thumb.webp",
+  "entry": "demo/index.html",
+  "interactive": true,
+  "needs_mic": false,
+  "license": "MIT",
+  "license_note": "MIT 仅适用于本仓库原创代码，参考作品版权归原作者。",
+  "published": false,
+  "remake": false,
+  "review": "ref",
+  "duration_sec": 12,
+  "shot_times": [1.5, 6, 10],
+  "representative_time": 1.5
+}

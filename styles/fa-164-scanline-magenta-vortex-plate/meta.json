@@ -1,0 +1,31 @@
+{
+  "id": "FA-164",
+  "slug": "fa-164-scanline-magenta-vortex-plate",
+  "title_zh": "扫描蚀版 · 洋红黑墨干涉波谱",
+  "title_en": "Scanline Interference Plate · Magenta & Carbon Vortex",
+  "tags": {
+    "technique": ["点阵与节点网络", "声音可视化"],
+    "use": ["讲 AI 原理", "开场与片头"],
+    "tech": ["canvas2d"]
+  },
+  "tech": ["HTML", "CSS", "Canvas 2D", "JavaScript"],
+  "source": {
+    "label": "Jacob Hulmston & Martin Uhrecký · The Soulbreaker Codex · It's Nice That",
+    "url": "https://www.itsnicethat.com/articles/jacob-hulmston-martin-uhrecky-the-soulbreaker-codex-graphic-design-publication-project-261126",
+    "note": "从书页中的碎线、回旋墨迹与疏密变化的矩点提取节奏。将双色墨层叠入同一幅竖版，用相位差驱动旋涡、声波切片和栅格暗孔依次显形。"
+  },
+  "preview": "example.png",
+  "thumb": "thumb.webp",
+  "entry": "demo/index.html",
+  "interactive": true,
+  "needs_mic": false,
+  "license": "MIT",
+  "license_note": "MIT 仅适用于本仓库原创代码，参考作品版权归原作者。",
+  "date": "2026-12-26",
+  "published": false,
+  "remake": false,
+  "review": "ref",
+  "duration_sec": 12,
+  "shot_times": [1.5, 6, 10.5],
+  "representative_time": 1.5
+}
