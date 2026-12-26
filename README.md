@@ -2,7 +2,7 @@
 <p align="center"><strong>纯代码动态审美 Skill 库</strong><br>
 <em>Visual Style Skill Library</em></p>
 
-<p align="center"><sub>156 套看图复刻 Skill · 离线可运行 Demo · 零外部素材 · 零生图模型 · MIT 复刻代码</sub></p>
+<p align="center"><sub>160 套看图复刻 Skill · 离线可运行 Demo · 零外部素材 · 零生图模型 · MIT 复刻代码</sub></p>
 
 **如何使用本 Skill 库**　选中一件作品，打开「技法」，将对应的 `SKILL.md` 交给 Claude Code、Codex、Cursor 或 Antigravity。告诉它你的主题与输出尺寸，便可复用这套风格的构图、材质和运动节奏。
 
@@ -71,14 +71,14 @@
 - **可以停下来细看。** 所有演示都支持用 `?t=<秒>` 定帧，并响应系统的 `prefers-reduced-motion` 减弱动效偏好。
 - **技法可以复用。** 每份 `SKILL.md` 记录构图、配色、运动节奏、关键参数与常见失误。取用其中的「最短提示词模板」，换入自己的主题即可。
 
-## 风格目录 · 156 套
+## 风格目录 · 160 套
 
-156 套作品均已看图复刻，其中 148 套首次制作，8 套为早期作品的重制版（FA-034 至 FA-040、FA-043）。因来源网站的反爬限制，FA-121、FA-126、FA-130、FA-131、FA-136 均留空，不建占位，不重排后续编号。
+160 套作品均已看图复刻，其中 152 套首次制作，8 套为早期作品的重制版（FA-034 至 FA-040、FA-043）。因来源网站的反爬限制，FA-121、FA-126、FA-130、FA-131、FA-136 均留空，不建占位，不重排后续编号。
 
 展开任一分区即可浏览。「技法」打开手册，「Demo」链接到可在本地运行的 HTML 源文件。逐项复刻状态与静态检查结果见[总索引](INDEX.md)。
 
 <details>
-<summary><strong>动态视觉与商业片头</strong> · 123 套</summary>
+<summary><strong>动态视觉与商业片头</strong> · 127 套</summary>
 
 <table>
 <tr>
@@ -776,6 +776,30 @@
 <a href="styles/fa-161-diamondplate-ultraviolet-gong-nave/SKILL.md"><img src="styles/fa-161-diamondplate-ultraviolet-gong-nave/thumb.webp" alt="紫光照亮穹廊两侧的铝板，金色光环从中央铜锣向外扩散" width="320"></a><br>
 <sub>FA-161</sub><br><strong>紫电铜殿 · 花纹铝板与音锣穹廊</strong><br><sub>Canvas 2D</sub><br>
 <a href="styles/fa-161-diamondplate-ultraviolet-gong-nave/SKILL.md">技法</a> · <a href="styles/fa-161-diamondplate-ultraviolet-gong-nave/demo/index.html">Demo</a>
+</td>
+</tr>
+<tr>
+<td width="33%" align="center" valign="top">
+<a href="styles/fa-162-woven-reed-chromatic-lattice/SKILL.md"><img src="styles/fa-162-woven-reed-chromatic-lattice/thumb.webp" alt="朱红与钴蓝的纸藤编成三座尖塔，金色菱形凸棱在侧光下交错起伏" width="320"></a><br>
+<sub>FA-162</sub><br><strong>经纬棱棘 · 纸藤彩格编织塔</strong><br><sub>Canvas 2D</sub><br>
+<a href="styles/fa-162-woven-reed-chromatic-lattice/SKILL.md">技法</a> · <a href="styles/fa-162-woven-reed-chromatic-lattice/demo/index.html">Demo</a>
+</td>
+<td width="33%" align="center" valign="top">
+<a href="styles/fa-163-parhelia-gouache-omen-folio/SKILL.md"><img src="styles/fa-163-parhelia-gouache-omen-folio/thumb.webp" alt="朱红云层间三轮金日相连，下方的圆顶观测塔立在岩台上" width="320"></a><br>
+<sub>FA-163</sub><br><strong>幻日古卷 · 矿物水粉天象奇观</strong><br><sub>Canvas 2D</sub><br>
+<a href="styles/fa-163-parhelia-gouache-omen-folio/SKILL.md">技法</a> · <a href="styles/fa-163-parhelia-gouache-omen-folio/demo/index.html">Demo</a>
+</td>
+<td width="33%" align="center" valign="top">
+<a href="styles/fa-164-scanline-magenta-vortex-plate/SKILL.md"><img src="styles/fa-164-scanline-magenta-vortex-plate/thumb.webp" alt="洋红与炭黑的双旋涡在米白纸面交叠，细线沿阶梯状边缘收拢" width="320"></a><br>
+<sub>FA-164</sub><br><strong>扫描蚀版 · 洋红黑墨干涉波谱</strong><br><sub>Canvas 2D</sub><br>
+<a href="styles/fa-164-scanline-magenta-vortex-plate/SKILL.md">技法</a> · <a href="styles/fa-164-scanline-magenta-vortex-plate/demo/index.html">Demo</a>
+</td>
+</tr>
+<tr>
+<td width="33%" align="center" valign="top">
+<a href="styles/fa-165-graphite-stipple-beacon-abyss/SKILL.md"><img src="styles/fa-165-graphite-stipple-beacon-abyss/thumb.webp" alt="光束穿过深色云层，照亮礁石上的灯塔和海面浪尖" width="320"></a><br>
+<sub>FA-165</sub><br><strong>石墨天光 · 点刻灯塔与悬灯海景</strong><br><sub>Canvas 2D</sub><br>
+<a href="styles/fa-165-graphite-stipple-beacon-abyss/SKILL.md">技法</a> · <a href="styles/fa-165-graphite-stipple-beacon-abyss/demo/index.html">Demo</a>
 </td>
 </tr>
 </table>
