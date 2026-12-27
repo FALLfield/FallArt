@@ -2,7 +2,7 @@
 <p align="center"><strong>纯代码动态审美 Skill 库</strong><br>
 <em>Visual Style Skill Library</em></p>
 
-<p align="center"><sub>160 套看图复刻 Skill · 离线可运行 Demo · 零外部素材 · 零生图模型 · MIT 复刻代码</sub></p>
+<p align="center"><sub>164 套看图复刻 Skill · 离线可运行 Demo · 零外部素材 · 零生图模型 · MIT 复刻代码</sub></p>
 
 **如何使用本 Skill 库**　选中一件作品，打开「技法」，将对应的 `SKILL.md` 交给 Claude Code、Codex、Cursor 或 Antigravity。告诉它你的主题与输出尺寸，便可复用这套风格的构图、材质和运动节奏。
 
@@ -71,14 +71,14 @@
 - **可以停下来细看。** 所有演示都支持用 `?t=<秒>` 定帧，并响应系统的 `prefers-reduced-motion` 减弱动效偏好。
 - **技法可以复用。** 每份 `SKILL.md` 记录构图、配色、运动节奏、关键参数与常见失误。取用其中的「最短提示词模板」，换入自己的主题即可。
 
-## 风格目录 · 160 套
+## 风格目录 · 164 套
 
-160 套作品均已看图复刻，其中 152 套首次制作，8 套为早期作品的重制版（FA-034 至 FA-040、FA-043）。因来源网站的反爬限制，FA-121、FA-126、FA-130、FA-131、FA-136 均留空，不建占位，不重排后续编号。
+164 套作品均已看图复刻，其中 156 套首次制作，8 套为早期作品的重制版（FA-034 至 FA-040、FA-043）。因来源网站的反爬限制，FA-121、FA-126、FA-130、FA-131、FA-136 均留空，不建占位，不重排后续编号。
 
 展开任一分区即可浏览。「技法」打开手册，「Demo」链接到可在本地运行的 HTML 源文件。逐项复刻状态与静态检查结果见[总索引](INDEX.md)。
 
 <details>
-<summary><strong>动态视觉与商业片头</strong> · 127 套</summary>
+<summary><strong>动态视觉与商业片头</strong> · 131 套</summary>
 
 <table>
 <tr>
@@ -800,6 +800,28 @@
 <a href="styles/fa-165-graphite-stipple-beacon-abyss/SKILL.md"><img src="styles/fa-165-graphite-stipple-beacon-abyss/thumb.webp" alt="光束穿过深色云层，照亮礁石上的灯塔和海面浪尖" width="320"></a><br>
 <sub>FA-165</sub><br><strong>石墨天光 · 点刻灯塔与悬灯海景</strong><br><sub>Canvas 2D</sub><br>
 <a href="styles/fa-165-graphite-stipple-beacon-abyss/SKILL.md">技法</a> · <a href="styles/fa-165-graphite-stipple-beacon-abyss/demo/index.html">Demo</a>
+</td>
+<td width="33%" align="center" valign="top">
+<a href="styles/fa-166-hardedge-mural-facade-grid/SKILL.md"><img src="styles/fa-166-hardedge-mural-facade-grid/thumb.webp" alt="红黄圆盘横跨粉色砖墙，黑色斜带穿过阶梯楼顶与窗台" width="320"></a><br>
+<sub>FA-166</sub><br><strong>硬边壁画 · 砖墙色块与彩绘场</strong><br><sub>Canvas 2D</sub><br>
+<a href="styles/fa-166-hardedge-mural-facade-grid/SKILL.md">技法</a> · <a href="styles/fa-166-hardedge-mural-facade-grid/demo/index.html">Demo</a>
+</td>
+<td width="33%" align="center" valign="top">
+<a href="styles/fa-167-layered-folium-botanical-plate/SKILL.md"><img src="styles/fa-167-layered-folium-botanical-plate/thumb.webp" alt="两朵绿萼花对称舒展，朱蓝花丝顶着金珠，深蓝锯齿叶在下方交叠" width="320"></a><br>
+<sub>FA-167</sub><br><strong>版画叶谱 · 对称奇幻植物套印</strong><br><sub>Canvas 2D</sub><br>
+<a href="styles/fa-167-layered-folium-botanical-plate/SKILL.md">技法</a> · <a href="styles/fa-167-layered-folium-botanical-plate/demo/index.html">Demo</a>
+</td>
+</tr>
+<tr>
+<td width="33%" align="center" valign="top">
+<a href="styles/fa-168-scissor-cutout-riso-overprint/SKILL.md"><img src="styles/fa-168-scissor-cutout-riso-overprint/thumb.webp" alt="黑白叶轮切入荧光绿网格和洋红折带，彩色圆点沿纸边排列" width="320"></a><br>
+<sub>FA-168</sub><br><strong>剪刀孔版 · 硬切拼贴与荧光套印</strong><br><sub>Canvas 2D</sub><br>
+<a href="styles/fa-168-scissor-cutout-riso-overprint/SKILL.md">技法</a> · <a href="styles/fa-168-scissor-cutout-riso-overprint/demo/index.html">Demo</a>
+</td>
+<td width="33%" align="center" valign="top">
+<a href="styles/fa-169-jogakbo-mineral-textile-court/SKILL.md"><img src="styles/fa-169-jogakbo-mineral-textile-court/thumb.webp" alt="蓝色碎砾带绕过浅色弧口，深蓝圆斑嵌在砖石与草席之间" width="320"></a><br>
+<sub>FA-169</sub><br><strong>大地拼布 · 矿物砾石与粗麻切面</strong><br><sub>Canvas 2D</sub><br>
+<a href="styles/fa-169-jogakbo-mineral-textile-court/SKILL.md">技法</a> · <a href="styles/fa-169-jogakbo-mineral-textile-court/demo/index.html">Demo</a>
 </td>
 </tr>
 </table>
