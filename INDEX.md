@@ -1,6 +1,6 @@
 # 总索引
 
-更新：见 git log。共 160 张风格卡；已复刻 160；静态检查通过 160。
+更新：见 git log。共 164 张风格卡；已复刻 164；静态检查通过 164。
 
 | 编号 | 名字 | 复刻状态 | 入口文件 | Codex 耗时(秒) | 静态检查 |
 |---|---|---|---|---|---|
@@ -164,3 +164,7 @@
 | FA-163 | 幻日古卷 · 矿物水粉天象奇观 | 已复刻 | [Demo](styles/fa-163-parhelia-gouache-omen-folio/demo/index.html) · [SKILL.md](styles/fa-163-parhelia-gouache-omen-folio/SKILL.md) | 564 | 通过 |
 | FA-164 | 扫描蚀版 · 洋红黑墨干涉波谱 | 已复刻 | [Demo](styles/fa-164-scanline-magenta-vortex-plate/demo/index.html) · [SKILL.md](styles/fa-164-scanline-magenta-vortex-plate/SKILL.md) | 363 | 通过 |
 | FA-165 | 石墨天光 · 点刻灯塔与悬灯海景 | 已复刻 | [Demo](styles/fa-165-graphite-stipple-beacon-abyss/demo/index.html) · [SKILL.md](styles/fa-165-graphite-stipple-beacon-abyss/SKILL.md) | 523 | 通过 |
+| FA-166 | 硬边壁画 · 砖墙色块与彩绘场 | 已复刻 | [Demo](styles/fa-166-hardedge-mural-facade-grid/demo/index.html) · [SKILL.md](styles/fa-166-hardedge-mural-facade-grid/SKILL.md) | 441 | 通过 |
+| FA-167 | 版画叶谱 · 对称奇幻植物套印 | 已复刻 | [Demo](styles/fa-167-layered-folium-botanical-plate/demo/index.html) · [SKILL.md](styles/fa-167-layered-folium-botanical-plate/SKILL.md) | 477 | 通过 |
+| FA-168 | 剪刀孔版 · 硬切拼贴与荧光套印 | 已复刻 | [Demo](styles/fa-168-scissor-cutout-riso-overprint/demo/index.html) · [SKILL.md](styles/fa-168-scissor-cutout-riso-overprint/SKILL.md) | 329 | 通过 |
+| FA-169 | 大地拼布 · 矿物砾石与粗麻切面 | 已复刻 | [Demo](styles/fa-169-jogakbo-mineral-textile-court/demo/index.html) · [SKILL.md](styles/fa-169-jogakbo-mineral-textile-court/SKILL.md) | 482 | 通过 |

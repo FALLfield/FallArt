@@ -1,0 +1,31 @@
+{
+  "id": "FA-169",
+  "slug": "fa-169-jogakbo-mineral-textile-court",
+  "title_zh": "大地拼布 · 矿物砾石与粗麻切面",
+  "title_en": "Jogakbo Mineral Court · Crushed Stone & Linen Patchwork",
+  "tags": {
+    "technique": ["程序化纹理", "抽象几何与形状隐喻"],
+    "use": ["背景与转场", "讲系统与平台"],
+    "tech": ["canvas2d"]
+  },
+  "tech": ["HTML", "CSS", "Canvas 2D", "JavaScript"],
+  "source": {
+    "label": "Sangmin Oh · The River Remembers the Hands · Colossal",
+    "url": "https://www.thisiscolossal.com/2026/12/sangmin-oh-the-river-remembers-the-hands/",
+    "note": "提炼广场方格与自由拼布的尺度反差，让冷蓝碎砾沿弧口嵌入浅石，横苇截住纵向草席。以原创切分和侧光连接微距、航拍与斜俯视。"
+  },
+  "preview": "example.png",
+  "thumb": "thumb.webp",
+  "entry": "demo/index.html",
+  "interactive": true,
+  "needs_mic": false,
+  "license": "MIT",
+  "license_note": "MIT 仅适用于本仓库原创代码，参考作品版权归原作者。",
+  "date": "2026-12-27",
+  "published": false,
+  "remake": false,
+  "review": "ref",
+  "duration_sec": 12,
+  "shot_times": [1.5, 6, 10],
+  "representative_time": 1.5
+}

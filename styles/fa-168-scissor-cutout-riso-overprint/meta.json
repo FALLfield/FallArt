@@ -1,0 +1,31 @@
+{
+  "id": "FA-168",
+  "slug": "fa-168-scissor-cutout-riso-overprint",
+  "title_zh": "剪刀孔版 · 硬切拼贴与荧光套印",
+  "title_en": "Scissor Cutout · Jagged Collage & Riso Overprint",
+  "tags": {
+    "technique": ["拼贴与手绘", "程序化纹理"],
+    "use": ["开场与片头", "背景与转场"],
+    "tech": ["canvas2d"]
+  },
+  "tech": ["HTML", "CSS", "Canvas 2D", "JavaScript"],
+  "source": {
+    "label": "Jake Hollings · Drawing with Scissors · It's Nice That",
+    "url": "https://www.itsnicethat.com/articles/jake-hollings-drawing-with-scissors-art-discover-241126",
+    "note": "提取硬剪纸边、复印碳粉与孔版叠色。让碎裂的机械叶轮划过荧光折带，翻到黑卡上的日蚀折拱，再以两排倒置的建筑尖塔错印出翠绿窗格。"
+  },
+  "preview": "example.png",
+  "thumb": "thumb.webp",
+  "entry": "demo/index.html",
+  "interactive": true,
+  "needs_mic": false,
+  "license": "MIT",
+  "license_note": "MIT 仅适用于本仓库原创代码，参考作品版权归原作者。",
+  "date": "2026-12-27",
+  "published": false,
+  "remake": false,
+  "review": "ref",
+  "duration_sec": 12,
+  "shot_times": [1.5, 6, 10],
+  "representative_time": 1.5
+}

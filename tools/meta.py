@@ -171,6 +171,10 @@ SLUGS={
  'FA-163':'fa-163-parhelia-gouache-omen-folio',
  'FA-164':'fa-164-scanline-magenta-vortex-plate',
  'FA-165':'fa-165-graphite-stipple-beacon-abyss',
+ 'FA-166':'fa-166-hardedge-mural-facade-grid',
+ 'FA-167':'fa-167-layered-folium-botanical-plate',
+ 'FA-168':'fa-168-scissor-cutout-riso-overprint',
+ 'FA-169':'fa-169-jogakbo-mineral-textile-court',
 }
 REQUIRED=['id','slug','title_zh','source.url','preview','entry','published']
 SHOT=os.path.join(os.path.dirname(os.path.abspath(__file__)),'shot.sh')

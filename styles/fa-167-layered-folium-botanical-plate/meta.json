@@ -1,0 +1,31 @@
+{
+  "id": "FA-167",
+  "slug": "fa-167-layered-folium-botanical-plate",
+  "title_zh": "版画叶谱 · 对称奇幻植物套印",
+  "title_en": "Layered Folium · Symmetrical Botanical Print Plate",
+  "tags": {
+    "technique": ["拼贴与手绘", "程序化纹理"],
+    "use": ["背景与转场", "开场与片头"],
+    "tech": ["canvas2d"]
+  },
+  "tech": ["HTML", "CSS", "Canvas 2D", "JavaScript"],
+  "source": {
+    "label": "Taehyoung Maria Jeon · Folium / Plant Series · Colossal",
+    "url": "https://www.thisiscolossal.com/2026/09/taehyoung-maria-jeon-folium-botanical-illustration-book/",
+    "note": "提取暖纸上矿物色的薄朱线锁边、放射干刷与墨底金网。将花序重组为双生焰须、紫金合萼和交茎垂铃，让针尖、菱格与棘弧沿同一中轴开合。"
+  },
+  "preview": "example.png",
+  "thumb": "thumb.webp",
+  "entry": "demo/index.html",
+  "interactive": true,
+  "needs_mic": false,
+  "license": "MIT",
+  "license_note": "MIT 仅适用于本仓库原创代码，参考作品版权归原作者。",
+  "date": "2026-12-27",
+  "published": false,
+  "remake": false,
+  "review": "ref",
+  "duration_sec": 12,
+  "shot_times": [1.5, 6, 10],
+  "representative_time": 1.5
+}

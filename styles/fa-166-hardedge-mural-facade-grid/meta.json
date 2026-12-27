@@ -1,0 +1,31 @@
+{
+  "id": "FA-166",
+  "slug": "fa-166-hardedge-mural-facade-grid",
+  "title_zh": "硬边壁画 · 砖墙色块与彩绘场",
+  "title_en": "Hard-Edge Mural · Facade Blocks & Painted Court",
+  "tags": {
+    "technique": ["抽象几何与形状隐喻", "程序化纹理"],
+    "use": ["背景与转场", "开场与片头"],
+    "tech": ["canvas2d"]
+  },
+  "tech": ["HTML", "CSS", "Canvas 2D", "JavaScript"],
+  "source": {
+    "label": "Zebu · Abstract Geometric Urban Murals · Colossal",
+    "url": "https://www.thisiscolossal.com/2026/10/zebu-vibrant-abstract-murals/",
+    "note": "从外墙漆穿过砖缝、斜阳截断窗洞和白线跨越色面的关系出发，让阶梯塔楼上的圆盘沿钢梁滑合，折成有流苏的风车壁毯，再铺展成俯视的波浪运动广场。"
+  },
+  "preview": "example.png",
+  "thumb": "thumb.webp",
+  "entry": "demo/index.html",
+  "interactive": true,
+  "needs_mic": false,
+  "license": "MIT",
+  "license_note": "MIT 仅适用于本仓库原创代码，参考作品版权归原作者。",
+  "date": "2026-12-27",
+  "published": false,
+  "remake": false,
+  "review": "ref",
+  "duration_sec": 12,
+  "shot_times": [1.5, 6, 10],
+  "representative_time": 1.5
+}
