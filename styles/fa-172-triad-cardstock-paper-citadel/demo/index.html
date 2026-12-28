@@ -503,6 +503,7 @@ function town(t,colors){
 }
 
 function render(now){
+  if(!ready)return;
   time=now;
   const shot=floor(now%12/4),t=now%4,next=(shot+1)%3;
   const slide=ease((t-3.15)/.85);
@@ -532,15 +533,27 @@ const target=parseFloat(new URLSearchParams(location.search).get('t'));
 const seeking=Number.isFinite(target)&&target>=0;
 const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
 time=seeking?target:reduced?1.5:0;
+let ready=false,rafStarted=false;
 function resize(){
-  const ratio=min(devicePixelRatio||1,2,(seeking||reduced?2200:1320)/max(innerWidth,innerHeight));
-  W=canvas.width=Math.round(innerWidth*ratio);H=canvas.height=Math.round(innerHeight*ratio);
+  const cssW=canvas.clientWidth||innerWidth,cssH=canvas.clientHeight||innerHeight;
+  if(!(cssW>0&&cssH>0)){ready=false;return}
+  const ratio=min(devicePixelRatio||1,2,(seeking||reduced?2200:1320)/max(cssW,cssH));
+  const w=Math.round(cssW*ratio),h=Math.round(cssH*ratio);
+  if(!(w>0&&h>0)){ready=false;return}
+  if(ready&&canvas.width===w&&canvas.height===h)return;
+  W=canvas.width=w;H=canvas.height=h;
   frame=ctx.createImageData(W,H);depth=new Float32Array(W*H);owner=new Uint16Array(W*H);
-  render(time);
+  ready=true;render(time);
+  if(!seeking&&!reduced&&!rafStarted){
+    rafStarted=true;
+    const start=performance.now();
+    function tick(){render((performance.now()-start)/1000);requestAnimationFrame(tick)}
+    requestAnimationFrame(tick);
+  }
 }
 function change(){palette=(palette+1)%3;render(time)}
-addEventListener('resize',resize);
 canvas.addEventListener('pointermove',e=>{
+  if(!ready)return;
   mx=e.clientX/innerWidth*2-1;my=1-e.clientY/innerHeight*2;
   if(seeking||reduced)render(time);
 });
@@ -548,12 +561,9 @@ canvas.addEventListener('click',change);
 addEventListener('keydown',e=>{
   if(e.code==='Space'){e.preventDefault();if(!e.repeat)change()}
 });
+addEventListener('resize',resize);
+if(typeof ResizeObserver==='function')new ResizeObserver(resize).observe(canvas);
 resize();
-if(!seeking&&!reduced){
-  const start=performance.now();
-  function tick(){render((performance.now()-start)/1000);requestAnimationFrame(tick)}
-  requestAnimationFrame(tick);
-}
 </script>
 </body>
 </html>

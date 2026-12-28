@@ -410,6 +410,7 @@ function shade(t){
 const outgoing=document.createElement('canvas');
 let lastCut='';
 function draw(t){
+  if(!ready)return;
   time=t%12;
   const i=floor(time/4),phase=time-4*i;
   if(phase<=3.38){
@@ -437,19 +438,32 @@ function draw(t){
   shade(time-(i===2?12:0));
   display.restore();
 }
+let ready=false,rafStarted=false;
 function resize(){
-  const ratio=min(devicePixelRatio||1,2,(paused?2160:1920)/max(innerWidth,innerHeight));
-  canvas.width=Math.round(innerWidth*ratio);canvas.height=Math.round(innerHeight*ratio);
+  const cssW=canvas.clientWidth||innerWidth,cssH=canvas.clientHeight||innerHeight;
+  if(!(cssW>0&&cssH>0)){ready=false;return}
+  const ratio=min(devicePixelRatio||1,2,(paused?2160:1920)/max(cssW,cssH));
+  const w=Math.round(cssW*ratio),h=Math.round(cssH*ratio);
+  if(!(w>0&&h>0)){ready=false;return}
+  if(ready&&canvas.width===w&&canvas.height===h)return;
+  canvas.width=w;canvas.height=h;
   const aa=paused?min(2,3840/max(canvas.width,canvas.height)):1;
   width=buffer.width=Math.round(canvas.width*aa);height=buffer.height=Math.round(canvas.height*aa);
   scale=min(width/1080,height/1920);offsetX=(width-1080*scale)/2;offsetY=(height-1920*scale)/2;
   material=new Uint8Array(width*height);
   longitude=new Float32Array(width*height);meridian=new Float32Array(width*height);incline=new Float32Array(width*height);
-  lastCut='';scene=-1;draw(time);
+  lastCut='';scene=-1;
+  ready=true;draw(time);
+  if(!paused&&!rafStarted){
+    rafStarted=true;
+    const start=performance.now();
+    function tick(now){draw(max(0,now-start)/1000);requestAnimationFrame(tick)}
+    requestAnimationFrame(tick);
+  }
 }
 function change(){palette=(palette+1)%3;draw(time)}
-addEventListener('resize',resize);
 canvas.addEventListener('pointermove',e=>{
+  if(!ready)return;
   bias=2*e.clientX/innerWidth-1;aperture=1-2*e.clientY/innerHeight;
   if(paused)draw(time);
 });
@@ -457,12 +471,9 @@ canvas.addEventListener('click',change);
 addEventListener('keydown',e=>{
   if(e.code==='Space'){e.preventDefault();if(!e.repeat)change()}
 });
+addEventListener('resize',resize);
+if(typeof ResizeObserver==='function')new ResizeObserver(resize).observe(canvas);
 resize();
-if(!paused){
-  const start=performance.now();
-  function tick(now){draw(max(0,now-start)/1000);requestAnimationFrame(tick)}
-  requestAnimationFrame(tick);
-}
 </script>
 </body>
 </html>
