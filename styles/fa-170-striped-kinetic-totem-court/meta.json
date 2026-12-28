@@ -1,0 +1,31 @@
+{
+  "id": "FA-170",
+  "slug": "fa-170-striped-kinetic-totem-court",
+  "title_zh": "条纹动力 · 硬边色盘与雕塑庭",
+  "title_en": "Striped Kinetic · Hard-Edge Discs & Totem Court",
+  "tags": {
+    "technique": ["轴测与几何体", "抽象几何与形状隐喻"],
+    "use": ["背景与转场", "开场与片头"],
+    "tech": ["canvas2d"]
+  },
+  "tech": ["HTML", "CSS", "Canvas 2D", "JavaScript"],
+  "source": {
+    "label": "Wade and Leta · Catching Feelings · Colossal",
+    "url": "https://www.thisiscolossal.com/2026/11/wade-leta-catching-feelings-shanghai/",
+    "note": "把风车和宽条纹管件移到暖石声庭。三层色盘在钢轴上错转，镜头沿螺旋黑白纹探入朱红号筒，再退到球冠凉亭前，让拱洞框住远处的日光。"
+  },
+  "preview": "example.png",
+  "thumb": "thumb.webp",
+  "entry": "demo/index.html",
+  "interactive": true,
+  "needs_mic": false,
+  "license": "MIT",
+  "license_note": "MIT 仅适用于本仓库原创代码，参考作品版权归原作者。",
+  "date": "2026-12-28",
+  "published": false,
+  "remake": false,
+  "review": "ref",
+  "duration_sec": 12,
+  "shot_times": [1.5, 6, 10],
+  "representative_time": 1.5
+}

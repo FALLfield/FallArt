@@ -1,6 +1,6 @@
 # 总索引
 
-更新：见 git log。共 164 张风格卡；已复刻 164；静态检查通过 164。
+更新：见 git log。共 168 张风格卡；已复刻 168；静态检查通过 168。
 
 | 编号 | 名字 | 复刻状态 | 入口文件 | Codex 耗时(秒) | 静态检查 |
 |---|---|---|---|---|---|
@@ -168,3 +168,7 @@
 | FA-167 | 版画叶谱 · 对称奇幻植物套印 | 已复刻 | [Demo](styles/fa-167-layered-folium-botanical-plate/demo/index.html) · [SKILL.md](styles/fa-167-layered-folium-botanical-plate/SKILL.md) | 477 | 通过 |
 | FA-168 | 剪刀孔版 · 硬切拼贴与荧光套印 | 已复刻 | [Demo](styles/fa-168-scissor-cutout-riso-overprint/demo/index.html) · [SKILL.md](styles/fa-168-scissor-cutout-riso-overprint/SKILL.md) | 329 | 通过 |
 | FA-169 | 大地拼布 · 矿物砾石与粗麻切面 | 已复刻 | [Demo](styles/fa-169-jogakbo-mineral-textile-court/demo/index.html) · [SKILL.md](styles/fa-169-jogakbo-mineral-textile-court/SKILL.md) | 482 | 通过 |
+| FA-170 | 条纹动力 · 硬边色盘与雕塑庭 | 已复刻 | [Demo](styles/fa-170-striped-kinetic-totem-court/demo/index.html) · [SKILL.md](styles/fa-170-striped-kinetic-totem-court/SKILL.md) | 355 | 通过 |
+| FA-171 | 镂空窑釉 · 对称格栅与双曲器 | 已复刻 | [Demo](styles/fa-171-pierced-ceramic-lattice-vessel/demo/index.html) · [SKILL.md](styles/fa-171-pierced-ceramic-lattice-vessel/SKILL.md) | 511 | 通过 |
+| FA-172 | 三色纸城 · 肌理卡纸与白边折构 | 已复刻 | [Demo](styles/fa-172-triad-cardstock-paper-citadel/demo/index.html) · [SKILL.md](styles/fa-172-triad-cardstock-paper-citadel/SKILL.md) | 611 | 通过 |
+| FA-173 | 剪纸印墨 · 硬切网格与版画拼贴 | 已复刻 | [Demo](styles/fa-173-cutboard-ink-grid-collage/demo/index.html) · [SKILL.md](styles/fa-173-cutboard-ink-grid-collage/SKILL.md) | 360 | 通过 |

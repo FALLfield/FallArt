@@ -175,6 +175,10 @@ SLUGS={
  'FA-167':'fa-167-layered-folium-botanical-plate',
  'FA-168':'fa-168-scissor-cutout-riso-overprint',
  'FA-169':'fa-169-jogakbo-mineral-textile-court',
+ 'FA-170':'fa-170-striped-kinetic-totem-court',
+ 'FA-171':'fa-171-pierced-ceramic-lattice-vessel',
+ 'FA-172':'fa-172-triad-cardstock-paper-citadel',
+ 'FA-173':'fa-173-cutboard-ink-grid-collage',
 }
 REQUIRED=['id','slug','title_zh','source.url','preview','entry','published']
 SHOT=os.path.join(os.path.dirname(os.path.abspath(__file__)),'shot.sh')
