@@ -2,7 +2,7 @@
 <p align="center"><strong>纯代码动态审美 Skill 库</strong><br>
 <em>Visual Style Skill Library</em></p>
 
-<p align="center"><sub>164 套看图复刻 Skill · 离线可运行 Demo · 零外部素材 · 零生图模型 · MIT 复刻代码</sub></p>
+<p align="center"><sub>168 套看图复刻 Skill · 离线可运行 Demo · 零外部素材 · 零生图模型 · MIT 复刻代码</sub></p>
 
 **如何使用本 Skill 库**　选中一件作品，打开「技法」，将对应的 `SKILL.md` 交给 Claude Code、Codex、Cursor 或 Antigravity。告诉它你的主题与输出尺寸，便可复用这套风格的构图、材质和运动节奏。
 
@@ -71,14 +71,14 @@
 - **可以停下来细看。** 所有演示都支持用 `?t=<秒>` 定帧，并响应系统的 `prefers-reduced-motion` 减弱动效偏好。
 - **技法可以复用。** 每份 `SKILL.md` 记录构图、配色、运动节奏、关键参数与常见失误。取用其中的「最短提示词模板」，换入自己的主题即可。
 
-## 风格目录 · 164 套
+## 风格目录 · 168 套
 
-164 套作品均已看图复刻，其中 156 套首次制作，8 套为早期作品的重制版（FA-034 至 FA-040、FA-043）。因来源网站的反爬限制，FA-121、FA-126、FA-130、FA-131、FA-136 均留空，不建占位，不重排后续编号。
+168 套作品均已看图复刻，其中 160 套首次制作，8 套为早期作品的重制版（FA-034 至 FA-040、FA-043）。因来源网站的反爬限制，FA-121、FA-126、FA-130、FA-131、FA-136 均留空，不建占位，不重排后续编号。
 
 展开任一分区即可浏览。「技法」打开手册，「Demo」链接到可在本地运行的 HTML 源文件。逐项复刻状态与静态检查结果见[总索引](INDEX.md)。
 
 <details>
-<summary><strong>动态视觉与商业片头</strong> · 131 套</summary>
+<summary><strong>动态视觉与商业片头</strong> · 135 套</summary>
 
 <table>
 <tr>
@@ -822,6 +822,28 @@
 <a href="styles/fa-169-jogakbo-mineral-textile-court/SKILL.md"><img src="styles/fa-169-jogakbo-mineral-textile-court/thumb.webp" alt="蓝色碎砾带绕过浅色弧口，深蓝圆斑嵌在砖石与草席之间" width="320"></a><br>
 <sub>FA-169</sub><br><strong>大地拼布 · 矿物砾石与粗麻切面</strong><br><sub>Canvas 2D</sub><br>
 <a href="styles/fa-169-jogakbo-mineral-textile-court/SKILL.md">技法</a> · <a href="styles/fa-169-jogakbo-mineral-textile-court/demo/index.html">Demo</a>
+</td>
+<td width="33%" align="center" valign="top">
+<a href="styles/fa-170-striped-kinetic-totem-court/SKILL.md"><img src="styles/fa-170-striped-kinetic-totem-court/thumb.webp" alt="红黄蓝绿的圆盘和方片绕钢轴排成三层，黑白条纹号筒朝前张开" width="320"></a><br>
+<sub>FA-170</sub><br><strong>条纹动力 · 硬边色盘与雕塑庭</strong><br><sub>Canvas 2D</sub><br>
+<a href="styles/fa-170-striped-kinetic-totem-court/SKILL.md">技法</a> · <a href="styles/fa-170-striped-kinetic-totem-court/demo/index.html">Demo</a>
+</td>
+</tr>
+<tr>
+<td width="33%" align="center" valign="top">
+<a href="styles/fa-171-pierced-ceramic-lattice-vessel/SKILL.md"><img src="styles/fa-171-pierced-ceramic-lattice-vessel/thumb.webp" alt="两只开满菱孔的深釉陶穹沿铜轴上下对称，细弧柱撑开腰部" width="320"></a><br>
+<sub>FA-171</sub><br><strong>镂空窑釉 · 对称格栅与双曲器</strong><br><sub>Canvas 2D</sub><br>
+<a href="styles/fa-171-pierced-ceramic-lattice-vessel/SKILL.md">技法</a> · <a href="styles/fa-171-pierced-ceramic-lattice-vessel/demo/index.html">Demo</a>
+</td>
+<td width="33%" align="center" valign="top">
+<a href="styles/fa-172-triad-cardstock-paper-citadel/SKILL.md"><img src="styles/fa-172-triad-cardstock-paper-citadel/thumb.webp" alt="蓝色双拱托起朱红桶顶，杏色扇窗上方立着金色星仪" width="320"></a><br>
+<sub>FA-172</sub><br><strong>三色纸城 · 肌理卡纸与白边折构</strong><br><sub>Canvas 2D</sub><br>
+<a href="styles/fa-172-triad-cardstock-paper-citadel/SKILL.md">技法</a> · <a href="styles/fa-172-triad-cardstock-paper-citadel/demo/index.html">Demo</a>
+</td>
+<td width="33%" align="center" valign="top">
+<a href="styles/fa-173-cutboard-ink-grid-collage/SKILL.md"><img src="styles/fa-173-cutboard-ink-grid-collage/thumb.webp" alt="黑色网格截断钴蓝、芥黄和朱橙色浪，纸片在接缝处错开" width="320"></a><br>
+<sub>FA-173</sub><br><strong>剪纸印墨 · 硬切网格与版画拼贴</strong><br><sub>Canvas 2D</sub><br>
+<a href="styles/fa-173-cutboard-ink-grid-collage/SKILL.md">技法</a> · <a href="styles/fa-173-cutboard-ink-grid-collage/demo/index.html">Demo</a>
 </td>
 </tr>
 </table>
