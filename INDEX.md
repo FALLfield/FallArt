@@ -1,6 +1,6 @@
 # 总索引
 
-更新：见 git log。共 168 张风格卡；已复刻 168；静态检查通过 168。
+更新：见 git log。共 172 张风格卡；已复刻 172；静态检查通过 172。
 
 | 编号 | 名字 | 复刻状态 | 入口文件 | Codex 耗时(秒) | 静态检查 |
 |---|---|---|---|---|---|
@@ -172,3 +172,7 @@
 | FA-171 | 镂空窑釉 · 对称格栅与双曲器 | 已复刻 | [Demo](styles/fa-171-pierced-ceramic-lattice-vessel/demo/index.html) · [SKILL.md](styles/fa-171-pierced-ceramic-lattice-vessel/SKILL.md) | 511 | 通过 |
 | FA-172 | 三色纸城 · 肌理卡纸与白边折构 | 已复刻 | [Demo](styles/fa-172-triad-cardstock-paper-citadel/demo/index.html) · [SKILL.md](styles/fa-172-triad-cardstock-paper-citadel/SKILL.md) | 611 | 通过 |
 | FA-173 | 剪纸印墨 · 硬切网格与版画拼贴 | 已复刻 | [Demo](styles/fa-173-cutboard-ink-grid-collage/demo/index.html) · [SKILL.md](styles/fa-173-cutboard-ink-grid-collage/SKILL.md) | 360 | 通过 |
+| FA-174 | 悬光玻管 · 暗场弧阵与风脉流 | 已复刻 | [Demo](styles/fa-174-luminous-glass-rod-windfield/demo/index.html) · [SKILL.md](styles/fa-174-luminous-glass-rod-windfield/SKILL.md) | 300 | 通过 |
+| FA-175 | 锁线折环 · 放射纸页与彩丝边 | 已复刻 | [Demo](styles/fa-175-pleated-paper-endband-torus/demo/index.html) · [SKILL.md](styles/fa-175-pleated-paper-endband-torus/SKILL.md) | 486 | 通过 |
+| FA-176 | 胡桃圆窗 · 铅条彩玻与日影斑 | 已复刻 | [Demo](styles/fa-176-walnut-oculus-stained-caustic/demo/index.html) · [SKILL.md](styles/fa-176-walnut-oculus-stained-caustic/SKILL.md) | 510 | 通过 |
+| FA-177 | 粗剪色纸 · 墨线涂鸦与图腾阵 | 已复刻 | [Demo](styles/fa-177-raw-cutpaper-ink-totem-collage/demo/index.html) · [SKILL.md](styles/fa-177-raw-cutpaper-ink-totem-collage/SKILL.md) | 553 | 通过 |

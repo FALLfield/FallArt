@@ -1,0 +1,31 @@
+{
+  "id": "FA-175",
+  "slug": "fa-175-pleated-paper-endband-torus",
+  "title_zh": "锁线折环 · 放射纸页与彩丝边",
+  "title_en": "Pleated Paper Torus · Polychrome Endband",
+  "tags": {
+    "technique": ["轴测与几何体", "程序化纹理"],
+    "use": ["背景与转场", "开场与片头"],
+    "tech": ["canvas2d"]
+  },
+  "tech": ["HTML", "CSS", "Canvas 2D", "JavaScript"],
+  "source": {
+    "label": "Adelene Koh · Endless · Colossal",
+    "url": "https://www.thisiscolossal.com/2026/07/adelene-koh-bookbinding-paper-sewing-sculpture-loewe-craft-prize/",
+    "note": "从手工装帧中取出放射折页和彩线堵头布，把每道折棱当作肋梁，让回针沿梁端收边。三幕纸雕由直立的日晷轮转入偏心叠置的双穹，最后贴近台面，看两道斜拱的彩线在空中交叉。"
+  },
+  "preview": "example.png",
+  "thumb": "thumb.webp",
+  "entry": "demo/index.html",
+  "interactive": true,
+  "needs_mic": false,
+  "license": "MIT",
+  "license_note": "MIT 仅适用于本仓库原创代码，参考作品版权归原作者。",
+  "date": "2026-12-29",
+  "published": false,
+  "remake": false,
+  "review": "ref",
+  "duration_sec": 12,
+  "shot_times": [1.5, 6, 10],
+  "representative_time": 1.5
+}

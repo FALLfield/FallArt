@@ -1,0 +1,31 @@
+{
+  "id": "FA-176",
+  "slug": "fa-176-walnut-oculus-stained-caustic",
+  "title_zh": "胡桃圆窗 · 铅条彩玻与日影斑",
+  "title_en": "Walnut Oculus · Leaded Stained Caustic",
+  "tags": {
+    "technique": ["程序化纹理", "轴测与几何体"],
+    "use": ["背景与转场", "开场与片头"],
+    "tech": ["canvas2d"]
+  },
+  "tech": ["HTML", "CSS", "Canvas 2D", "JavaScript"],
+  "source": {
+    "label": "Mary Tsai · Stained Glass Wooden Stools · Colossal",
+    "url": "https://www.thisiscolossal.com/2026/11/mary-tsai-stained-glass-wooden-stools/",
+    "note": "用厚板榫卯搭起三座微型光亭，在圆窗内以黑铅条分割日食、折光棱镜和拱扇玫瑰。斜阳把朱金星盘投进长影，镜头贴近黑胡桃与翡翠玻璃，最后退到白墙前，看紫晶的折光掠过双翼。"
+  },
+  "preview": "example.png",
+  "thumb": "thumb.webp",
+  "entry": "demo/index.html",
+  "interactive": true,
+  "needs_mic": false,
+  "license": "MIT",
+  "license_note": "MIT 仅适用于本仓库原创代码，参考作品版权归原作者。",
+  "date": "2026-12-29",
+  "published": false,
+  "remake": false,
+  "review": "ref",
+  "duration_sec": 12,
+  "shot_times": [1.5, 6, 10],
+  "representative_time": 1.5
+}

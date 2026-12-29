@@ -179,6 +179,10 @@ SLUGS={
  'FA-171':'fa-171-pierced-ceramic-lattice-vessel',
  'FA-172':'fa-172-triad-cardstock-paper-citadel',
  'FA-173':'fa-173-cutboard-ink-grid-collage',
+ 'FA-174':'fa-174-luminous-glass-rod-windfield',
+ 'FA-175':'fa-175-pleated-paper-endband-torus',
+ 'FA-176':'fa-176-walnut-oculus-stained-caustic',
+ 'FA-177':'fa-177-raw-cutpaper-ink-totem-collage',
 }
 REQUIRED=['id','slug','title_zh','source.url','preview','entry','published']
 SHOT=os.path.join(os.path.dirname(os.path.abspath(__file__)),'shot.sh')
