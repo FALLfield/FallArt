@@ -1,0 +1,31 @@
+{
+  "id": "FA-180",
+  "slug": "fa-180-emulsion-lift-card-mosaic",
+  "title_zh": "药膜转印 · 铜青拱桥与赭红日食",
+  "title_en": "Emulsion Lift · Verdigris Arcade and Rust Eclipse",
+  "tags": {
+    "technique": ["程序化纹理", "拼贴与手绘"],
+    "use": ["背景与转场", "开场与片头"],
+    "tech": ["canvas2d"]
+  },
+  "tech": ["HTML", "CSS", "Canvas 2D", "JavaScript"],
+  "source": {
+    "label": "Joost Vandebrug · Not Yet the Image / Pillow Book / Book of Hours · Colossal",
+    "url": "https://www.thisiscolossal.com/2026/12/joost-vandebrug-photography-emulsion-transfers-landscapes-memory/",
+    "note": "骨白棉纸上，铜青与炭黑的药膜碎片拼成高拱，螺旋阶梯从赭红日轮前垂落。盐岸与日食在相邻卡片间反复显影，镜头转向墙侧，细针下的纸浪翘起，露出锐利的暗影。"
+  },
+  "preview": "example.png",
+  "thumb": "thumb.webp",
+  "entry": "demo/index.html",
+  "interactive": true,
+  "needs_mic": false,
+  "license": "MIT",
+  "license_note": "MIT 仅适用于本仓库原创代码，参考作品版权归原作者。",
+  "date": "2026-12-30",
+  "published": false,
+  "remake": false,
+  "review": "ref",
+  "duration_sec": 12,
+  "shot_times": [1.5, 6, 10],
+  "representative_time": 1.5
+}

@@ -183,6 +183,10 @@ SLUGS={
  'FA-175':'fa-175-pleated-paper-endband-torus',
  'FA-176':'fa-176-walnut-oculus-stained-caustic',
  'FA-177':'fa-177-raw-cutpaper-ink-totem-collage',
+ 'FA-178':'fa-178-trailed-glass-orb-gallery',
+ 'FA-179':'fa-179-strap-carved-oak-vessel',
+ 'FA-180':'fa-180-emulsion-lift-card-mosaic',
+ 'FA-181':'fa-181-hardedge-radiant-totem-vectors',
 }
 REQUIRED=['id','slug','title_zh','source.url','preview','entry','published']
 SHOT=os.path.join(os.path.dirname(os.path.abspath(__file__)),'shot.sh')

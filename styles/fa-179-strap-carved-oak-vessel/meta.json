@@ -1,0 +1,31 @@
+{
+  "id": "FA-179",
+  "slug": "fa-179-strap-carved-oak-vessel",
+  "title_zh": "星晷木雕 · 双耳器与蕨旋礼柜",
+  "title_en": "Sundial in Ash · Twin-Handled Vessel and Fern Cabinet",
+  "tags": {
+    "technique": ["程序化纹理", "轴测与几何体"],
+    "use": ["背景与转场", "开场与片头"],
+    "tech": ["canvas2d"]
+  },
+  "tech": ["HTML", "CSS", "Canvas 2D", "JavaScript"],
+  "source": {
+    "label": "Aspen Golann · Strap-Carved Vessel & Crewel Cabinet · Colossal",
+    "url": "https://www.thisiscolossal.com/2026/10/aspen-golann-woodworking-embroidery-vessels-sculpture/",
+    "note": "两道弯耳托住菱弧形的白蜡木器身，蕨叶在星盘两侧卷起。侧光掠过时，凿底细孔和带缘的刀痕逐层显出。立柜上，深靛、铁锈红与炭色木层沿着星蔓的切口向内收窄。"
+  },
+  "preview": "example.png",
+  "thumb": "thumb.webp",
+  "entry": "demo/index.html",
+  "interactive": true,
+  "needs_mic": false,
+  "license": "MIT",
+  "license_note": "MIT 仅适用于本仓库原创代码，参考作品版权归原作者。",
+  "date": "2026-12-30",
+  "published": false,
+  "remake": false,
+  "review": "ref",
+  "duration_sec": 12,
+  "shot_times": [1.5, 6, 10],
+  "representative_time": 1.5
+}

@@ -1,6 +1,6 @@
 # 总索引
 
-更新：见 git log。共 172 张风格卡；已复刻 172；静态检查通过 172。
+更新：见 git log。共 176 张风格卡；已复刻 176；静态检查通过 176。
 
 | 编号 | 名字 | 复刻状态 | 入口文件 | Codex 耗时(秒) | 静态检查 |
 |---|---|---|---|---|---|
@@ -176,3 +176,7 @@
 | FA-175 | 锁线折环 · 放射纸页与彩丝边 | 已复刻 | [Demo](styles/fa-175-pleated-paper-endband-torus/demo/index.html) · [SKILL.md](styles/fa-175-pleated-paper-endband-torus/SKILL.md) | 486 | 通过 |
 | FA-176 | 胡桃圆窗 · 铅条彩玻与日影斑 | 已复刻 | [Demo](styles/fa-176-walnut-oculus-stained-caustic/demo/index.html) · [SKILL.md](styles/fa-176-walnut-oculus-stained-caustic/SKILL.md) | 510 | 通过 |
 | FA-177 | 粗剪色纸 · 墨线涂鸦与图腾阵 | 已复刻 | [Demo](styles/fa-177-raw-cutpaper-ink-totem-collage/demo/index.html) · [SKILL.md](styles/fa-177-raw-cutpaper-ink-totem-collage/SKILL.md) | 553 | 通过 |
+| FA-178 | 熔丝星体仪 · 三层玻璃标本墙 | 已复刻 | [Demo](styles/fa-178-trailed-glass-orb-gallery/demo/index.html) · [SKILL.md](styles/fa-178-trailed-glass-orb-gallery/SKILL.md) | 504 | 通过 |
+| FA-179 | 星晷木雕 · 双耳器与蕨旋礼柜 | 已复刻 | [Demo](styles/fa-179-strap-carved-oak-vessel/demo/index.html) · [SKILL.md](styles/fa-179-strap-carved-oak-vessel/SKILL.md) | 607 | 通过 |
+| FA-180 | 药膜转印 · 铜青拱桥与赭红日食 | 已复刻 | [Demo](styles/fa-180-emulsion-lift-card-mosaic/demo/index.html) · [SKILL.md](styles/fa-180-emulsion-lift-card-mosaic/SKILL.md) | 367 | 通过 |
+| FA-181 | 双蚀星历 · 朱砂折碑与日晷阵 | 已复刻 | [Demo](styles/fa-181-hardedge-radiant-totem-vectors/demo/index.html) · [SKILL.md](styles/fa-181-hardedge-radiant-totem-vectors/SKILL.md) | 423 | 通过 |
