@@ -2,7 +2,7 @@
 <p align="center"><strong>纯代码动态审美 Skill 库</strong><br>
 <em>Visual Style Skill Library</em></p>
 
-<p align="center"><sub>168 套看图复刻 Skill · 离线可运行 Demo · 零外部素材 · 零生图模型 · MIT 复刻代码</sub></p>
+<p align="center"><sub>176 套看图复刻 Skill · 离线可运行 Demo · 零外部素材 · 零生图模型 · MIT 复刻代码</sub></p>
 
 **如何使用本 Skill 库**　选中一件作品，打开「技法」，将对应的 `SKILL.md` 交给 Claude Code、Codex、Cursor 或 Antigravity。告诉它你的主题与输出尺寸，便可复用这套风格的构图、材质和运动节奏。
 
@@ -71,14 +71,14 @@
 - **可以停下来细看。** 所有演示都支持用 `?t=<秒>` 定帧，并响应系统的 `prefers-reduced-motion` 减弱动效偏好。
 - **技法可以复用。** 每份 `SKILL.md` 记录构图、配色、运动节奏、关键参数与常见失误。取用其中的「最短提示词模板」，换入自己的主题即可。
 
-## 风格目录 · 168 套
+## 风格目录 · 176 套
 
-168 套作品均已看图复刻，其中 160 套首次制作，8 套为早期作品的重制版（FA-034 至 FA-040、FA-043）。因来源网站的反爬限制，FA-121、FA-126、FA-130、FA-131、FA-136 均留空，不建占位，不重排后续编号。
+176 套作品均已看图复刻，其中 168 套首次制作，8 套为早期作品的重制版（FA-034 至 FA-040、FA-043）。因来源网站的反爬限制，FA-121、FA-126、FA-130、FA-131、FA-136 均留空，不建占位，不重排后续编号。
 
 展开任一分区即可浏览。「技法」打开手册，「Demo」链接到可在本地运行的 HTML 源文件。逐项复刻状态与静态检查结果见[总索引](INDEX.md)。
 
 <details>
-<summary><strong>动态视觉与商业片头</strong> · 135 套</summary>
+<summary><strong>动态视觉与商业片头</strong> · 143 套</summary>
 
 <table>
 <tr>
@@ -844,6 +844,52 @@
 <a href="styles/fa-173-cutboard-ink-grid-collage/SKILL.md"><img src="styles/fa-173-cutboard-ink-grid-collage/thumb.webp" alt="黑色网格截断钴蓝、芥黄和朱橙色浪，纸片在接缝处错开" width="320"></a><br>
 <sub>FA-173</sub><br><strong>剪纸印墨 · 硬切网格与版画拼贴</strong><br><sub>Canvas 2D</sub><br>
 <a href="styles/fa-173-cutboard-ink-grid-collage/SKILL.md">技法</a> · <a href="styles/fa-173-cutboard-ink-grid-collage/demo/index.html">Demo</a>
+</td>
+</tr>
+<tr>
+<td width="33%" align="center" valign="top">
+<a href="styles/fa-174-luminous-glass-rod-windfield/SKILL.md"><img src="styles/fa-174-luminous-glass-rod-windfield/thumb.webp" alt="暗色背景上，象牙白光沿交错的弧形玻管穿过深色卡箍" width="320"></a><br>
+<sub>FA-174</sub><br><strong>悬光玻管 · 暗场弧阵与风脉流</strong><br><sub>Canvas 2D</sub><br>
+<a href="styles/fa-174-luminous-glass-rod-windfield/SKILL.md">技法</a> · <a href="styles/fa-174-luminous-glass-rod-windfield/demo/index.html">Demo</a>
+</td>
+<td width="33%" align="center" valign="top">
+<a href="styles/fa-175-pleated-paper-endband-torus/SKILL.md"><img src="styles/fa-175-pleated-paper-endband-torus/thumb.webp" alt="姜黄色台面上立着白纸折成的圆环，彩线缝住内外两圈纸边" width="320"></a><br>
+<sub>FA-175</sub><br><strong>锁线折环 · 放射纸页与彩丝边</strong><br><sub>Canvas 2D</sub><br>
+<a href="styles/fa-175-pleated-paper-endband-torus/SKILL.md">技法</a> · <a href="styles/fa-175-pleated-paper-endband-torus/demo/index.html">Demo</a>
+</td>
+<td width="33%" align="center" valign="top">
+<a href="styles/fa-176-walnut-oculus-stained-caustic/SKILL.md"><img src="styles/fa-176-walnut-oculus-stained-caustic/thumb.webp" alt="红色坐垫下，阳光穿过胡桃木圆窗，在地面投出红黄相间的太阳纹" width="320"></a><br>
+<sub>FA-176</sub><br><strong>胡桃圆窗 · 铅条彩玻与日影斑</strong><br><sub>Canvas 2D</sub><br>
+<a href="styles/fa-176-walnut-oculus-stained-caustic/SKILL.md">技法</a> · <a href="styles/fa-176-walnut-oculus-stained-caustic/demo/index.html">Demo</a>
+</td>
+</tr>
+<tr>
+<td width="33%" align="center" valign="top">
+<a href="styles/fa-177-raw-cutpaper-ink-totem-collage/SKILL.md"><img src="styles/fa-177-raw-cutpaper-ink-totem-collage/thumb.webp" alt="朱红底上叠着彩色纸片、黑白棋格和弯曲墨线，顶端露出同心圆" width="320"></a><br>
+<sub>FA-177</sub><br><strong>粗剪色纸 · 墨线涂鸦与图腾阵</strong><br><sub>Canvas 2D</sub><br>
+<a href="styles/fa-177-raw-cutpaper-ink-totem-collage/SKILL.md">技法</a> · <a href="styles/fa-177-raw-cutpaper-ink-totem-collage/demo/index.html">Demo</a>
+</td>
+<td width="33%" align="center" valign="top">
+<a href="styles/fa-178-trailed-glass-orb-gallery/SKILL.md"><img src="styles/fa-178-trailed-glass-orb-gallery/thumb.webp" alt="蓝色玻璃球缠着薄荷绿玻璃管，透明展台上映出彩色倒影" width="320"></a><br>
+<sub>FA-178</sub><br><strong>熔丝星体仪 · 三层玻璃标本墙</strong><br><sub>Canvas 2D</sub><br>
+<a href="styles/fa-178-trailed-glass-orb-gallery/SKILL.md">技法</a> · <a href="styles/fa-178-trailed-glass-orb-gallery/demo/index.html">Demo</a>
+</td>
+<td width="33%" align="center" valign="top">
+<a href="styles/fa-179-strap-carved-oak-vessel/SKILL.md"><img src="styles/fa-179-strap-carved-oak-vessel/thumb.webp" alt="浅色木雕双耳器上，卷曲的蕨叶围着放射状星盘" width="320"></a><br>
+<sub>FA-179</sub><br><strong>星晷木雕 · 双耳器与蕨旋礼柜</strong><br><sub>Canvas 2D</sub><br>
+<a href="styles/fa-179-strap-carved-oak-vessel/SKILL.md">技法</a> · <a href="styles/fa-179-strap-carved-oak-vessel/demo/index.html">Demo</a>
+</td>
+</tr>
+<tr>
+<td width="33%" align="center" valign="top">
+<a href="styles/fa-180-emulsion-lift-card-mosaic/SKILL.md"><img src="styles/fa-180-emulsion-lift-card-mosaic/thumb.webp" alt="青灰色方卡拼出拱桥与旋梯，赭红色圆日从桥洞中露出" width="320"></a><br>
+<sub>FA-180</sub><br><strong>药膜转印 · 铜青拱桥与赭红日食</strong><br><sub>Canvas 2D</sub><br>
+<a href="styles/fa-180-emulsion-lift-card-mosaic/SKILL.md">技法</a> · <a href="styles/fa-180-emulsion-lift-card-mosaic/demo/index.html">Demo</a>
+</td>
+<td width="33%" align="center" valign="top">
+<a href="styles/fa-181-hardedge-radiant-totem-vectors/SKILL.md"><img src="styles/fa-181-hardedge-radiant-totem-vectors/thumb.webp" alt="黑白光束从星形交点向下展开，末端托着七枚红蓝圆盘" width="320"></a><br>
+<sub>FA-181</sub><br><strong>双蚀星历 · 朱砂折碑与日晷阵</strong><br><sub>Canvas 2D</sub><br>
+<a href="styles/fa-181-hardedge-radiant-totem-vectors/SKILL.md">技法</a> · <a href="styles/fa-181-hardedge-radiant-totem-vectors/demo/index.html">Demo</a>
 </td>
 </tr>
 </table>
