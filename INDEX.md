@@ -1,6 +1,6 @@
 # 总索引
 
-更新：见 git log。共 176 张风格卡；已复刻 176；静态检查通过 176。
+更新：见 git log。共 180 张风格卡；已复刻 180；静态检查通过 180。
 
 | 编号 | 名字 | 复刻状态 | 入口文件 | Codex 耗时(秒) | 静态检查 |
 |---|---|---|---|---|---|
@@ -180,3 +180,7 @@
 | FA-179 | 星晷木雕 · 双耳器与蕨旋礼柜 | 已复刻 | [Demo](styles/fa-179-strap-carved-oak-vessel/demo/index.html) · [SKILL.md](styles/fa-179-strap-carved-oak-vessel/SKILL.md) | 607 | 通过 |
 | FA-180 | 药膜转印 · 铜青拱桥与赭红日食 | 已复刻 | [Demo](styles/fa-180-emulsion-lift-card-mosaic/demo/index.html) · [SKILL.md](styles/fa-180-emulsion-lift-card-mosaic/SKILL.md) | 367 | 通过 |
 | FA-181 | 双蚀星历 · 朱砂折碑与日晷阵 | 已复刻 | [Demo](styles/fa-181-hardedge-radiant-totem-vectors/demo/index.html) · [SKILL.md](styles/fa-181-hardedge-radiant-totem-vectors/SKILL.md) | 423 | 通过 |
+| FA-182 | 钛翼风暴 · 轮廓光编舞与双腔涡轮舱 | 已复刻 | [Demo](styles/fa-182-storm-rimlit-titanium-monolith/demo/index.html) · [SKILL.md](styles/fa-182-storm-rimlit-titanium-monolith/SKILL.md) | 412 | 通过 |
+| FA-183 | 镂木星碑 · 夹红切边与悬挑釉陶盘 | 已复刻 | [Demo](styles/fa-183-carved-cedar-ceramic-totem/demo/index.html) · [SKILL.md](styles/fa-183-carved-cedar-ceramic-totem/SKILL.md) | 536 | 通过 |
+| FA-184 | 碎釉星轮 · 压纹玻璃料与双弧嵌画 | 已复刻 | [Demo](styles/fa-184-fractured-smalt-shard-mosaic/demo/index.html) · [SKILL.md](styles/fa-184-fractured-smalt-shard-mosaic/SKILL.md) | 564 | 通过 |
+| FA-185 | 墨纸织卉 · 对称民俗干粒版画挂毯 | 已复刻 | [Demo](styles/fa-185-folk-botanical-stipple-tapestry/demo/index.html) · [SKILL.md](styles/fa-185-folk-botanical-stipple-tapestry/SKILL.md) | 587 | 通过 |

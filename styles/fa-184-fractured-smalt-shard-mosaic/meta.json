@@ -1,0 +1,31 @@
+{
+  "id": "FA-184",
+  "slug": "fa-184-fractured-smalt-shard-mosaic",
+  "title_zh": "碎釉星轮 · 压纹玻璃料与双弧嵌画",
+  "title_en": "Shattered Glaze · A Solar Compass in Ribbed Smalt",
+  "tags": {
+    "technique": ["程序化纹理", "拼贴与手绘"],
+    "use": ["背景与转场", "开场与片头"],
+    "tech": ["canvas2d"]
+  },
+  "tech": ["HTML", "CSS", "Canvas 2D", "JavaScript"],
+  "source": {
+    "label": "Alla Horska · Tree of Life · Colossal",
+    "url": "https://www.thisiscolossal.com/2026/12/historic-ukraine-mosaic-tree-of-life/",
+    "note": "取材于 Colossal 刊载的 Alla Horska《生命之树》马赛克工艺图，以日轮、双翼与海浪花结重新组织碎瓷和压纹玻璃。"
+  },
+  "preview": "example.png",
+  "thumb": "thumb.webp",
+  "entry": "demo/index.html",
+  "interactive": true,
+  "needs_mic": false,
+  "license": "MIT",
+  "license_note": "MIT 仅适用于本仓库原创代码，参考作品版权归原作者。",
+  "date": "2026-12-31",
+  "published": false,
+  "remake": false,
+  "review": "ref",
+  "duration_sec": 12,
+  "shot_times": [1.5, 6, 10],
+  "representative_time": 1.5
+}

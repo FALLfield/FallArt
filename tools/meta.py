@@ -187,6 +187,10 @@ SLUGS={
  'FA-179':'fa-179-strap-carved-oak-vessel',
  'FA-180':'fa-180-emulsion-lift-card-mosaic',
  'FA-181':'fa-181-hardedge-radiant-totem-vectors',
+ 'FA-182':'fa-182-storm-rimlit-titanium-monolith',
+ 'FA-183':'fa-183-carved-cedar-ceramic-totem',
+ 'FA-184':'fa-184-fractured-smalt-shard-mosaic',
+ 'FA-185':'fa-185-folk-botanical-stipple-tapestry',
 }
 REQUIRED=['id','slug','title_zh','source.url','preview','entry','published']
 SHOT=os.path.join(os.path.dirname(os.path.abspath(__file__)),'shot.sh')

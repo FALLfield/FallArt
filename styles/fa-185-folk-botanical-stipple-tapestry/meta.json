@@ -1,0 +1,31 @@
+{
+  "id": "FA-185",
+  "slug": "fa-185-folk-botanical-stipple-tapestry",
+  "title_zh": "墨纸织卉 · 对称民俗干粒版画挂毯",
+  "title_en": "Inkpaper Flora · A Symmetrical Stipple-Print Tapestry",
+  "tags": {
+    "technique": ["程序化纹理", "粒子与颗粒"],
+    "use": ["背景与转场", "开场与片头"],
+    "tech": ["canvas2d"]
+  },
+  "tech": ["HTML", "CSS", "Canvas 2D", "JavaScript"],
+  "source": {
+    "label": "Rebecca Zwanzig · Colossal",
+    "url": "https://www.thisiscolossal.com/2026/10/rebecca-zwanzig-digital-flowers-illustrations/",
+    "note": "取材自 Colossal 刊载的 Rebecca Zwanzig 植物插画，借鉴对称花枝、干粒纸纹与顺形排线。"
+  },
+  "preview": "example.png",
+  "thumb": "thumb.webp",
+  "entry": "demo/index.html",
+  "interactive": true,
+  "needs_mic": false,
+  "license": "MIT",
+  "license_note": "MIT 仅适用于本仓库原创代码，参考作品版权归原作者。",
+  "date": "2026-12-31",
+  "published": false,
+  "remake": false,
+  "review": "ref",
+  "duration_sec": 12,
+  "shot_times": [1.5, 6, 10],
+  "representative_time": 1.5
+}

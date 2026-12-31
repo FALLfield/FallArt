@@ -1,0 +1,31 @@
+{
+  "id": "FA-182",
+  "slug": "fa-182-storm-rimlit-titanium-monolith",
+  "title_zh": "钛翼风暴 · 轮廓光编舞与双腔涡轮舱",
+  "title_en": "Titanium Storm · Rim Light Choreography and Twin Turbines",
+  "tags": {
+    "technique": ["程序化纹理", "粒子与颗粒"],
+    "use": ["背景与转场", "开场与片头"],
+    "tech": ["canvas2d"]
+  },
+  "tech": ["HTML", "CSS", "Canvas 2D", "JavaScript"],
+  "source": {
+    "label": "Stance · Between Calm and Chaos · Stash Media",
+    "url": "https://www.stashmedia.tv/between-calm-and-chaos-stance-fashions-fever-dream-around-mercedes-benz-clk-gtr/",
+    "note": "取材自 Stash Media 刊载的 Stance 影像作品，提取逆光剪影、机械俯拍和靛蓝棚拍的布光关系。"
+  },
+  "preview": "example.png",
+  "thumb": "thumb.webp",
+  "entry": "demo/index.html",
+  "interactive": true,
+  "needs_mic": false,
+  "license": "MIT",
+  "license_note": "MIT 仅适用于本仓库原创代码，参考作品版权归原作者。",
+  "date": "2026-12-31",
+  "published": false,
+  "remake": false,
+  "review": "ref",
+  "duration_sec": 12,
+  "shot_times": [1.5, 6, 10],
+  "representative_time": 1.5
+}
