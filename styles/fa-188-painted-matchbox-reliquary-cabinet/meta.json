@@ -1,0 +1,31 @@
+{
+  "id": "FA-188",
+  "slug": "fa-188-painted-matchbox-reliquary-cabinet",
+  "title_zh": "彩绘火柴匣 · 日月与翼舟",
+  "title_en": "Painted Matchbox Reliquaries · Eclipse and Winged Skiff",
+  "tags": {
+    "technique": ["程序化纹理", "粒子与颗粒"],
+    "use": ["开场与片头"],
+    "tech": ["canvas2d"]
+  },
+  "tech": ["HTML", "CSS", "Canvas 2D", "JavaScript"],
+  "source": {
+    "label": "Joy Machine · General Strike 2",
+    "url": "https://www.thisiscolossal.com/2026/12/general-strike-2-matchbox-exhibition-joy-machine/",
+    "note": "Joy Machine / General Strike 2 / Colossal 2026-12-03。借鉴群展的斜排构图、材料对照和滑匣结构，另绘日月刻纹与双翼摇舟。"
+  },
+  "preview": "example.png",
+  "thumb": "thumb.webp",
+  "entry": "demo/index.html",
+  "interactive": true,
+  "needs_mic": false,
+  "license": "MIT",
+  "license_note": "MIT 适用于原创代码，参考作品版权归原作者。",
+  "date": "2027-01-01",
+  "published": false,
+  "remake": false,
+  "review": "ref",
+  "duration_sec": 12,
+  "shot_times": [1.5, 6, 10],
+  "representative_time": 1.5
+}

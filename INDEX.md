@@ -1,6 +1,6 @@
 # 总索引
 
-更新：见 git log。共 180 张风格卡；已复刻 180；静态检查通过 180。
+更新：见 git log。共 184 张风格卡；已复刻 184；静态检查通过 184。
 
 | 编号 | 名字 | 复刻状态 | 入口文件 | Codex 耗时(秒) | 静态检查 |
 |---|---|---|---|---|---|
@@ -184,3 +184,7 @@
 | FA-183 | 镂木星碑 · 夹红切边与悬挑釉陶盘 | 已复刻 | [Demo](styles/fa-183-carved-cedar-ceramic-totem/demo/index.html) · [SKILL.md](styles/fa-183-carved-cedar-ceramic-totem/SKILL.md) | 536 | 通过 |
 | FA-184 | 碎釉星轮 · 压纹玻璃料与双弧嵌画 | 已复刻 | [Demo](styles/fa-184-fractured-smalt-shard-mosaic/demo/index.html) · [SKILL.md](styles/fa-184-fractured-smalt-shard-mosaic/SKILL.md) | 564 | 通过 |
 | FA-185 | 墨纸织卉 · 对称民俗干粒版画挂毯 | 已复刻 | [Demo](styles/fa-185-folk-botanical-stipple-tapestry/demo/index.html) · [SKILL.md](styles/fa-185-folk-botanical-stipple-tapestry/SKILL.md) | 587 | 通过 |
+| FA-186 | 云拱日光礼堂 | 已复刻 | [Demo](styles/fa-186-scalloped-coral-arch-pavilion/demo/index.html) · [SKILL.md](styles/fa-186-scalloped-coral-arch-pavilion/SKILL.md) | 482 | 通过 |
+| FA-187 | 藤火 · 蜿蜒藤编拱塔与赤陶浮雕 | 已复刻 | [Demo](styles/fa-187-braided-rattan-terracotta-totem/demo/index.html) · [SKILL.md](styles/fa-187-braided-rattan-terracotta-totem/SKILL.md) | 361 | 通过 |
+| FA-188 | 彩绘火柴匣 · 日月与翼舟 | 已复刻 | [Demo](styles/fa-188-painted-matchbox-reliquary-cabinet/demo/index.html) · [SKILL.md](styles/fa-188-painted-matchbox-reliquary-cabinet/SKILL.md) | 476 | 通过 |
+| FA-189 | 暗场微光 · 悬滴、电脉与晶囊 | 已复刻 | [Demo](styles/fa-189-darkfield-micro-droplet-optics/demo/index.html) · [SKILL.md](styles/fa-189-darkfield-micro-droplet-optics/SKILL.md) | 450 | 通过 |

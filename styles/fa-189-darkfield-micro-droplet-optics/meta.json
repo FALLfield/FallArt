@@ -1,0 +1,30 @@
+{
+  "id": "FA-189",
+  "slug": "fa-189-darkfield-micro-droplet-optics",
+  "title_zh": "暗场微光 · 悬滴、电脉与晶囊",
+  "title_en": "Darkfield Optics · Droplets, Pulses and Crystal Sacs",
+  "tags": {
+    "technique": ["程序化纹理", "点阵与节点网络"],
+    "use": ["讲科研与研究生日常", "背景与转场"],
+    "tech": ["canvas2d"]
+  },
+  "tech": ["HTML", "CSS", "Canvas 2D", "JavaScript"],
+  "source": {
+    "url": "https://www.thisiscolossal.com/2026/11/nikon-small-world-photomicrography-competition-2026-winners/",
+    "note": "Nikon Small World 2026 Photomicrography Winners / Colossal 2026-11-12。提取喷墨悬滴的反射、暗场纤丝的分叉和透射光下的囊壁纹理，重构三组光学装置。"
+  },
+  "preview": "example.png",
+  "thumb": "thumb.webp",
+  "entry": "demo/index.html",
+  "interactive": true,
+  "needs_mic": false,
+  "license": "MIT",
+  "license_note": "MIT 仅适用于本仓库原创代码，参考作品版权归原作者。",
+  "date": "2027-01-01",
+  "published": false,
+  "remake": false,
+  "review": "ref",
+  "duration_sec": 12,
+  "shot_times": [1.5, 6, 10],
+  "representative_time": 1.5
+}
