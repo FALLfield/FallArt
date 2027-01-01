@@ -2,7 +2,7 @@
 <p align="center"><strong>纯代码动态审美 Skill 库</strong><br>
 <em>Visual Style Skill Library</em></p>
 
-<p align="center"><sub>180 套看图复刻 Skill · 离线可运行 Demo · 零外部素材 · 零生图模型 · MIT 复刻代码</sub></p>
+<p align="center"><sub>184 套看图复刻 Skill · 离线可运行 Demo · 零外部素材 · 零生图模型 · MIT 复刻代码</sub></p>
 
 **如何使用本 Skill 库**　选中一件作品，打开「技法」，将对应的 `SKILL.md` 交给 Claude Code、Codex、Cursor 或 Antigravity。告诉它你的主题与输出尺寸，便可复用这套风格的构图、材质和运动节奏。
 
@@ -71,14 +71,14 @@
 - **可以停下来细看。** 所有演示都支持用 `?t=<秒>` 定帧，并响应系统的 `prefers-reduced-motion` 减弱动效偏好。
 - **技法可以复用。** 每份 `SKILL.md` 记录构图、配色、运动节奏、关键参数与常见失误。取用其中的「最短提示词模板」，换入自己的主题即可。
 
-## 风格目录 · 180 套
+## 风格目录 · 184 套
 
-180 套作品均已看图复刻，其中 172 套首次制作，8 套为早期作品的重制版（FA-034 至 FA-040、FA-043）。因来源网站的反爬限制，FA-121、FA-126、FA-130、FA-131、FA-136 均留空，不建占位，不重排后续编号。
+184 套作品均已看图复刻，其中 176 套首次制作，8 套为早期作品的重制版（FA-034 至 FA-040、FA-043）。因来源网站的反爬限制，FA-121、FA-126、FA-130、FA-131、FA-136 均留空，不建占位，不重排后续编号。
 
 展开任一分区即可浏览。「技法」打开手册，「Demo」链接到可在本地运行的 HTML 源文件。逐项复刻状态与静态检查结果见[总索引](INDEX.md)。
 
 <details>
-<summary><strong>动态视觉与商业片头</strong> · 147 套</summary>
+<summary><strong>动态视觉与商业片头</strong> · 151 套</summary>
 
 <table>
 <tr>
@@ -912,6 +912,30 @@
 <a href="styles/fa-185-folk-botanical-stipple-tapestry/SKILL.md"><img src="styles/fa-185-folk-botanical-stipple-tapestry/thumb.webp" alt="黑底金橙花枝围住一圈孔雀翎，中央的橙色日轮下垂着七枚花坠" width="320"></a><br>
 <sub>FA-185</sub><br><strong>墨纸织卉 · 对称民俗干粒版画挂毯</strong><br><sub>Canvas 2D</sub><br>
 <a href="styles/fa-185-folk-botanical-stipple-tapestry/SKILL.md">技法</a> · <a href="styles/fa-185-folk-botanical-stipple-tapestry/demo/index.html">Demo</a>
+</td>
+</tr>
+<tr>
+<td width="33%" align="center" valign="top">
+<a href="styles/fa-186-scalloped-coral-arch-pavilion/SKILL.md"><img src="styles/fa-186-scalloped-coral-arch-pavilion/thumb.webp" alt="蓝天下的珊瑚粉塔楼层层起拱，蓝绿窗框里映着流云" width="320"></a><br>
+<sub>FA-186</sub><br><strong>云拱日光礼堂</strong><br><sub>Canvas 2D</sub><br>
+<a href="styles/fa-186-scalloped-coral-arch-pavilion/SKILL.md">技法</a> · <a href="styles/fa-186-scalloped-coral-arch-pavilion/demo/index.html">Demo</a>
+</td>
+<td width="33%" align="center" valign="top">
+<a href="styles/fa-187-braided-rattan-terracotta-totem/SKILL.md"><img src="styles/fa-187-braided-rattan-terracotta-totem/thumb.webp" alt="赤陶浮雕前，两座金棕色藤编火焰立在白色展台上" width="320"></a><br>
+<sub>FA-187</sub><br><strong>藤火 · 蜿蜒藤编拱塔与赤陶浮雕</strong><br><sub>Canvas 2D</sub><br>
+<a href="styles/fa-187-braided-rattan-terracotta-totem/SKILL.md">技法</a> · <a href="styles/fa-187-braided-rattan-terracotta-totem/demo/index.html">Demo</a>
+</td>
+<td width="33%" align="center" valign="top">
+<a href="styles/fa-188-painted-matchbox-reliquary-cabinet/SKILL.md"><img src="styles/fa-188-painted-matchbox-reliquary-cabinet/thumb.webp" alt="彩绘火柴匣斜向铺满画面，盒盖上交错排列着日轮、眼睛与飞蛾" width="320"></a><br>
+<sub>FA-188</sub><br><strong>彩绘火柴匣 · 日月与翼舟</strong><br><sub>Canvas 2D</sub><br>
+<a href="styles/fa-188-painted-matchbox-reliquary-cabinet/SKILL.md">技法</a> · <a href="styles/fa-188-painted-matchbox-reliquary-cabinet/demo/index.html">Demo</a>
+</td>
+</tr>
+<tr>
+<td width="33%" align="center" valign="top">
+<a href="styles/fa-189-darkfield-micro-droplet-optics/SKILL.md"><img src="styles/fa-189-darkfield-micro-droplet-optics/thumb.webp" alt="五列金色悬滴从黑色喷嘴落向银白纸面，留下成排墨点" width="320"></a><br>
+<sub>FA-189</sub><br><strong>暗场微光 · 悬滴、电脉与晶囊</strong><br><sub>Canvas 2D</sub><br>
+<a href="styles/fa-189-darkfield-micro-droplet-optics/SKILL.md">技法</a> · <a href="styles/fa-189-darkfield-micro-droplet-optics/demo/index.html">Demo</a>
 </td>
 </tr>
 </table>
